@@ -2,190 +2,204 @@
   {
     "name": "Numero Group",
     "url": "https://numerogroup.com/",
-    "mode": "not checked yet",
-    "count": 0,
-    "error": "Run GitHub Actions to collect entries"
+    "mode": "page scan",
+    "count": 25,
+    "error": ""
   },
   {
     "name": "Light in the Attic",
     "url": "https://lightintheattic.net/collections/new-releases",
-    "mode": "not checked yet",
+    "mode": "needs attention",
     "count": 0,
-    "error": "Run GitHub Actions to collect entries"
+    "error": "No matching release links; source may need a selector update"
   },
   {
     "name": "Superior Viaduct",
     "url": "https://www.superiorviaduct.com/blogs/news",
-    "mode": "not checked yet",
-    "count": 0,
-    "error": "Run GitHub Actions to collect entries"
+    "mode": "native feed",
+    "count": 25,
+    "error": ""
   },
   {
     "name": "Tompkins Square",
     "url": "https://tompkinssquare.bandcamp.com/music",
-    "mode": "not checked yet",
-    "count": 0,
-    "error": "Run GitHub Actions to collect entries"
+    "mode": "page scan",
+    "count": 16,
+    "error": ""
   },
   {
     "name": "RVNG Intl.",
     "url": "https://igetrvng.com/blogs/news",
-    "mode": "not checked yet",
-    "count": 0,
-    "error": "Run GitHub Actions to collect entries"
+    "mode": "native feed",
+    "count": 25,
+    "error": ""
   },
   {
     "name": "Freedom to Spend",
     "url": "https://freedomtospend.bandcamp.com/music",
-    "mode": "not checked yet",
-    "count": 0,
-    "error": "Run GitHub Actions to collect entries"
+    "mode": "page scan",
+    "count": 10,
+    "error": ""
   },
   {
     "name": "Grapefruit Records",
     "url": "https://www.cherryred.co.uk/label/grapefruit",
-    "mode": "not checked yet",
+    "mode": "needs attention",
     "count": 0,
-    "error": "Run GitHub Actions to collect entries"
+    "error": "No matching release links; source may need a selector update"
   },
   {
     "name": "Captured Tracks",
     "url": "https://capturedtracks.com/",
-    "mode": "not checked yet",
+    "mode": "needs attention",
     "count": 0,
-    "error": "Run GitHub Actions to collect entries"
+    "error": "403 Client Error: Forbidden for url: https://capturedtracks.com/feed/; 403 Client Error: Forbidden for url: https://capturedtracks.com/"
   },
   {
     "name": "Cuneiform Records",
     "url": "https://cuneiformrecords.bandcamp.com/music",
-    "mode": "not checked yet",
-    "count": 0,
-    "error": "Run GitHub Actions to collect entries"
+    "mode": "page scan",
+    "count": 16,
+    "error": ""
   },
   {
     "name": "International Anthem",
     "url": "https://intlanthem.bandcamp.com/music",
-    "mode": "not checked yet",
-    "count": 0,
-    "error": "Run GitHub Actions to collect entries"
+    "mode": "page scan",
+    "count": 13,
+    "error": ""
   },
   {
     "name": "Bureau B",
     "url": "https://bureau-b.bandcamp.com/music",
-    "mode": "not checked yet",
+    "mode": "needs attention",
     "count": 0,
-    "error": "Run GitHub Actions to collect entries"
+    "error": "404 Client Error: Not Found for url: https://bureau-b.bandcamp.com/music"
   },
   {
     "name": "Drag City",
     "url": "https://www.dragcity.com/news",
-    "mode": "not checked yet",
-    "count": 0,
-    "error": "Run GitHub Actions to collect entries"
+    "mode": "page scan",
+    "count": 25,
+    "error": ""
   },
   {
     "name": "Sundazed",
     "url": "https://sundazed.com/sundazed-re-releases.aspx",
-    "mode": "not checked yet",
-    "count": 0,
-    "error": "Run GitHub Actions to collect entries"
+    "mode": "page scan",
+    "count": 15,
+    "error": ""
   },
   {
     "name": "Modern Harmonic",
     "url": "https://modernharmonic.bandcamp.com/music",
-    "mode": "not checked yet",
+    "mode": "needs attention",
     "count": 0,
-    "error": "Run GitHub Actions to collect entries"
+    "error": "404 Client Error: Not Found for url: https://modernharmonic.bandcamp.com/music"
   },
   {
     "name": "Omnivore Recordings",
     "url": "https://omnivorerecordings.com/",
-    "mode": "not checked yet",
-    "count": 0,
-    "error": "Run GitHub Actions to collect entries"
+    "mode": "native feed",
+    "count": 10,
+    "error": ""
   },
   {
     "name": "Rhino Records",
     "url": "https://www.rhino.com/news",
-    "mode": "not checked yet",
+    "mode": "needs attention",
     "count": 0,
-    "error": "Run GitHub Actions to collect entries"
+    "error": "403 Client Error: Forbidden for url: https://www.rhino.com/news"
   },
   {
     "name": "Third Man Records",
     "url": "https://thirdmanrecords.com/blogs/news",
-    "mode": "not checked yet",
-    "count": 0,
-    "error": "Run GitHub Actions to collect entries"
+    "mode": "native feed",
+    "count": 25,
+    "error": ""
   },
   {
     "name": "ECM Records",
     "url": "https://ecmrecords.com/",
-    "mode": "not checked yet",
-    "count": 0,
-    "error": "Run GitHub Actions to collect entries"
+    "mode": "native feed",
+    "count": 10,
+    "error": ""
   },
   {
     "name": "Blue Note",
     "url": "https://www.bluenote.com/news/",
-    "mode": "not checked yet",
-    "count": 0,
-    "error": "Run GitHub Actions to collect entries"
+    "mode": "native feed",
+    "count": 10,
+    "error": ""
   },
   {
     "name": "Cherry Red",
     "url": "https://www.cherryred.co.uk/",
-    "mode": "not checked yet",
+    "mode": "needs attention",
     "count": 0,
-    "error": "Run GitHub Actions to collect entries"
+    "error": "No matching release links; source may need a selector update"
+  },
+  {
+    "name": "Flying Nun Records",
+    "url": "https://flyingnun.bandcamp.com/music",
+    "mode": "needs attention",
+    "count": 0,
+    "error": "No matching release links; source may need a selector update"
+  },
+  {
+    "name": "Slumberland Records",
+    "url": "https://slumberlandrecords.bandcamp.com/music",
+    "mode": "needs attention",
+    "count": 0,
+    "error": "404 Client Error: Not Found for url: https://slumberlandrecords.bandcamp.com/music"
   },
   {
     "name": "Blonde Medicine",
     "url": "https://www.blondemedicine.com/news",
-    "mode": "not checked yet",
+    "mode": "needs attention",
     "count": 0,
-    "error": "Run GitHub Actions to collect entries"
+    "error": "400 Client Error: Bad Request for url: https://www.blondemedicine.com/news?format=rss; No matching release links; source may need a selector update"
   },
   {
     "name": "Stand Up! Records",
     "url": "https://standuprecords.com/",
-    "mode": "not checked yet",
-    "count": 0,
-    "error": "Run GitHub Actions to collect entries"
+    "mode": "page scan",
+    "count": 19,
+    "error": ""
   },
   {
     "name": "PGF Records",
     "url": "https://www.prettygoodfriends.com/pages/pgf-records",
-    "mode": "not checked yet",
-    "count": 0,
-    "error": "Run GitHub Actions to collect entries"
+    "mode": "page scan",
+    "count": 8,
+    "error": ""
   },
   {
     "name": "Aspecialthing Records",
     "url": "https://aspecialthing.bandcamp.com/music",
-    "mode": "not checked yet",
-    "count": 0,
-    "error": "Run GitHub Actions to collect entries"
+    "mode": "page scan",
+    "count": 15,
+    "error": ""
   },
   {
     "name": "800 Pound Gorilla",
     "url": "https://800poundgorillamedia.com/news/",
-    "mode": "not checked yet",
-    "count": 0,
-    "error": "Run GitHub Actions to collect entries"
+    "mode": "native feed",
+    "count": 25,
+    "error": ""
   },
   {
     "name": "Monkey Barrel Records",
     "url": "https://www.monkeybarrelrecords.com/",
-    "mode": "not checked yet",
+    "mode": "needs attention",
     "count": 0,
-    "error": "Run GitHub Actions to collect entries"
+    "error": "No matching release links; source may need a selector update"
   },
   {
     "name": "The Comedy Bureau",
     "url": "https://thecomedybureau.com/shows/comedy-album/",
-    "mode": "not checked yet",
-    "count": 0,
-    "error": "Run GitHub Actions to collect entries"
+    "mode": "native feed",
+    "count": 25,
+    "error": ""
   }
 ]
