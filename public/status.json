@@ -198,8 +198,8 @@
   {
     "name": "The Comedy Bureau",
     "url": "https://thecomedybureau.com/shows/comedy-album/",
-    "mode": "native feed",
-    "count": 25,
-    "error": ""
+    "mode": "needs attention",
+    "count": 0,
+    "error": "HTTPSConnectionPool(host='thecomedybureau.com', port=443): Max retries exceeded with url: /shows/comedy-album/feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='thecomedyb; HTTPSConnectionPool(host='thecomedybureau.com', port=443): Max retries exceeded with url: /shows/comedy-album/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='thecomedybureau"
   }
 ]
