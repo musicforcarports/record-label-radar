@@ -1,0 +1,167 @@
+[
+  {
+    "name": "Numero Group",
+    "url": "https://numerogroup.com/",
+    "pattern": "/products/[^/]+"
+  },
+  {
+    "name": "Light in the Attic",
+    "url": "https://lightintheattic.net/collections/new-releases",
+    "pattern": "/products/[^/]+"
+  },
+  {
+    "name": "Superior Viaduct",
+    "url": "https://www.superiorviaduct.com/blogs/news",
+    "feed": "https://www.superiorviaduct.com/blogs/news.atom",
+    "pattern": "/blogs/news/[^/]+"
+  },
+  {
+    "name": "Tompkins Square",
+    "url": "https://tompkinssquare.bandcamp.com/music",
+    "pattern": "/album/[^/]+"
+  },
+  {
+    "name": "RVNG Intl.",
+    "url": "https://igetrvng.com/blogs/news",
+    "feed": "https://igetrvng.com/blogs/news.atom",
+    "pattern": "/blogs/news/[^/]+"
+  },
+  {
+    "name": "Freedom to Spend",
+    "url": "https://freedomtospend.bandcamp.com/music",
+    "pattern": "/album/[^/]+"
+  },
+  {
+    "name": "Grapefruit Records",
+    "url": "https://www.cherryred.co.uk/label/grapefruit",
+    "pattern": "/product/|/products/"
+  },
+  {
+    "name": "Captured Tracks",
+    "url": "https://capturedtracks.com/",
+    "feed": "https://capturedtracks.com/feed/",
+    "pattern": "/news/[^/]+|/[^/]+/[^/]+/[^/]+/"
+  },
+  {
+    "name": "Cuneiform Records",
+    "url": "https://cuneiformrecords.bandcamp.com/music",
+    "pattern": "/album/[^/]+"
+  },
+  {
+    "name": "International Anthem",
+    "url": "https://intlanthem.bandcamp.com/music",
+    "pattern": "/album/[^/]+"
+  },
+  {
+    "name": "Bureau B",
+    "url": "https://bureau-b.bandcamp.com/music",
+    "pattern": "/album/[^/]+"
+  },
+  {
+    "name": "Drag City",
+    "url": "https://www.dragcity.com/news",
+    "pattern": "/news/[^/]+"
+  },
+  {
+    "name": "Sundazed",
+    "url": "https://sundazed.com/sundazed-re-releases.aspx",
+    "pattern": "/[^/]+\\.aspx$",
+    "exclude": "category|checkout|login|cart|search|re-releases|contact|about|privacy|shipping|account|wishlist|artists|labels|gift|format|genre|vinyl-records|new-releases"
+  },
+  {
+    "name": "Modern Harmonic",
+    "url": "https://modernharmonic.bandcamp.com/music",
+    "pattern": "/album/[^/]+"
+  },
+  {
+    "name": "Omnivore Recordings",
+    "url": "https://omnivorerecordings.com/",
+    "feed": "https://omnivorerecordings.com/feed/",
+    "pattern": "/shop/[^/]+|/releases/[^/]+|/news/[^/]+"
+  },
+  {
+    "name": "Rhino Records",
+    "url": "https://www.rhino.com/news",
+    "pattern": "/article/[^/]+"
+  },
+  {
+    "name": "Third Man Records",
+    "url": "https://thirdmanrecords.com/blogs/news",
+    "feed": "https://thirdmanrecords.com/blogs/news.atom",
+    "pattern": "/blogs/news/[^/]+"
+  },
+  {
+    "name": "ECM Records",
+    "url": "https://ecmrecords.com/",
+    "feed": "https://ecmrecords.com/feed/",
+    "pattern": "/product/[^/]+|/news/[^/]+"
+  },
+  {
+    "name": "Blue Note",
+    "url": "https://www.bluenote.com/news/",
+    "feed": "https://www.bluenote.com/feed/",
+    "pattern": "/news/[^/]+|/[^/]+-releases?-[^/]+"
+  },
+  {
+    "name": "Cherry Red",
+    "url": "https://www.cherryred.co.uk/",
+    "pattern": "/product/|/products/"
+  },
+  {
+    "name": "Flying Nun Records",
+    "url": "https://flyingnun.bandcamp.com/music",
+    "pattern": "/album/[^/]+"
+  },
+  {
+    "name": "Slumberland Records",
+    "url": "https://slumberlandrecords.bandcamp.com/music",
+    "pattern": "/album/[^/]+"
+  },
+  {
+    "name": "Blonde Medicine",
+    "group": "comedy",
+    "url": "https://www.blondemedicine.com/news",
+    "feed": "https://www.blondemedicine.com/news?format=rss",
+    "pattern": "/news/[^/]+"
+  },
+  {
+    "name": "Stand Up! Records",
+    "group": "comedy",
+    "url": "https://standuprecords.com/",
+    "pattern": "/products/[^/]+",
+    "exclude": "shirt|sticker|hat|mug|gift-card"
+  },
+  {
+    "name": "PGF Records",
+    "group": "comedy",
+    "url": "https://www.prettygoodfriends.com/pages/pgf-records",
+    "pattern": "/products/[^/]+"
+  },
+  {
+    "name": "Aspecialthing Records",
+    "group": "comedy",
+    "url": "https://aspecialthing.bandcamp.com/music",
+    "pattern": "/album/[^/]+"
+  },
+  {
+    "name": "800 Pound Gorilla",
+    "group": "comedy",
+    "url": "https://800poundgorillamedia.com/news/",
+    "feed": "https://store.800poundgorillamedia.com/blogs/the-laugh-button.atom",
+    "pattern": "/news/[^/]+|/article/[^/]+|/blog/[^/]+"
+  },
+  {
+    "name": "Monkey Barrel Records",
+    "group": "comedy",
+    "url": "https://www.monkeybarrelrecords.com/",
+    "pattern": "/product-page/[^/]+|/products/[^/]+"
+  },
+  {
+    "name": "The Comedy Bureau",
+    "group": "comedy",
+    "url": "https://thecomedybureau.com/shows/comedy-album/",
+    "feed": "https://thecomedybureau.com/shows/comedy-album/feed/",
+    "pattern": "/[^/]*comedy[^/]*album[^/]*[/]?$",
+    "exclude": "/shows/|/tag/|/category/"
+  }
+]

@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss version="2.0">
+  <channel>
+    <title>Record Label Radar – Comedy</title>
+    <link>https://example.com/record-label-radar/</link>
+    <description>Newly discovered label releases and announcements. Undated entries use first-seen dates.</description>
+    <language>en-us</language>
+    <lastBuildDate>Sun, 13 Dec 2026 05:30:02 GMT</lastBuildDate>
+  </channel>
+</rss>
