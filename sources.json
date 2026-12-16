@@ -1,167 +1,152 @@
 [
   {
-    "name": "Numero Group",
-    "url": "https://numerogroup.com/",
-    "pattern": "/products/[^/]+"
-  },
-  {
-    "name": "Light in the Attic",
-    "url": "https://lightintheattic.net/collections/new-releases",
-    "pattern": "/products/[^/]+"
-  },
-  {
-    "name": "Superior Viaduct",
-    "url": "https://www.superiorviaduct.com/blogs/news",
-    "feed": "https://www.superiorviaduct.com/blogs/news.atom",
-    "pattern": "/blogs/news/[^/]+"
-  },
-  {
-    "name": "Tompkins Square",
-    "url": "https://tompkinssquare.bandcamp.com/music",
-    "pattern": "/album/[^/]+"
-  },
-  {
-    "name": "RVNG Intl.",
-    "url": "https://igetrvng.com/blogs/news",
-    "feed": "https://igetrvng.com/blogs/news.atom",
-    "pattern": "/blogs/news/[^/]+"
-  },
-  {
-    "name": "Freedom to Spend",
-    "url": "https://freedomtospend.bandcamp.com/music",
-    "pattern": "/album/[^/]+"
-  },
-  {
-    "name": "Grapefruit Records",
-    "url": "https://www.cherryred.co.uk/label/grapefruit",
-    "pattern": "/product/|/products/"
+    "name": "Blue Note",
+    "slug": "blue-note",
+    "genre": "Jazz · Hard bop & modern sessions",
+    "group": "music",
+    "url": "https://www.bluenote.com/releases/",
+    "parser": "blue_note"
   },
   {
     "name": "Captured Tracks",
-    "url": "https://capturedtracks.com/",
-    "feed": "https://capturedtracks.com/feed/",
-    "pattern": "/news/[^/]+|/[^/]+/[^/]+/[^/]+/"
-  },
-  {
-    "name": "Cuneiform Records",
-    "url": "https://cuneiformrecords.bandcamp.com/music",
-    "pattern": "/album/[^/]+"
-  },
-  {
-    "name": "International Anthem",
-    "url": "https://intlanthem.bandcamp.com/music",
-    "pattern": "/album/[^/]+"
-  },
-  {
-    "name": "Bureau B",
-    "url": "https://bureau-b.bandcamp.com/music",
-    "pattern": "/album/[^/]+"
+    "slug": "captured-tracks",
+    "genre": "Indie rock · Post-punk",
+    "group": "music",
+    "url": "https://capturedtracks.bandcamp.com/music",
+    "parser": "bandcamp"
   },
   {
     "name": "Drag City",
-    "url": "https://www.dragcity.com/news",
-    "pattern": "/news/[^/]+"
-  },
-  {
-    "name": "Sundazed",
-    "url": "https://sundazed.com/sundazed-re-releases.aspx",
-    "pattern": "/[^/]+\\.aspx$",
-    "exclude": "category|checkout|login|cart|search|re-releases|contact|about|privacy|shipping|account|wishlist|artists|labels|gift|format|genre|vinyl-records|new-releases"
-  },
-  {
-    "name": "Modern Harmonic",
-    "url": "https://modernharmonic.bandcamp.com/music",
-    "pattern": "/album/[^/]+"
-  },
-  {
-    "name": "Omnivore Recordings",
-    "url": "https://omnivorerecordings.com/",
-    "feed": "https://omnivorerecordings.com/feed/",
-    "pattern": "/shop/[^/]+|/releases/[^/]+|/news/[^/]+"
-  },
-  {
-    "name": "Rhino Records",
-    "url": "https://www.rhino.com/news",
-    "pattern": "/article/[^/]+"
-  },
-  {
-    "name": "Third Man Records",
-    "url": "https://thirdmanrecords.com/blogs/news",
-    "feed": "https://thirdmanrecords.com/blogs/news.atom",
-    "pattern": "/blogs/news/[^/]+"
-  },
-  {
-    "name": "ECM Records",
-    "url": "https://ecmrecords.com/",
-    "feed": "https://ecmrecords.com/feed/",
-    "pattern": "/product/[^/]+|/news/[^/]+"
-  },
-  {
-    "name": "Blue Note",
-    "url": "https://www.bluenote.com/news/",
-    "feed": "https://www.bluenote.com/feed/",
-    "pattern": "/news/[^/]+|/[^/]+-releases?-[^/]+"
-  },
-  {
-    "name": "Cherry Red",
-    "url": "https://www.cherryred.co.uk/",
-    "pattern": "/product/|/products/"
+    "slug": "drag-city",
+    "genre": "Offbeat rock · Songwriters",
+    "group": "music",
+    "url": "https://www.dragcity.com/products",
+    "parser": "drag_city"
   },
   {
     "name": "Flying Nun Records",
+    "slug": "flying-nun",
+    "genre": "New Zealand indie · Guitar pop",
+    "group": "music",
     "url": "https://flyingnun.bandcamp.com/music",
-    "pattern": "/album/[^/]+"
+    "parser": "bandcamp"
+  },
+  {
+    "name": "Grapefruit Records",
+    "slug": "grapefruit",
+    "genre": "British psych · Sixties pop",
+    "group": "music",
+    "url": "https://www.cherryred.co.uk/label/grapefruit",
+    "parser": "listing",
+    "selector": "a.product-item-top[href]",
+    "pattern": "^/[^?]+"
+  },
+  {
+    "name": "Numero Group",
+    "slug": "numero-group",
+    "genre": "Rare soul · Underground reissues",
+    "group": "music",
+    "url": "https://numerogroup.bandcamp.com/music",
+    "parser": "bandcamp"
+  },
+  {
+    "name": "Omnivore Recordings",
+    "slug": "omnivore",
+    "genre": "Power pop · Archival recordings",
+    "group": "music",
+    "url": "https://omnivorerecordings.com/",
+    "parser": "listing",
+    "selector": "a[href*=\"/shop/\"]:not(.product-hover-link)",
+    "pattern": "^/shop/[^/]+$"
   },
   {
     "name": "Slumberland Records",
-    "url": "https://slumberlandrecords.bandcamp.com/music",
-    "pattern": "/album/[^/]+"
+    "slug": "slumberland",
+    "genre": "Jangle pop · Indie pop",
+    "group": "music",
+    "url": "https://slumberlandrecs.bandcamp.com/music",
+    "parser": "bandcamp"
   },
   {
-    "name": "Blonde Medicine",
-    "group": "comedy",
-    "url": "https://www.blondemedicine.com/news",
-    "feed": "https://www.blondemedicine.com/news?format=rss",
-    "pattern": "/news/[^/]+"
+    "name": "Sundazed",
+    "slug": "sundazed",
+    "genre": "Garage rock · Surf & psychedelia",
+    "group": "music",
+    "url": "https://sundazed.com/new-releases-1270.aspx",
+    "parser": "sundazed"
   },
   {
-    "name": "Stand Up! Records",
-    "group": "comedy",
-    "url": "https://standuprecords.com/",
-    "pattern": "/products/[^/]+",
-    "exclude": "shirt|sticker|hat|mug|gift-card"
-  },
-  {
-    "name": "PGF Records",
-    "group": "comedy",
-    "url": "https://www.prettygoodfriends.com/pages/pgf-records",
-    "pattern": "/products/[^/]+"
-  },
-  {
-    "name": "Aspecialthing Records",
-    "group": "comedy",
-    "url": "https://aspecialthing.bandcamp.com/music",
-    "pattern": "/album/[^/]+"
+    "name": "Tompkins Square",
+    "slug": "tompkins-square",
+    "genre": "Folk · Acoustic guitar & roots",
+    "group": "music",
+    "url": "https://tompkinssquare.bandcamp.com/music",
+    "parser": "bandcamp"
   },
   {
     "name": "800 Pound Gorilla",
+    "slug": "800-pound-gorilla",
+    "genre": "Comedy news & releases",
     "group": "comedy",
     "url": "https://800poundgorillamedia.com/news/",
-    "feed": "https://store.800poundgorillamedia.com/blogs/the-laugh-button.atom",
-    "pattern": "/news/[^/]+|/article/[^/]+|/blog/[^/]+"
+    "parser": "rss",
+    "feed": "https://store.800poundgorillamedia.com/blogs/the-laugh-button.atom"
+  },
+  {
+    "name": "Aspecialthing Records",
+    "slug": "aspecialthing",
+    "genre": "Independent comedy albums",
+    "group": "comedy",
+    "url": "https://aspecialthing.bandcamp.com/music",
+    "parser": "bandcamp"
+  },
+  {
+    "name": "Blonde Medicine",
+    "slug": "blonde-medicine",
+    "genre": "Stand-up recordings",
+    "group": "comedy",
+    "url": "https://blondemedicine.bandcamp.com/music",
+    "parser": "bandcamp"
   },
   {
     "name": "Monkey Barrel Records",
+    "slug": "monkey-barrel",
+    "genre": "Live comedy from Edinburgh",
     "group": "comedy",
-    "url": "https://www.monkeybarrelrecords.com/",
-    "pattern": "/product-page/[^/]+|/products/[^/]+"
+    "url": "https://www.monkeybarrelrecords.com/shop",
+    "parser": "listing",
+    "selector": "a[href*=\"/product-page/\"]",
+    "title_selector": "[data-hook=\"product-item-name\"]",
+    "pattern": "^/product-page/[^/]+$"
+  },
+  {
+    "name": "PGF Records",
+    "slug": "pgf",
+    "genre": "Comedy records",
+    "group": "comedy",
+    "url": "https://www.prettygoodfriends.com/pages/pgf-records",
+    "parser": "listing",
+    "selector": "a.product-card__link[href]",
+    "pattern": "^/products/[^/]+$"
+  },
+  {
+    "name": "Stand Up! Records",
+    "slug": "stand-up",
+    "genre": "Stand-up & comedy reissues",
+    "group": "comedy",
+    "url": "https://standuprecords.com/",
+    "parser": "listing",
+    "selector": "a[href*=\"/products/\"]",
+    "pattern": "^/products/[^/]+$",
+    "exclude": "shirt|sticker|hat-|mug|gift-card|pin-set|parody-tract|comic-book|bag-of-mystery|party-pack"
   },
   {
     "name": "The Comedy Bureau",
+    "slug": "comedy-bureau",
+    "genre": "Comedy album coverage",
     "group": "comedy",
     "url": "https://thecomedybureau.com/shows/comedy-album/",
-    "feed": "https://thecomedybureau.com/shows/comedy-album/feed/",
-    "pattern": "/[^/]*comedy[^/]*album[^/]*[/]?$",
-    "exclude": "/shows/|/tag/|/category/"
+    "parser": "rss",
+    "feed": "https://thecomedybureau.com/shows/comedy-album/feed/"
   }
 ]
