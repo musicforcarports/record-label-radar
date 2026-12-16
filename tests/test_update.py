@@ -61,6 +61,161 @@ class TestRadar(unittest.TestCase):
         items = update.read_page(dict(name="Sundazed", parser="sundazed"), page)
         self.assertEqual([x["title"] for x in items], ["Artist — Album"])
 
+    def test_comedy_window(self):
+        today = update.dt.date(2026, 12, 16)
+        rec = update.album_record
+        records = [
+            rec("First", "Comic — Title", "https://example.org/1", "2026-12-08"),
+            rec("Second", "COMIC - Title", "https://example.org/2", "2026-12-08"),
+            rec("First", "Comic — Older", "https://example.org/3", "2026-09-17"),
+            rec("First", "Comic — Next", "https://example.org/4", "2026-12-17"),
+            rec("First", "Comic — Newest", "https://example.org/5", "2026-12-16"),
+            rec(
+                "First", "Comic — Skit - Single", "https://example.org/6", "2026-12-13"
+            ),
+            rec("First", "Comic — Last day", "https://example.org/7", "2026-09-18"),
+            {"group": "comedy", "title": "Undated"},
+            {"group": "music", "title": "Not comedy"},
+        ]
+        out = update.recent_albums(records, today)
+        self.assertEqual(
+            [x["title"] for x in out],
+            ["Comic — Newest", "Comic — Title", "Comic — Last day"],
+        )
+        self.assertEqual(records[0]["id"], records[1]["id"])
+
+    def test_starter_only_on_first_run(self):
+        import tempfile
+        from unittest.mock import patch
+
+        with tempfile.TemporaryDirectory() as d, patch.object(update, "ROOT", Path(d)):
+            p = Path(d, "jazz-cache.json")
+            Path(d, "radar-starter.json").write_text('{"jazz":{"initial":1}}')
+            self.assertEqual(update.read_catalog(p), {"initial": 1})
+            p.write_text('{"new":2}')
+            self.assertEqual(update.read_catalog(p), {"new": 2})
+            p.write_text("{}")
+            self.assertEqual(update.read_catalog(p), {})
+
+    def test_store_cleanup(self):
+        s = dict(name="Stand Up! Records", slug="stand-up")
+        old = update.entry(s, "Dad-style baseball hat", "https://example.com/cap")
+        album = update.entry(
+            s, "David Cross - Bigger and Blackerer", "https://example.com/lp"
+        )
+        self.assertEqual(list(update.visible(s, [old, album])), [album])
+
+    def test_album_cache(self):
+        import tempfile
+        from unittest.mock import patch
+
+        with tempfile.TemporaryDirectory() as d, patch.object(
+            update, "OUT", Path(d)
+        ), patch.object(update, "ROOT", Path(d)):
+            date = update.NOW.date().isoformat()
+            first = update.album_record(
+                "A", "One — Record", "https://test.example/a", date
+            )
+            second = update.album_record(
+                "B", "Other — Special", "https://test.example/b", date
+            )
+            jobs = {
+                "https://test.example/a": ("A", "first"),
+                "https://test.example/b": ("B", "second"),
+            }
+            with patch.object(
+                update, "album_candidates", return_value=jobs
+            ), patch.object(
+                update,
+                "album_details",
+                side_effect=[{"album": first}, {"album": second}],
+            ):
+                results = update.comedy_albums([], [])
+                self.assertEqual(len(results), 2)
+            with patch.object(update, "album_candidates", return_value={}):
+                self.assertEqual(results, update.comedy_albums([], []))
+            station = dict(
+                name="New Comedy Albums",
+                slug="comedy",
+                genre="Comedy",
+                aggregate=True,
+                url="https://example.org/",
+            )
+            update.write_feed(station, results, "https://example.org")
+            root = ET.parse(Path(d) / "comedy.xml")
+            self.assertEqual(root.findtext("channel/title"), "New Comedy Albums")
+            self.assertEqual(
+                set(n.text for n in root.findall("channel/item/category")), {"A", "B"}
+            )
+            with self.assertRaises(ValueError):
+                update.write_feed(
+                    station, [dict(first, group="music")], "https://example.org"
+                )
+
+    def test_jazz_balance(self):
+        day = update.dt.date(2026, 12, 16)
+        records = []
+        for label in update.JAZZ_LABELS:
+            for i in range(7):
+                records.append(
+                    update.jazz_item(
+                        label,
+                        "audio" if i < 4 else "reissue",
+                        f"{label} — Album {i}",
+                        "https://example.com/album",
+                        (day - update.dt.timedelta(days=i)).isoformat(),
+                    )
+                )
+        records.append(
+            update.jazz_item(
+                "Blue Note",
+                "audio",
+                "Band — Future",
+                "https://example.com/album",
+                "2026-12-17",
+            )
+        )
+        out = update.balanced_jazz(records + records, day)
+        self.assertEqual(len(out), 20)
+        self.assertEqual(len(set(e["id"] for e in out)), 20)
+        for label in update.JAZZ_LABELS:
+            self.assertEqual(sum(e["label"] == label for e in out), 4)
+        self.assertEqual(
+            sum(e["kind"] == "reissue" and e["label"] == "Blue Note" for e in out), 2
+        )
+        self.assertFalse(any("Future" in e["title"] for e in out))
+        self.assertIsNone(
+            update.jazz_item(
+                "ECM",
+                "ecm",
+                "Artist — Ambient Soundscapes",
+                "https://example.com/u",
+                "2026-10-10",
+            )
+        )
+        self.assertEqual(
+            update.balanced_jazz(records, day + update.dt.timedelta(days=400)), []
+        )
+
+    def test_jazz_outage(self):
+        import tempfile
+        from unittest.mock import patch
+
+        day = update.NOW.date()
+        with tempfile.TemporaryDirectory() as d, patch.object(
+            update, "OUT", Path(d)
+        ), patch.object(update, "ROOT", Path(d)):
+            seed = update.jazz_item(
+                "ECM", "ecm", "Quartet — Live", "https://example.com/x", day.isoformat()
+            )
+            Path(d, "jazz-cache.json").write_text(
+                json.dumps({"https://example.com/x": {"record": seed}})
+            )
+            with patch.object(
+                update, "fetch", side_effect=ValueError("simulated outage")
+            ):
+                self.assertEqual(update.jazz_albums([]), [seed])
+
     def test_migration_and_failure(self):
         import tempfile
         from unittest.mock import patch
@@ -71,7 +226,13 @@ class TestRadar(unittest.TestCase):
             url = "https://test.example/" + s["slug"]
             return [update.entry(s, "Artist & Band — Test record", url)], ""
 
-        with tempfile.TemporaryDirectory() as d, patch.object(update, "OUT", Path(d)):
+        with tempfile.TemporaryDirectory() as d, patch.object(
+            update, "OUT", Path(d)
+        ), patch.object(update, "album_candidates", return_value={}), patch.object(
+            update, "jazz_jobs", return_value={}
+        ), patch.object(
+            update, "fetch", side_effect=RuntimeError("offline")
+        ):
             out = Path(d)
             for filename in ["feed.xml", "comedy.xml"]:
                 (out / filename).write_text("legacy")
@@ -86,7 +247,7 @@ class TestRadar(unittest.TestCase):
                 update.main()
             self.assertEqual(
                 {p.name for p in out.glob("*.xml")},
-                {s["slug"] + ".xml" for s in sources},
+                {s["slug"] + ".xml" for s in sources} | {"comedy.xml", "jazz.xml"},
             )
             original = (out / "state.json").read_bytes()
             self.assertEqual(json.loads(original)[0]["first_seen"], old["first_seen"])

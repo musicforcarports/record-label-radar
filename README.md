@@ -1,20 +1,41 @@
 # Record Label Radar
 
-Each label or publication has its own independent RSS feed. Choose any of the 10 music labels or expand the comedy section for 7 more sources. There is no combined feed.
+[Choose a feed](https://musicforcarports.github.io/record-label-radar/) · [Jazz Radar](https://musicforcarports.github.io/record-label-radar/jazz.xml) · [New Comedy Albums](https://musicforcarports.github.io/record-label-radar/comedy.xml) · [Workflow runs](https://github.com/musicforcarports/record-label-radar/actions)
 
-[Open the feed directory](https://musicforcarports.github.io/record-label-radar/) · [Check the latest run](https://github.com/musicforcarports/record-label-radar/actions)
+## Update the existing GitHub repository
 
-## Install this update once
+1. Unzip the download and open [Upload files on main](https://github.com/musicforcarports/record-label-radar/upload/main).
+2. Drag `update.py`, `radar-starter.json`, `README.md` and the `tests` folder onto the upload page together. Check that `update.py` is at the top level and the test appears as `tests/test_update.py`. Leave all other files in the repository in place. No hidden files are needed.
+3. Choose **Commit changes** on `main`. The existing workflow will run and then refresh the feeds every six hours. Check the [Actions tab](https://github.com/musicforcarports/record-label-radar/actions) for successful update and deploy jobs.
+4. Open the [feed directory](https://musicforcarports.github.io/record-label-radar/). Press **Copy RSS** beside a station and paste its address into Manual Play. Repeat for each station you want. If the browser blocks clipboard access, copy the selected text manually.
 
-1. Unzip the download. Open [Upload files on the existing main branch](https://github.com/musicforcarports/record-label-radar/upload/main).
-2. Drag the three files and the `tests` folder together into the upload area. The list should show `update.py`, `sources.json`, `README.md` and `tests/test_update.py` at those exact paths. If you see a folder name in front of all four paths, remove the uploads and drag the contents of that folder instead.
-3. Commit the changes to `main`. The existing Update Record Label Radar workflow runs on this change and remains scheduled every six hours. Leave the existing workflow, requirements and public folder in place.
-4. After both update and deploy succeed, open the directory and select **Copy RSS** beside each label you want. Paste one URL at a time into Manual Play’s RSS source field. If your browser blocks clipboard access, the page selects the address for manual copying.
-5. Remove your previous Record Label Radar subscriptions from Manual Play. The update retires `feed.xml` and `comedy.xml`. Existing subscriptions cannot switch themselves to a particular label. Analog Africa remains a separate subscription outside this project.
+## Choose your stations
+
+**Shortlist** opens with Jazz Radar and New Comedy Albums, followed by nine music labels in alphabetical order. Tompkins Square is the folk pick. Select an album or entry count to preview the titles.
+
+**All feeds** shows all 19 choices, including Blue Note by itself and the seven individual comedy sources. The original 17 addresses still work. The directory does not change subscriptions in Manual Play. If you prefer fewer repeats, use Jazz Radar alone for jazz and New Comedy Albums alone for comedy.
+
+## Jazz Radar
+
+https://musicforcarports.github.io/record-label-radar/jazz.xml
+
+The feed includes up to four releases apiece from Blue Note, Impulse!, ECM, Jazz Dispensary and International Anthem. Dated releases and reissues from the last 365 days qualify. Titles are deduplicated and sorted newest first. When available, Blue Note gets two contemporary titles and two Classic Vinyl reissues.
+
+The update checks label catalogs, Bandcamp, the Blue Note and Verve stores, and linked Apple album metadata. It selects records from ECM’s jazz category, skips tagged ambient, drone and classical material, and checks the release dates of new pressings. Genre tags are incomplete, and the feed cannot guarantee how every album sounds. A label can have fewer than four qualifying albums.
+
+## New Comedy Albums
+
+https://musicforcarports.github.io/record-label-radar/comedy.xml
+
+The comedy feed covers the last 90 days, up to 40 titles. It uses label audio listings, Bandcamp, store release dates and Apple album metadata. It skips undated material and excludes announcements without audio album evidence.
+
+## Maintenance
+
+`radar-starter.json` supplies dated album records on the first run. After that, separate caches for jazz and comedy preserve eligible entries through temporary outages. The music and comedy source lists retain their original URLs and can also include older catalog entries. The built-in checks verify that each individual feed contains only its source. Run `python -m unittest discover -s tests` for offline tests or `python update.py` for a live refresh with the existing dependencies installed. GitHub Pages publishes the public folder. SITE_URL can override the default base address.
 
 ## Individual addresses
 
-Each address becomes available after the first successful deployment.
+These individual feeds keep their existing addresses.
 
 ### Music
 
@@ -56,10 +77,3 @@ Each address becomes available after the first successful deployment.
 - **The Comedy Bureau**  
   https://musicforcarports.github.io/record-label-radar/comedy-bureau.xml
 
-## How updates work
-
-The generator reads label catalogs and publication feeds, then writes a separate RSS 2.0 file for each source. Each feed shows up to 20 distinct titles. A first scan can include older records. For listings without dates the timestamp records first discovery. Availability in a music service and matching in Manual Play can vary.
-
-The cache keeps up to 200 entries per selected source and reuses existing IDs and discovery dates when links match. Entries from the previous configuration are separated by source. New catalog data replaces legacy news and shop listings in the visible feed. Each source retains its previous entries during temporary outages. If a feed has never returned entries, its card shows a notice. Expand any card for the source link, feed address, recent titles and any collection error.
-
-To check a build locally in a copy of the repository, install the existing dependencies with `python -m pip install -r requirements.txt`. Run `python -m unittest discover -s tests` for offline tests or `python update.py` to fetch the sources and rebuild the site. The generator uses the configured SITE_URL or the repository’s GitHub Pages address. The public/status.json file records the count and last error for each source.
