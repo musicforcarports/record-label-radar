@@ -1,0 +1,75 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+  <channel>
+    <title>PGF Records</title>
+    <link>https://www.prettygoodfriends.com/pages/pgf-records</link>
+    <description>Comedy records · PGF Records. Undated entries use the discovery date.</description>
+    <language>en-us</language>
+    <lastBuildDate>Wed, 16 Dec 2026 15:39:24 GMT</lastBuildDate>
+    <atom:link href="https://musicforcarports.github.io/record-label-radar/pgf.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Eugene Mirman: Here Comes The Whimsy</title>
+      <link>https://www.prettygoodfriends.com/products/eugene</link>
+      <description>Eugene Mirman: Here Comes The Whimsy · PGF Records</description>
+      <category>PGF Records</category>
+      <guid isPermaLink="false">0b51a7193333bf607f8d3fa4e2a49c07a78d495ef19698cb24055df5947a7db1</guid>
+      <pubDate>Sun, 13 Dec 2026 16:48:27 GMT</pubDate>
+    </item>
+    <item>
+      <title>Janet McNamara: Not Smart Enough</title>
+      <link>https://www.prettygoodfriends.com/products/janet</link>
+      <description>Janet McNamara: Not Smart Enough · PGF Records</description>
+      <category>PGF Records</category>
+      <guid isPermaLink="false">cd1efd6505011ade2ac4703e2ce271c30bd321c08941048e6aca52679bb5f703</guid>
+      <pubDate>Sun, 13 Dec 2026 16:48:27 GMT</pubDate>
+    </item>
+    <item>
+      <title>Jon Glaser's Soothing Meditations for the Solitary Dog</title>
+      <link>https://www.prettygoodfriends.com/products/jon-glasers-soothing-meditations-for-the-solitary-dog-vinyl</link>
+      <description>Jon Glaser&amp;#x27;s Soothing Meditations for the Solitary Dog · PGF Records</description>
+      <category>PGF Records</category>
+      <guid isPermaLink="false">5637a1411168bee8631b31cd25d3f4c3076da42f3e754e4f59fa1cd526de19b6</guid>
+      <pubDate>Sun, 13 Dec 2026 16:48:27 GMT</pubDate>
+    </item>
+    <item>
+      <title>Bobcat Goldthwait: Soldier for Christ</title>
+      <link>https://www.prettygoodfriends.com/products/bobcat-goldthwait-soldier-for-christ-vinyl</link>
+      <description>Bobcat Goldthwait: Soldier for Christ · PGF Records</description>
+      <category>PGF Records</category>
+      <guid isPermaLink="false">2d63d7a97c49a862727cc9b4731cdd3b3e3c25384d631845e2f1f3a0fe5ba522</guid>
+      <pubDate>Sun, 13 Dec 2026 16:48:27 GMT</pubDate>
+    </item>
+    <item>
+      <title>Maeve Higgins: A Very Special Woman</title>
+      <link>https://www.prettygoodfriends.com/products/maeve-higgins-a-very-special-woman-tiny-casket-music-box</link>
+      <description>Maeve Higgins: A Very Special Woman · PGF Records</description>
+      <category>PGF Records</category>
+      <guid isPermaLink="false">75d37e2a5c3e7fcf56af62deb5258c5accc6082f1c485241bd3ad5de04288444</guid>
+      <pubDate>Sun, 13 Dec 2026 16:48:27 GMT</pubDate>
+    </item>
+    <item>
+      <title>Derrick Brown: A Close Shave With Heaven</title>
+      <link>https://www.prettygoodfriends.com/products/derrick-brown-a-close-shave-with-heaven-vinyl</link>
+      <description>Derrick Brown: A Close Shave With Heaven · PGF Records</description>
+      <category>PGF Records</category>
+      <guid isPermaLink="false">cf12cd23c01ceea59e1f4c82d46ee78fc414fab3532958427287358c675c2ee5</guid>
+      <pubDate>Sun, 13 Dec 2026 16:48:27 GMT</pubDate>
+    </item>
+    <item>
+      <title>Zach Zimmerman: Surprise Me</title>
+      <link>https://www.prettygoodfriends.com/products/zach</link>
+      <description>Zach Zimmerman: Surprise Me · PGF Records</description>
+      <category>PGF Records</category>
+      <guid isPermaLink="false">4d92d371777f29abe92bbc0e587a09415da6c14ebcd32d05906d14e8ee64a5ad</guid>
+      <pubDate>Sun, 13 Dec 2026 16:48:27 GMT</pubDate>
+    </item>
+    <item>
+      <title>Clare O'Kane: Everything I Know How To Do</title>
+      <link>https://www.prettygoodfriends.com/products/clare</link>
+      <description>Clare O&amp;#x27;Kane: Everything I Know How To Do · PGF Records</description>
+      <category>PGF Records</category>
+      <guid isPermaLink="false">2155b457359ae5b4c0ae53e27b2fd3b51da7735219d6018123c7859c361f86e8</guid>
+      <pubDate>Sun, 13 Dec 2026 16:48:27 GMT</pubDate>
+    </item>
+  </channel>
+</rss>

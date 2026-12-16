@@ -1,0 +1,59 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+  <channel>
+    <title>Monkey Barrel Records</title>
+    <link>https://www.monkeybarrelrecords.com/shop</link>
+    <description>Live comedy from Edinburgh · Monkey Barrel Records. Undated entries use the discovery date.</description>
+    <language>en-us</language>
+    <lastBuildDate>Wed, 16 Dec 2026 15:39:24 GMT</lastBuildDate>
+    <atom:link href="https://musicforcarports.github.io/record-label-radar/monkey-barrel.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Amy Matthews: Commute With The Foxes</title>
+      <link>https://www.monkeybarrelrecords.com/product-page/amy-matthews-commute-with-the-foxes</link>
+      <description>Amy Matthews: Commute With The Foxes · Monkey Barrel Records</description>
+      <category>Monkey Barrel Records</category>
+      <guid isPermaLink="false">1b162b8181aed00cd96423edf8bec411cc05a9b8c9521d96e19d63866b8b187c</guid>
+      <pubDate>Wed, 16 Dec 2026 15:39:24 GMT</pubDate>
+    </item>
+    <item>
+      <title>Vittorio Angelone: Translations (Heavyweight Black Vinyl LP &amp; Digital)</title>
+      <link>https://www.monkeybarrelrecords.com/product-page/vittorio-angelone-translations-heavyweight-black-vinyl</link>
+      <description>Vittorio Angelone: Translations (Heavyweight Black Vinyl LP &amp;amp; Digital) · Monkey Barrel Records</description>
+      <category>Monkey Barrel Records</category>
+      <guid isPermaLink="false">8edddb33ed3e9fcfc04980f24bbf94701fffd0d712098050768974074102df5b</guid>
+      <pubDate>Wed, 16 Dec 2026 15:39:24 GMT</pubDate>
+    </item>
+    <item>
+      <title>John-Luke Roberts: It Is Better (Brick Red Vinyl LP / Digital only available)</title>
+      <link>https://www.monkeybarrelrecords.com/product-page/john-luke-roberts-it-is-better-brick-red-vinyl-lp</link>
+      <description>John-Luke Roberts: It Is Better (Brick Red Vinyl LP / Digital only available) · Monkey Barrel Records</description>
+      <category>Monkey Barrel Records</category>
+      <guid isPermaLink="false">21d21e07ff04907af6a00c5fdf9ece3bc9d3c94ac600d6bd377846e0e8fa245a</guid>
+      <pubDate>Wed, 16 Dec 2026 15:39:24 GMT</pubDate>
+    </item>
+    <item>
+      <title>Olga Koch: If/Then (Gatefold Pink Vinyl LP + Digital Download)</title>
+      <link>https://www.monkeybarrelrecords.com/product-page/olga-koch-if-then-gatefold-pink-vinyl-lp</link>
+      <description>Olga Koch: If/Then (Gatefold Pink Vinyl LP + Digital Download) · Monkey Barrel Records</description>
+      <category>Monkey Barrel Records</category>
+      <guid isPermaLink="false">4739a034fa0499c43edd16d308899f75339faecfd9dcbae5c51ce4d157e22467</guid>
+      <pubDate>Wed, 16 Dec 2026 15:39:24 GMT</pubDate>
+    </item>
+    <item>
+      <title>Ari Eldjárn: Eagle Fire Iron (Frosted Clear Vinyl LP + Digital Download)</title>
+      <link>https://www.monkeybarrelrecords.com/product-page/ari-eldjárn-eagle-fire-iron-frosted-clear-vinyl-lp</link>
+      <description>Ari Eldjárn: Eagle Fire Iron (Frosted Clear Vinyl LP + Digital Download) · Monkey Barrel Records</description>
+      <category>Monkey Barrel Records</category>
+      <guid isPermaLink="false">e55e173bcaa4dd5bb3ca08fe70c5396e76d52dbb48cc5da54e6f3e02ae00135d</guid>
+      <pubDate>Wed, 16 Dec 2026 15:39:24 GMT</pubDate>
+    </item>
+    <item>
+      <title>John Kearns: Double Take &amp; Fade Away (Yellow Vinyl LP + Digital Download)</title>
+      <link>https://www.monkeybarrelrecords.com/product-page/john-kearns-double-take-fade-away-transparent-yellow-vinyl-lp</link>
+      <description>John Kearns: Double Take &amp;amp; Fade Away (Yellow Vinyl LP + Digital Download) · Monkey Barrel Records</description>
+      <category>Monkey Barrel Records</category>
+      <guid isPermaLink="false">13eae305fbce17a1990e0837d5c59af57f898f3e33bafa2cdab8095816f6840f</guid>
+      <pubDate>Wed, 16 Dec 2026 15:39:24 GMT</pubDate>
+    </item>
+  </channel>
+</rss>
