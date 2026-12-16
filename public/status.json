@@ -123,7 +123,7 @@
     "name": "Stand Up! Records",
     "url": "https://standuprecords.com/",
     "file": "stand-up.xml",
-    "count": 15,
+    "count": 13,
     "found": 15,
     "error": ""
   },
@@ -132,7 +132,25 @@
     "url": "https://thecomedybureau.com/shows/comedy-album/",
     "file": "comedy-bureau.xml",
     "count": 20,
-    "found": 25,
+    "found": 0,
+    "error": "HTTPSConnectionPool(host='thecomedybureau.com', port=443): Max retries exceeded with url: /shows/comedy-album/feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='thecomedyb"
+  },
+  {
+    "name": "Jazz Radar",
+    "url": "https://musicforcarports.github.io/record-label-radar/jazz.xml",
+    "file": "jazz.xml",
+    "count": 20,
+    "found": 20,
+    "aggregate": true,
+    "error": ""
+  },
+  {
+    "name": "New Comedy Albums",
+    "url": "https://musicforcarports.github.io/record-label-radar/comedy.xml",
+    "file": "comedy.xml",
+    "count": 15,
+    "found": 15,
+    "aggregate": true,
     "error": ""
   }
 ]
