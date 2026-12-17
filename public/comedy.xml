@@ -5,7 +5,7 @@
     <link>https://musicforcarports.github.io/record-label-radar/#comedy</link>
     <description>Recent comedy albums with confirmed release dates, newest first. Updated from label catalogs and audio listings.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 16 Dec 2026 19:07:08 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 01:27:19 GMT</lastBuildDate>
     <atom:link href="https://musicforcarports.github.io/record-label-radar/comedy.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Ron Funches — Eat Cookies &amp; Die</title>
@@ -118,14 +118,6 @@
       <category>800 Pound Gorilla</category>
       <guid isPermaLink="false">61af8f9592a81685f24330bd3a1d802fb4179c0bd00f42828382dc6e4fafcf94</guid>
       <pubDate>Fri, 25 Sep 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Cameron Esposito — Four Pills</title>
-      <link>https://music.apple.com/us/album/four-pills/6807547081</link>
-      <description>Cameron Esposito — Four Pills • 800 Pound Gorilla • Released September 18, 2026</description>
-      <category>800 Pound Gorilla</category>
-      <guid isPermaLink="false">929a604350d8a27f6978de25ff70f9c9c4df99e06571c91a5adfdaf98195bfc1</guid>
-      <pubDate>Fri, 18 Sep 2026 00:00:00 GMT</pubDate>
     </item>
   </channel>
 </rss>
