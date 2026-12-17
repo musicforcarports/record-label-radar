@@ -132,8 +132,8 @@
     "url": "https://thecomedybureau.com/shows/comedy-album/",
     "file": "comedy-bureau.xml",
     "count": 20,
-    "found": 25,
-    "error": ""
+    "found": 0,
+    "error": "HTTPSConnectionPool(host='thecomedybureau.com', port=443): Max retries exceeded with url: /shows/comedy-album/feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='thecomedyb"
   },
   {
     "name": "Jazz Radar",
