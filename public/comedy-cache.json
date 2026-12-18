@@ -59,6 +59,11 @@
     },
     "retry": "2026-12-19"
   },
+  "discovery:match:arjbarkerthemindfield": {
+    "label": "Blonde Medicine",
+    "resolved": {},
+    "retry": "2026-12-21"
+  },
   "discovery:match:dereksheenunrelatable": {
     "label": "Blonde Medicine",
     "resolved": {},
@@ -74,6 +79,21 @@
     "resolved": {},
     "retry": "2026-12-21"
   },
+  "discovery:match:goodcopradcopsquintyourears": {
+    "label": "Burn This Records",
+    "resolved": {
+      "7756c4954b87bc5d3a8d46a269ca11405c1e8a7dcd7f8c8d43b515bca5c22c63": {
+        "group": "comedy",
+        "id": "7756c4954b87bc5d3a8d46a269ca11405c1e8a7dcd7f8c8d43b515bca5c22c63",
+        "label": "Burn This Records",
+        "link": "https://music.apple.com/us/album/squint-your-ears/6791798130",
+        "published": "2026-08-07T00:00:00+00:00",
+        "summary": "Good Cop / Rad Cop — Squint Your Ears • Burn This Records • Released August 07, 2026",
+        "title": "Good Cop / Rad Cop — Squint Your Ears"
+      }
+    },
+    "retry": "2027-01-01"
+  },
   "discovery:match:heathershawalrightseeya": {
     "label": "Burn This Records",
     "resolved": {
@@ -88,6 +108,11 @@
       }
     },
     "retry": "2027-01-01"
+  },
+  "discovery:match:katezasowskigarbageplate": {
+    "label": "Aspecialthing Records",
+    "resolved": {},
+    "retry": "2026-12-21"
   },
   "discovery:match:katienovotnysonofyourdreams": {
     "label": "Burn This Records",
@@ -125,6 +150,21 @@
         "published": "2026-12-04T00:00:00+00:00",
         "summary": "Reid Pegram — Thick Moranis • Burn This Records • Released December 04, 2026",
         "title": "Reid Pegram — Thick Moranis"
+      }
+    },
+    "retry": "2027-01-01"
+  },
+  "discovery:match:salcalannimentalspillness": {
+    "label": "Burn This Records",
+    "resolved": {
+      "b7b31df2eae002ed000247ae3865b5fa0013362b4b23e1f9c684f2730f6617ad": {
+        "group": "comedy",
+        "id": "b7b31df2eae002ed000247ae3865b5fa0013362b4b23e1f9c684f2730f6617ad",
+        "label": "Burn This Records",
+        "link": "https://music.apple.com/us/album/mental-spillness/6770169889",
+        "published": "2026-07-10T00:00:00+00:00",
+        "summary": "Sal Calanni — Mental Spillness • Burn This Records • Released July 10, 2026",
+        "title": "Sal Calanni — Mental Spillness"
       }
     },
     "retry": "2027-01-01"
