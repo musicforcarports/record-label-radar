@@ -2,12 +2,15 @@
 
 [Choose a feed](https://musicforcarports.github.io/record-label-radar/) · [Jazz Radar](https://musicforcarports.github.io/record-label-radar/jazz.xml) · [New Comedy Albums](https://musicforcarports.github.io/record-label-radar/comedy.xml) · [Workflow runs](https://github.com/musicforcarports/record-label-radar/actions)
 
-## Update the existing GitHub repository
+## Update from an iPhone or computer
 
-1. Unzip the download and open [Upload files on main](https://github.com/musicforcarports/record-label-radar/upload/main).
-2. Drag `update.py`, `radar-starter.json`, `README.md` and the `tests` folder onto the upload page together. Check that `update.py` is at the top level and the test appears as `tests/test_update.py`. Leave all other files in the repository in place. No hidden files are needed.
-3. Choose **Commit changes** on `main`. The existing workflow will run and then refresh the feeds every six hours. Check the [Actions tab](https://github.com/musicforcarports/record-label-radar/actions) for successful update and deploy jobs.
-4. Open the [feed directory](https://musicforcarports.github.io/record-label-radar/). Press **Copy RSS** beside a station and paste its address into Manual Play. Repeat for each station you want. If the browser blocks clipboard access, copy the selected text manually.
+1. Download and unzip this package in the Files app (tap the ZIP).
+2. In Safari, open [Upload files on main](https://github.com/musicforcarports/record-label-radar/upload/main).
+3. Choose the **update.py** and **README.md** files in the extracted folder. Confirm their paths are at the repository root, then commit the changes.
+4. The updated offline test is also included in the tests folder. If you maintain the repository tests, open [Upload into tests](https://github.com/musicforcarports/record-label-radar/upload/main/tests), choose **test_update.py** inside the extracted tests folder, and commit. If your workflow runs tests before deployment, update this file as well before rerunning it.
+5. Check the [Actions tab](https://github.com/musicforcarports/record-label-radar/actions) for a successful update and Pages deploy. Refresh the [feed directory](https://musicforcarports.github.io/record-label-radar/) to see the album count.
+
+Do not delete or replace the existing sources.json, radar-starter.json, requirements.txt, public cache, or workflow files. This is an incremental update. The same comedy.xml address will continue working in Manual Play; no subscription change is needed.
 
 ## Choose your stations
 
@@ -27,11 +30,15 @@ The update checks label catalogs, Bandcamp, the Blue Note and Verve stores, and 
 
 https://musicforcarports.github.io/record-label-radar/comedy.xml
 
-The comedy feed covers the last 90 days, up to 40 titles. It uses label audio listings, Bandcamp, store release dates and Apple album metadata. It skips undated material and excludes announcements without audio album evidence.
+The combined comedy feed now covers the last **180 days**, up to **100 albums**. It retains all seven original comedy sources and adds discovery from Comedy Dynamics, Comedy Records, Goat Song Records, Burn This Records, Rhizome / Helium Comedy, the iTunes comedy chart, and Apple Music catalog searches (including rotating searches for artists). Additional sources appear in the combined feed, not as extra individual stations. Catalog pages and search results may not expose every release.
+
+The update checks release dates, rejects future/expired entries, rejects singles, EPs, podcasts, trailers and video-only catalog announcements when detectable, deduplicates albums, and prioritizes direct Apple Music album links over Bandcamp or store links where an exact match exists. Bandcamp-only albums are retained when a direct Apple album can't be verified. Some genre or release-type metadata may be incomplete and the feed does not promise 100 qualifying albums. Manual Play controls its own import and display behavior.
+
+A small verified seed set is embedded in the updated script so the existing feed starts with more albums even if some sites are briefly unavailable. The seed titles expire naturally, and prior eligible starter albums are merged into the cache without overwriting current records.
 
 ## Maintenance
 
-`radar-starter.json` supplies dated album records on the first run. After that, separate caches for jazz and comedy preserve eligible entries through temporary outages. The music and comedy source lists retain their original URLs and can also include older catalog entries. The built-in checks verify that each individual feed contains only its source. Run `python -m unittest discover -s tests` for offline tests or `python update.py` for a live refresh with the existing dependencies installed. GitHub Pages publishes the public folder. SITE_URL can override the default base address.
+`radar-starter.json` supplies dated album records on the first run. After that, separate caches for jazz and comedy preserve eligible entries through temporary outages. The music and comedy source lists retain their original URLs and can also include older catalog entries. The built-in checks verify that each individual feed contains only its source. Run `python -m unittest discover -s tests` for offline tests or `python update.py` for a live refresh with the existing dependencies installed. The upgrade does not add dependencies. The packaged tests cover the new window, capacity, duplicate handling, Apple metadata validation, and preservation of cached albums during outages. GitHub Pages publishes the public folder. SITE_URL can override the default base address.
 
 ## Individual addresses
 
