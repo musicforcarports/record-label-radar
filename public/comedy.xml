@@ -3,10 +3,18 @@
   <channel>
     <title>New Comedy Albums</title>
     <link>https://musicforcarports.github.io/record-label-radar/#comedy</link>
-    <description>Recent comedy albums with confirmed release dates, newest first. Updated from label catalogs and audio listings.</description>
+    <description>Recent comedy albums with confirmed release dates from label catalogs, independent artists and Apple Music discovery, newest first.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 18 Dec 2026 01:27:17 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 03:24:18 GMT</lastBuildDate>
     <atom:link href="https://musicforcarports.github.io/record-label-radar/comedy.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Jonnie W. — Right Where You Belong</title>
+      <link>https://music.apple.com/us/album/right-where-you-belong/6841158989</link>
+      <description>Jonnie W. — Right Where You Belong • iTunes Comedy Chart • Released December 17, 2026</description>
+      <category>iTunes Comedy Chart</category>
+      <guid isPermaLink="false">c2d5304c7b270a23ef74700e31b22673bacb197e0e7d0537c597c74c7e35ba5b</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
     <item>
       <title>Dustin Nickerson — Is That Your Dad?!</title>
       <link>https://dustinnickerson.bandcamp.com/album/is-that-your-dad</link>
@@ -30,6 +38,22 @@
       <category>800 Pound Gorilla</category>
       <guid isPermaLink="false">a3c60f921148a061fdeca9bd8ea2d5651c8db1aacd6a3f766fc115d6f44bfc84</guid>
       <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Reid Pegram — Thick Moranis</title>
+      <link>https://music.apple.com/us/album/thick-moranis/6829489148</link>
+      <description>Reid Pegram — Thick Moranis • Burn This Records • Released December 04, 2026</description>
+      <category>Burn This Records</category>
+      <guid isPermaLink="false">2065950fc60f62669750e8319f5c2b20a0fd092c2f100ec54f907c099ef5bacb</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Demetri Martin — Standup Comedy for Christmas</title>
+      <link>https://music.apple.com/us/album/standup-comedy-for-christmas/6828999039</link>
+      <description>Demetri Martin — Standup Comedy for Christmas • iTunes Comedy Chart • Released November 28, 2026</description>
+      <category>iTunes Comedy Chart</category>
+      <guid isPermaLink="false">ff9ee5d77bebcc8b0eca29a438ab66bb3f3297e94664cb4e0400f83939ae0f67</guid>
+      <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>Anjelah Johnson-Reyes — Ugly Baby</title>
@@ -57,11 +81,19 @@
     </item>
     <item>
       <title>The MANDAL Man — $$$$$$</title>
-      <link>https://themandalman.bandcamp.com/album/-</link>
+      <link>https://music.apple.com/us/album/%24%24%24%24%24%24/6819858917</link>
       <description>The MANDAL Man — $$$$$$ • Blonde Medicine • Released November 20, 2026</description>
       <category>Blonde Medicine</category>
       <guid isPermaLink="false">48845bad7ffb69008ce187f1c44a2ba9b715c7aa49d24df902b7f1549cbc0722</guid>
       <pubDate>Fri, 20 Nov 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Chad Daniels — Empty Nester</title>
+      <link>https://music.apple.com/us/album/empty-nester/6839310763</link>
+      <description>Chad Daniels — Empty Nester • Viva Pictures • Released November 14, 2026</description>
+      <category>Viva Pictures</category>
+      <guid isPermaLink="false">b9454d6d79015f4491b7d4923f1fe98b957d1d604ecc45ba66b693e590d047e1</guid>
+      <pubDate>Sat, 14 Nov 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>Brian Bates — Worried</title>
@@ -80,16 +112,56 @@
       <pubDate>Fri, 13 Nov 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>Punkie Johnson — Long Tiddie Short Story</title>
-      <link>https://punkiejohnson.bandcamp.com/album/long-tiddie-short-story</link>
-      <description>Punkie Johnson — Long Tiddie Short Story • Blonde Medicine • Released November 13, 2026</description>
+      <title>Punkie Johnson — Long Tiddie, Short Story</title>
+      <link>https://music.apple.com/us/album/long-tiddie-short-story/6824983070</link>
+      <description>Punkie Johnson — Long Tiddie, Short Story • Blonde Medicine • Released November 13, 2026</description>
       <category>Blonde Medicine</category>
       <guid isPermaLink="false">deeabbc0550e5a86285849a5e0edfc146aca7a3d01ea1ff28a22da62e2680503</guid>
       <pubDate>Fri, 13 Nov 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
+      <title>Chris Alan — Gotta Be Honest</title>
+      <link>https://music.apple.com/us/album/gotta-be-honest/6826405685</link>
+      <description>Chris Alan — Gotta Be Honest • Comedy Dynamics • Released November 06, 2026</description>
+      <category>Comedy Dynamics</category>
+      <guid isPermaLink="false">41b6005579fee9ea78d835a47cf8411ec95756fe9659afd868e5142d473f6f39</guid>
+      <pubDate>Fri, 06 Nov 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Neal Brennan — Blocks</title>
+      <link>https://music.apple.com/us/album/blocks/6828022707</link>
+      <description>Neal Brennan — Blocks • Goat Song Records • Released November 02, 2026</description>
+      <category>Goat Song Records</category>
+      <guid isPermaLink="false">8fc72850ae5e8d21ff2b2a8daf0050eead243bf7bae0940bbf68d4d0063145a9</guid>
+      <pubDate>Mon, 02 Nov 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Heather Shaw — Alright, See Ya!</title>
+      <link>https://music.apple.com/us/album/alright-see-ya/6813677982</link>
+      <description>Heather Shaw — Alright, See Ya! • Burn This Records • Released October 30, 2026</description>
+      <category>Burn This Records</category>
+      <guid isPermaLink="false">6ad3ea156f8d1fc96df93aecb721eaa378d5f3fcde36db7996658a00cd2732c0</guid>
+      <pubDate>Fri, 30 Oct 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Jim Jefferies — I Swear To God</title>
+      <link>https://music.apple.com/us/album/i-swear-to-god/6820748888</link>
+      <description>Jim Jefferies — I Swear To God • iTunes Comedy Chart • Released October 26, 2026</description>
+      <category>iTunes Comedy Chart</category>
+      <guid isPermaLink="false">c151dff999461434988fa35df9bd58413dcd9fbf5ffaf56db160ab8171ffac04</guid>
+      <pubDate>Mon, 26 Oct 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>J. Will — Keepin' It Will</title>
+      <link>https://music.apple.com/us/album/keepin-it-will/6817491508</link>
+      <description>J. Will — Keepin' It Will • Comedy Dynamics • Released October 23, 2026</description>
+      <category>Comedy Dynamics</category>
+      <guid isPermaLink="false">5a6a396f697e2b03eae405787f855c3d26e7ce4a6afab9ffc224549ce8e60d75</guid>
+      <pubDate>Fri, 23 Oct 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
       <title>Ryan Sickler — Live &amp; Alive</title>
-      <link>https://ryansickler.bandcamp.com/album/live-alive</link>
+      <link>https://music.apple.com/us/album/live-alive/6825842690</link>
       <description>Ryan Sickler — Live &amp; Alive • Blonde Medicine • Released October 23, 2026</description>
       <category>Blonde Medicine</category>
       <guid isPermaLink="false">e7884f9806525a397a6f747959087d1eba252ee4c37d4359cbbd00fcbbc77a1b</guid>
@@ -112,6 +184,14 @@
       <pubDate>Fri, 09 Oct 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
+      <title>Katie Novotny — Son of Your Dreams</title>
+      <link>https://music.apple.com/us/album/son-of-your-dreams/6777603886</link>
+      <description>Katie Novotny — Son of Your Dreams • Burn This Records • Released October 02, 2026</description>
+      <category>Burn This Records</category>
+      <guid isPermaLink="false">52b0257484472d26846f807c5a6a8d129e8d42f85f54df105b21009f224147fd</guid>
+      <pubDate>Fri, 02 Oct 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
       <title>Liam Withnail — Big Strong Boy</title>
       <link>https://music.apple.com/us/album/big-strong-boy/6812833701</link>
       <description>Liam Withnail — Big Strong Boy • 800 Pound Gorilla • Released October 02, 2026</description>
@@ -126,6 +206,302 @@
       <category>800 Pound Gorilla</category>
       <guid isPermaLink="false">61af8f9592a81685f24330bd3a1d802fb4179c0bd00f42828382dc6e4fafcf94</guid>
       <pubDate>Fri, 25 Sep 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Cameron Esposito — Four Pills</title>
+      <link>https://music.apple.com/us/album/four-pills/6807547081</link>
+      <description>Cameron Esposito — Four Pills • 800 Pound Gorilla • Released September 18, 2026</description>
+      <category>800 Pound Gorilla</category>
+      <guid isPermaLink="false">929a604350d8a27f6978de25ff70f9c9c4df99e06571c91a5adfdaf98195bfc1</guid>
+      <pubDate>Fri, 18 Sep 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Vanessa Gonzalez — Mamona</title>
+      <link>https://aspecialthing.bandcamp.com/album/mamona</link>
+      <description>Vanessa Gonzalez — Mamona • Aspecialthing Records • Released September 15, 2026</description>
+      <category>Aspecialthing Records</category>
+      <guid isPermaLink="false">11814668ba395cd8a950a183526bcddded43d845a9b92a0b3776f273e6b8f5a3</guid>
+      <pubDate>Tue, 15 Sep 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Derek Sheen — Unrelatable</title>
+      <link>https://dereksheen.bandcamp.com/album/unrelatable</link>
+      <description>Derek Sheen — Unrelatable • Blonde Medicine • Released September 11, 2026</description>
+      <category>Blonde Medicine</category>
+      <guid isPermaLink="false">f4eeaab6dd5c4fb422d906eeb52db5e583479ba1202fc37f6c0473d67197916c</guid>
+      <pubDate>Fri, 11 Sep 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Gallagher — Best of Gallagher</title>
+      <link>https://music.apple.com/us/album/best-of-gallagher/6807424432</link>
+      <description>Gallagher — Best of Gallagher • 800 Pound Gorilla • Released September 11, 2026</description>
+      <category>800 Pound Gorilla</category>
+      <guid isPermaLink="false">030985d61353b589bf1c473012389fef5d545697de19bd7e615d9784e16b6917</guid>
+      <pubDate>Fri, 11 Sep 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Gallagher — Gallagher Live</title>
+      <link>https://music.apple.com/us/album/gallagher-live/6807422987</link>
+      <description>Gallagher — Gallagher Live • 800 Pound Gorilla • Released September 11, 2026</description>
+      <category>800 Pound Gorilla</category>
+      <guid isPermaLink="false">6711fac51cea8dd034e2f050aa8115f73e554adc22da5ee71eb1a26d47f067df</guid>
+      <pubDate>Fri, 11 Sep 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Gallagher — Looking for Intelligent Life</title>
+      <link>https://music.apple.com/us/album/looking-for-intelligent-life/6807113145</link>
+      <description>Gallagher — Looking for Intelligent Life • 800 Pound Gorilla • Released September 11, 2026</description>
+      <category>800 Pound Gorilla</category>
+      <guid isPermaLink="false">cb4621176cf2545b47c165d00f949e1818c943b5841a91c18ed90e3560f7d19d</guid>
+      <pubDate>Fri, 11 Sep 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Connor Burns — Gallus</title>
+      <link>https://music.apple.com/us/album/gallus/6801155143</link>
+      <description>Connor Burns — Gallus • 800 Pound Gorilla • Released August 28, 2026</description>
+      <category>800 Pound Gorilla</category>
+      <guid isPermaLink="false">097c9a1fdf2705982b7c00b1dc6aa409940dee9564fb4deb522e8c80f3e84f53</guid>
+      <pubDate>Fri, 28 Aug 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Gianmarco Soresi — He Don't Miss! (A Full Hour of Crowd Work)</title>
+      <link>https://gianmarcosoresi.bandcamp.com/album/he-dont-miss-a-full-hour-of-crowd-work</link>
+      <description>Gianmarco Soresi — He Don't Miss! (A Full Hour of Crowd Work) • Blonde Medicine • Released August 28, 2026</description>
+      <category>Blonde Medicine</category>
+      <guid isPermaLink="false">b1baaf5cc1e4bd3b6e7f06dec554b5d748d6f9fbb35999536f1fba7932e59d4a</guid>
+      <pubDate>Fri, 28 Aug 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Kumail Nanjiani — Night Thoughts</title>
+      <link>https://music.apple.com/us/album/night-thoughts/6803215960</link>
+      <description>Kumail Nanjiani — Night Thoughts • 800 Pound Gorilla • Released August 28, 2026</description>
+      <category>800 Pound Gorilla</category>
+      <guid isPermaLink="false">e85c8cfe69d15c647d8ab603f7fcc0aca02a3d04756bf6cd37d2a118e05fd826</guid>
+      <pubDate>Fri, 28 Aug 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Russell Howard — Recalibrate</title>
+      <link>https://music.apple.com/us/album/recalibrate/6800751488</link>
+      <description>Russell Howard — Recalibrate • 800 Pound Gorilla • Released August 28, 2026</description>
+      <category>800 Pound Gorilla</category>
+      <guid isPermaLink="false">6efddfaaef97772cea5b5d44363d9b5d5cb4893804aed2d75c5a4f23b71558fb</guid>
+      <pubDate>Fri, 28 Aug 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Sebastian Maniscalco — It Ain't Right</title>
+      <link>https://music.apple.com/us/album/it-aint-right/6797634354</link>
+      <description>Sebastian Maniscalco — It Ain't Right • 800 Pound Gorilla • Released August 21, 2026</description>
+      <category>800 Pound Gorilla</category>
+      <guid isPermaLink="false">a89a11bf1553ad100e3c63d57bd8fe5f4333b4cbd18ff02299813fd98185f966</guid>
+      <pubDate>Fri, 21 Aug 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Nato Green — The Darkest Hour</title>
+      <link>https://natogreen.bandcamp.com/album/the-darkest-hour</link>
+      <description>Nato Green — The Darkest Hour • Blonde Medicine • Released August 14, 2026</description>
+      <category>Blonde Medicine</category>
+      <guid isPermaLink="false">2c4d99abe20a58b33421427af136c1600e01b1d7e011e2863464871dd3b472c0</guid>
+      <pubDate>Fri, 14 Aug 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Nikki Glaser — Good Girl</title>
+      <link>https://music.apple.com/us/album/good-girl/6798360504</link>
+      <description>Nikki Glaser — Good Girl • 800 Pound Gorilla • Released August 14, 2026</description>
+      <category>800 Pound Gorilla</category>
+      <guid isPermaLink="false">6e4f521d8c4d0b1bf5c37631221a7b8bd6c4890fa7eb256f0ba792204322e928</guid>
+      <pubDate>Fri, 14 Aug 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Rosebud Baker — The Mother Lode</title>
+      <link>https://music.apple.com/us/album/the-mother-lode/6795555209</link>
+      <description>Rosebud Baker — The Mother Lode • 800 Pound Gorilla • Released August 14, 2026</description>
+      <category>800 Pound Gorilla</category>
+      <guid isPermaLink="false">de485aa6fcea9a0f3b99aacbe65e4a97324a080de265162c4ce6dc78c9a3ae99</guid>
+      <pubDate>Fri, 14 Aug 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Tammy Pescatelli — Mrs. Saturday Night</title>
+      <link>https://music.apple.com/us/album/mrs-saturday-night/6786468134</link>
+      <description>Tammy Pescatelli — Mrs. Saturday Night • Git-R-Done Records • Released August 11, 2026</description>
+      <category>Git-R-Done Records</category>
+      <guid isPermaLink="false">6ac12243462269edae2dd3f6974df614b7005e484a5c2015374443779ca4b8c2</guid>
+      <pubDate>Tue, 11 Aug 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Leanne Morgan — Unspeakable Things (A Netflix Comedy Special)</title>
+      <link>https://music.apple.com/us/album/unspeakable-things-a-netflix-comedy-special/6800191808</link>
+      <description>Leanne Morgan — Unspeakable Things (A Netflix Comedy Special) • Apple Music discovery • Released August 10, 2026</description>
+      <category>Apple Music discovery</category>
+      <guid isPermaLink="false">cf17f253ff1308047e8fa7a0e0eba297ce2aa1dac9d49f990ba61bbd47d0cc1d</guid>
+      <pubDate>Mon, 10 Aug 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Anthony Rodia — Laugh Till It Hurts</title>
+      <link>https://music.apple.com/us/album/laugh-till-it-hurts/6794038261</link>
+      <description>Anthony Rodia — Laugh Till It Hurts • Comedy Dynamics • Released August 07, 2026</description>
+      <category>Comedy Dynamics</category>
+      <guid isPermaLink="false">5513ee82d65ac1b91a340f0d41901223893a5b41ab4077c00610cdb4c3625fbc</guid>
+      <pubDate>Fri, 07 Aug 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Brendan Eyre — Alive and Well</title>
+      <link>https://music.apple.com/us/album/alive-and-well/6792862992</link>
+      <description>Brendan Eyre — Alive and Well • 800 Pound Gorilla • Released August 07, 2026</description>
+      <category>800 Pound Gorilla</category>
+      <guid isPermaLink="false">82ec9b013add30bcf73a5b33d362fd0694f954ea7e486d9fb72c6aed5ce05011</guid>
+      <pubDate>Fri, 07 Aug 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Charlie Berens — Neighborly</title>
+      <link>https://music.apple.com/us/album/neighborly/6792866326</link>
+      <description>Charlie Berens — Neighborly • 800 Pound Gorilla • Released August 07, 2026</description>
+      <category>800 Pound Gorilla</category>
+      <guid isPermaLink="false">847f75731ae471aec33225b8f9c914eed384f59066120d6b00942317128f0534</guid>
+      <pubDate>Fri, 07 Aug 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Good Cop / Rad Cop — Squint Your Ears</title>
+      <link>https://burnthisrecords.bandcamp.com/album/squint-your-ears-2</link>
+      <description>Good Cop / Rad Cop — Squint Your Ears • Burn This Records • Released August 07, 2026</description>
+      <category>Burn This Records</category>
+      <guid isPermaLink="false">7756c4954b87bc5d3a8d46a269ca11405c1e8a7dcd7f8c8d43b515bca5c22c63</guid>
+      <pubDate>Fri, 07 Aug 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Sheng Wang — Purple (A Netflix Comedy Special)</title>
+      <link>https://music.apple.com/us/album/purple-a-netflix-comedy-special/6799540999</link>
+      <description>Sheng Wang — Purple (A Netflix Comedy Special) • Apple Music discovery • Released August 07, 2026</description>
+      <category>Apple Music discovery</category>
+      <guid isPermaLink="false">810397f31c4aeb06f934b3ef1b5e0e5c5fa8bf766162595f854014e1877294a6</guid>
+      <pubDate>Fri, 07 Aug 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Jeff Dunham — Jeff Dunham's 250th Red, White, and Blue Birthday Special</title>
+      <link>https://music.apple.com/us/album/jeff-dunhams-250th-red-white-and-blue-birthday-special/6793198001</link>
+      <description>Jeff Dunham — Jeff Dunham's 250th Red, White, and Blue Birthday Special • Apple Music discovery • Released July 31, 2026</description>
+      <category>Apple Music discovery</category>
+      <guid isPermaLink="false">bcac680bb27fb48b4a19a1db114720299425d9442c506d2964b06d57482069f9</guid>
+      <pubDate>Fri, 31 Jul 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Russell Howard — Lubricant</title>
+      <link>https://music.apple.com/us/album/lubricant/6789188766</link>
+      <description>Russell Howard — Lubricant • 800 Pound Gorilla • Released July 31, 2026</description>
+      <category>800 Pound Gorilla</category>
+      <guid isPermaLink="false">ffc64e86aa209c369e877b6e2a567de92df23ccf05c2e1665265d2bd735cbbe6</guid>
+      <pubDate>Fri, 31 Jul 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Pete Holmes — I Am Not For Everyone</title>
+      <link>https://music.apple.com/us/album/i-am-not-for-everyone/6792605803</link>
+      <description>Pete Holmes — I Am Not For Everyone • iTunes Comedy Chart • Released July 27, 2026</description>
+      <category>iTunes Comedy Chart</category>
+      <guid isPermaLink="false">3d16688d9113a785bd133ef8b9528f188594a3295853349068da1ccd08d15635</guid>
+      <pubDate>Mon, 27 Jul 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Simon Brodkin — Screwed Up</title>
+      <link>https://music.apple.com/us/album/screwed-up/6788844582</link>
+      <description>Simon Brodkin — Screwed Up • 800 Pound Gorilla • Released July 24, 2026</description>
+      <category>800 Pound Gorilla</category>
+      <guid isPermaLink="false">a9997db93a0c7ddeb4629f5b61786d39dab5013cc01b80ddfcb3a64d9384a08d</guid>
+      <pubDate>Fri, 24 Jul 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Willie Macc — Good Dad, Bad Father</title>
+      <link>https://music.apple.com/us/album/good-dad-bad-father/6788133189</link>
+      <description>Willie Macc — Good Dad, Bad Father • 800 Pound Gorilla • Released July 24, 2026</description>
+      <category>800 Pound Gorilla</category>
+      <guid isPermaLink="false">c6fd6e8eb5134e7eeafc301b50155950c4862a19686fb8f37bc7a918ea748a94</guid>
+      <pubDate>Fri, 24 Jul 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Arj Barker — The Mind Field</title>
+      <link>https://arjbarker.bandcamp.com/album/the-mind-field</link>
+      <description>Arj Barker — The Mind Field • Blonde Medicine • Released July 21, 2026</description>
+      <category>Blonde Medicine</category>
+      <guid isPermaLink="false">0078378fb67dc2cd35e03cd3a89a8570053ca37bcaae73a7ca8a5c85751984a3</guid>
+      <pubDate>Tue, 21 Jul 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Brian Simpson — Live from The Mothership</title>
+      <link>https://music.apple.com/us/album/live-from-the-mothership/6782912058</link>
+      <description>Brian Simpson — Live from The Mothership • 800 Pound Gorilla • Released July 17, 2026</description>
+      <category>800 Pound Gorilla</category>
+      <guid isPermaLink="false">5a22b6efa41c8ee2b9e2824b5bd4c1115fd49a442e57cd275cc4bf9f33dd4a0c</guid>
+      <pubDate>Fri, 17 Jul 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Graham Kay — Pete &amp; Me</title>
+      <link>https://music.apple.com/us/album/pete-me/6788015856</link>
+      <description>Graham Kay — Pete &amp; Me • 800 Pound Gorilla • Released July 17, 2026</description>
+      <category>800 Pound Gorilla</category>
+      <guid isPermaLink="false">ed0d888502f0477ff16e4e332d65e54e28d54d0ee568d543e31511cbf152b1cc</guid>
+      <pubDate>Fri, 17 Jul 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Ophira Eisenberg — I Used to Be Nicer</title>
+      <link>https://music.apple.com/us/album/bad-mom/6780573297</link>
+      <description>Ophira Eisenberg — I Used to Be Nicer • Stark Raving Black • Released July 15, 2026</description>
+      <category>Stark Raving Black</category>
+      <guid isPermaLink="false">fb1f9162c366eba93fddc9fbbd3ffd2dc55f997dc69ee18484570daf476ab7da</guid>
+      <pubDate>Wed, 15 Jul 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Paula Poundstone — I Heart Jokes: Paula Tells Them in Boston</title>
+      <link>https://music.apple.com/us/album/i-heart-jokes-paula-tells-them-in-boston/6788124164</link>
+      <description>Paula Poundstone — I Heart Jokes: Paula Tells Them in Boston • Apple Music discovery • Released July 10, 2026</description>
+      <category>Apple Music discovery</category>
+      <guid isPermaLink="false">de3a10985437064e50ce8ec09442be9649574a02fd1bfb6d8b8906400ebdb1fe</guid>
+      <pubDate>Fri, 10 Jul 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Paula Poundstone — I Heart Jokes: Paula Tells Them in Maine</title>
+      <link>https://music.apple.com/us/album/i-heart-jokes-paula-tells-them-in-maine/6788128917</link>
+      <description>Paula Poundstone — I Heart Jokes: Paula Tells Them in Maine • Apple Music discovery • Released July 10, 2026</description>
+      <category>Apple Music discovery</category>
+      <guid isPermaLink="false">8e5166798485a07271645e169cbc943628b8a28775b64be4cdb333376b91a86b</guid>
+      <pubDate>Fri, 10 Jul 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Sal Calanni — Mental Spillness</title>
+      <link>https://burnthisrecords.bandcamp.com/album/mental-spillness</link>
+      <description>Sal Calanni — Mental Spillness • Burn This Records • Released July 10, 2026</description>
+      <category>Burn This Records</category>
+      <guid isPermaLink="false">b7b31df2eae002ed000247ae3865b5fa0013362b4b23e1f9c684f2730f6617ad</guid>
+      <pubDate>Fri, 10 Jul 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Tamsyn Kelly — Hot Titty Bungalow</title>
+      <link>https://music.apple.com/us/album/hot-titty-bungalow/6788122571</link>
+      <description>Tamsyn Kelly — Hot Titty Bungalow • 800 Pound Gorilla • Released July 10, 2026</description>
+      <category>800 Pound Gorilla</category>
+      <guid isPermaLink="false">cae2253f0077f7fe725435fed5631e5484006a95792b1673a7ee7edbdf16d017</guid>
+      <pubDate>Fri, 10 Jul 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Zack Lyman — Delightful</title>
+      <link>https://music.apple.com/us/album/delightful/6779362158</link>
+      <description>Zack Lyman — Delightful • Comedy Dynamics • Released July 03, 2026</description>
+      <category>Comedy Dynamics</category>
+      <guid isPermaLink="false">64252404d6051da8ac93d2fb1b1c44015dae1a689efa41928096626bade3937d</guid>
+      <pubDate>Fri, 03 Jul 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Bob the Drag Queen — At Caroline's NYC</title>
+      <link>https://music.apple.com/us/album/at-carolines-nyc/6774734686</link>
+      <description>Bob the Drag Queen — At Caroline's NYC • Comedy Dynamics • Released June 26, 2026</description>
+      <category>Comedy Dynamics</category>
+      <guid isPermaLink="false">cb17df3c02e588d2b520876ba67964dc8aeed3d3c37e2f5171c4a1c8254f4cba</guid>
+      <pubDate>Fri, 26 Jun 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Kate Zasowski — Garbage Plate</title>
+      <link>https://aspecialthing.bandcamp.com/album/garbage-plate</link>
+      <description>Kate Zasowski — Garbage Plate • Aspecialthing Records • Released June 26, 2026</description>
+      <category>Aspecialthing Records</category>
+      <guid isPermaLink="false">25512aa769d5ec1c87ba9127180fb5a3663ec2aaf4fceed3d9573faf283456ab</guid>
+      <pubDate>Fri, 26 Jun 2026 00:00:00 GMT</pubDate>
     </item>
   </channel>
 </rss>

@@ -1,7 +1,287 @@
 {
+  "discovery:chart-and-labels": {
+    "label": "Cross-label discovery",
+    "resolved": {
+      "2fc53c4cb83a4e16df552f3ddeff0b165e5e7373d47adf4826576deb1a6e90a6": {
+        "group": "comedy",
+        "id": "2fc53c4cb83a4e16df552f3ddeff0b165e5e7373d47adf4826576deb1a6e90a6",
+        "label": "iTunes Comedy Chart",
+        "link": "https://music.apple.com/us/album/eat-cookies-die/6836991088",
+        "published": "2026-12-11T00:00:00+00:00",
+        "summary": "Ron Funches — Eat Cookies & Die • iTunes Comedy Chart • Released December 11, 2026",
+        "title": "Ron Funches — Eat Cookies & Die"
+      },
+      "3d16688d9113a785bd133ef8b9528f188594a3295853349068da1ccd08d15635": {
+        "group": "comedy",
+        "id": "3d16688d9113a785bd133ef8b9528f188594a3295853349068da1ccd08d15635",
+        "label": "iTunes Comedy Chart",
+        "link": "https://music.apple.com/us/album/i-am-not-for-everyone/6792605803",
+        "published": "2026-07-27T00:00:00+00:00",
+        "summary": "Pete Holmes — I Am Not For Everyone • iTunes Comedy Chart • Released July 27, 2026",
+        "title": "Pete Holmes — I Am Not For Everyone"
+      },
+      "5513ee82d65ac1b91a340f0d41901223893a5b41ab4077c00610cdb4c3625fbc": {
+        "group": "comedy",
+        "id": "5513ee82d65ac1b91a340f0d41901223893a5b41ab4077c00610cdb4c3625fbc",
+        "label": "iTunes Comedy Chart",
+        "link": "https://music.apple.com/us/album/laugh-till-it-hurts/6794038261",
+        "published": "2026-08-07T00:00:00+00:00",
+        "summary": "Anthony Rodia — Laugh Till It Hurts • iTunes Comedy Chart • Released August 07, 2026",
+        "title": "Anthony Rodia — Laugh Till It Hurts"
+      },
+      "b9454d6d79015f4491b7d4923f1fe98b957d1d604ecc45ba66b693e590d047e1": {
+        "group": "comedy",
+        "id": "b9454d6d79015f4491b7d4923f1fe98b957d1d604ecc45ba66b693e590d047e1",
+        "label": "iTunes Comedy Chart",
+        "link": "https://music.apple.com/us/album/empty-nester/6839310763",
+        "published": "2026-11-14T00:00:00+00:00",
+        "summary": "Chad Daniels — Empty Nester • iTunes Comedy Chart • Released November 14, 2026",
+        "title": "Chad Daniels — Empty Nester"
+      },
+      "c151dff999461434988fa35df9bd58413dcd9fbf5ffaf56db160ab8171ffac04": {
+        "group": "comedy",
+        "id": "c151dff999461434988fa35df9bd58413dcd9fbf5ffaf56db160ab8171ffac04",
+        "label": "iTunes Comedy Chart",
+        "link": "https://music.apple.com/us/album/i-swear-to-god/6820748888",
+        "published": "2026-10-26T00:00:00+00:00",
+        "summary": "Jim Jefferies — I Swear To God • iTunes Comedy Chart • Released October 26, 2026",
+        "title": "Jim Jefferies — I Swear To God"
+      },
+      "c2d5304c7b270a23ef74700e31b22673bacb197e0e7d0537c597c74c7e35ba5b": {
+        "group": "comedy",
+        "id": "c2d5304c7b270a23ef74700e31b22673bacb197e0e7d0537c597c74c7e35ba5b",
+        "label": "iTunes Comedy Chart",
+        "link": "https://music.apple.com/us/album/right-where-you-belong/6841158989",
+        "published": "2026-12-17T00:00:00+00:00",
+        "summary": "Jonnie W. — Right Where You Belong • iTunes Comedy Chart • Released December 17, 2026",
+        "title": "Jonnie W. — Right Where You Belong"
+      }
+    },
+    "retry": "2026-12-19"
+  },
+  "discovery:match:dereksheenunrelatable": {
+    "label": "Blonde Medicine",
+    "resolved": {},
+    "retry": "2026-12-21"
+  },
+  "discovery:match:dustinnickersonisthatyourdad": {
+    "label": "Blonde Medicine",
+    "resolved": {},
+    "retry": "2026-12-21"
+  },
+  "discovery:match:gianmarcosoresihedontmissafullhourofcrowdwork": {
+    "label": "Blonde Medicine",
+    "resolved": {},
+    "retry": "2026-12-21"
+  },
+  "discovery:match:heathershawalrightseeya": {
+    "label": "Burn This Records",
+    "resolved": {
+      "6ad3ea156f8d1fc96df93aecb721eaa378d5f3fcde36db7996658a00cd2732c0": {
+        "group": "comedy",
+        "id": "6ad3ea156f8d1fc96df93aecb721eaa378d5f3fcde36db7996658a00cd2732c0",
+        "label": "Burn This Records",
+        "link": "https://music.apple.com/us/album/alright-see-ya/6813677982",
+        "published": "2026-10-30T00:00:00+00:00",
+        "summary": "Heather Shaw — Alright, See Ya! • Burn This Records • Released October 30, 2026",
+        "title": "Heather Shaw — Alright, See Ya!"
+      }
+    },
+    "retry": "2027-01-01"
+  },
+  "discovery:match:katienovotnysonofyourdreams": {
+    "label": "Burn This Records",
+    "resolved": {
+      "52b0257484472d26846f807c5a6a8d129e8d42f85f54df105b21009f224147fd": {
+        "group": "comedy",
+        "id": "52b0257484472d26846f807c5a6a8d129e8d42f85f54df105b21009f224147fd",
+        "label": "Burn This Records",
+        "link": "https://music.apple.com/us/album/son-of-your-dreams/6777603886",
+        "published": "2026-10-02T00:00:00+00:00",
+        "summary": "Katie Novotny — Son of Your Dreams • Burn This Records • Released October 02, 2026",
+        "title": "Katie Novotny — Son of Your Dreams"
+      }
+    },
+    "retry": "2027-01-01"
+  },
+  "discovery:match:melstephenssparkles": {
+    "label": "Aspecialthing Records",
+    "resolved": {},
+    "retry": "2026-12-21"
+  },
+  "discovery:match:natogreenthedarkesthour": {
+    "label": "Blonde Medicine",
+    "resolved": {},
+    "retry": "2026-12-21"
+  },
+  "discovery:match:reidpegramthickmoranis": {
+    "label": "Burn This Records",
+    "resolved": {
+      "2065950fc60f62669750e8319f5c2b20a0fd092c2f100ec54f907c099ef5bacb": {
+        "group": "comedy",
+        "id": "2065950fc60f62669750e8319f5c2b20a0fd092c2f100ec54f907c099ef5bacb",
+        "label": "Burn This Records",
+        "link": "https://music.apple.com/us/album/thick-moranis/6829489148",
+        "published": "2026-12-04T00:00:00+00:00",
+        "summary": "Reid Pegram — Thick Moranis • Burn This Records • Released December 04, 2026",
+        "title": "Reid Pegram — Thick Moranis"
+      }
+    },
+    "retry": "2027-01-01"
+  },
+  "discovery:match:themandalman": {
+    "label": "Blonde Medicine",
+    "resolved": {
+      "48845bad7ffb69008ce187f1c44a2ba9b715c7aa49d24df902b7f1549cbc0722": {
+        "group": "comedy",
+        "id": "48845bad7ffb69008ce187f1c44a2ba9b715c7aa49d24df902b7f1549cbc0722",
+        "label": "Blonde Medicine",
+        "link": "https://music.apple.com/us/album/%24%24%24%24%24%24/6819858917",
+        "published": "2026-11-20T00:00:00+00:00",
+        "summary": "The MANDAL Man — $$$$$$ • Blonde Medicine • Released November 20, 2026",
+        "title": "The MANDAL Man — $$$$$$"
+      }
+    },
+    "retry": "2027-01-01"
+  },
+  "discovery:match:vanessagonzalezmamona": {
+    "label": "Aspecialthing Records",
+    "resolved": {},
+    "retry": "2026-12-21"
+  },
+  "discovery:search:Burn This Records": {
+    "label": "Apple Music discovery",
+    "resolved": {},
+    "retry": "2026-12-20"
+  },
+  "discovery:search:Comedy Dynamics": {
+    "label": "Apple Music discovery",
+    "resolved": {},
+    "retry": "2026-12-20"
+  },
+  "discovery:search:Comedy Records": {
+    "label": "Apple Music discovery",
+    "resolved": {},
+    "retry": "2026-12-20"
+  },
+  "discovery:search:Goat Song Records": {
+    "label": "Apple Music discovery",
+    "resolved": {},
+    "retry": "2026-12-20"
+  },
+  "discovery:search:Helium Comedy Records": {
+    "label": "Apple Music discovery",
+    "resolved": {},
+    "retry": "2026-12-20"
+  },
+  "discovery:search:Margaret Cho": {
+    "label": "Apple Music discovery",
+    "resolved": {},
+    "retry": "2026-12-20"
+  },
+  "discovery:search:Michelle Wolf": {
+    "label": "Apple Music discovery",
+    "resolved": {},
+    "retry": "2026-12-20"
+  },
+  "discovery:search:Neal Brennan": {
+    "label": "Apple Music discovery",
+    "resolved": {},
+    "retry": "2026-12-20"
+  },
+  "discovery:search:Patton Oswalt": {
+    "label": "Apple Music discovery",
+    "resolved": {},
+    "retry": "2026-12-20"
+  },
+  "discovery:search:Rhizome Comedy": {
+    "label": "Apple Music discovery",
+    "resolved": {},
+    "retry": "2026-12-20"
+  },
+  "discovery:search:comedy special": {
+    "label": "Apple Music discovery",
+    "resolved": {
+      "810397f31c4aeb06f934b3ef1b5e0e5c5fa8bf766162595f854014e1877294a6": {
+        "group": "comedy",
+        "id": "810397f31c4aeb06f934b3ef1b5e0e5c5fa8bf766162595f854014e1877294a6",
+        "label": "Apple Music discovery",
+        "link": "https://music.apple.com/us/album/purple-a-netflix-comedy-special/6799540999",
+        "published": "2026-08-07T00:00:00+00:00",
+        "summary": "Sheng Wang — Purple (A Netflix Comedy Special) • Apple Music discovery • Released August 07, 2026",
+        "title": "Sheng Wang — Purple (A Netflix Comedy Special)"
+      },
+      "bcac680bb27fb48b4a19a1db114720299425d9442c506d2964b06d57482069f9": {
+        "group": "comedy",
+        "id": "bcac680bb27fb48b4a19a1db114720299425d9442c506d2964b06d57482069f9",
+        "label": "Apple Music discovery",
+        "link": "https://music.apple.com/us/album/jeff-dunhams-250th-red-white-and-blue-birthday-special/6793198001",
+        "published": "2026-07-31T00:00:00+00:00",
+        "summary": "Jeff Dunham — Jeff Dunham's 250th Red, White, and Blue Birthday Special • Apple Music discovery • Released July 31, 2026",
+        "title": "Jeff Dunham — Jeff Dunham's 250th Red, White, and Blue Birthday Special"
+      },
+      "cf17f253ff1308047e8fa7a0e0eba297ce2aa1dac9d49f990ba61bbd47d0cc1d": {
+        "group": "comedy",
+        "id": "cf17f253ff1308047e8fa7a0e0eba297ce2aa1dac9d49f990ba61bbd47d0cc1d",
+        "label": "Apple Music discovery",
+        "link": "https://music.apple.com/us/album/unspeakable-things-a-netflix-comedy-special/6800191808",
+        "published": "2026-08-10T00:00:00+00:00",
+        "summary": "Leanne Morgan — Unspeakable Things (A Netflix Comedy Special) • Apple Music discovery • Released August 10, 2026",
+        "title": "Leanne Morgan — Unspeakable Things (A Netflix Comedy Special)"
+      }
+    },
+    "retry": "2026-12-20"
+  },
+  "discovery:search:stand up comedy": {
+    "label": "Apple Music discovery",
+    "resolved": {
+      "8e5166798485a07271645e169cbc943628b8a28775b64be4cdb333376b91a86b": {
+        "group": "comedy",
+        "id": "8e5166798485a07271645e169cbc943628b8a28775b64be4cdb333376b91a86b",
+        "label": "Apple Music discovery",
+        "link": "https://music.apple.com/us/album/i-heart-jokes-paula-tells-them-in-maine/6788128917",
+        "published": "2026-07-10T00:00:00+00:00",
+        "summary": "Paula Poundstone — I Heart Jokes: Paula Tells Them in Maine • Apple Music discovery • Released July 10, 2026",
+        "title": "Paula Poundstone — I Heart Jokes: Paula Tells Them in Maine"
+      },
+      "de3a10985437064e50ce8ec09442be9649574a02fd1bfb6d8b8906400ebdb1fe": {
+        "group": "comedy",
+        "id": "de3a10985437064e50ce8ec09442be9649574a02fd1bfb6d8b8906400ebdb1fe",
+        "label": "Apple Music discovery",
+        "link": "https://music.apple.com/us/album/i-heart-jokes-paula-tells-them-in-boston/6788124164",
+        "published": "2026-07-10T00:00:00+00:00",
+        "summary": "Paula Poundstone — I Heart Jokes: Paula Tells Them in Boston • Apple Music discovery • Released July 10, 2026",
+        "title": "Paula Poundstone — I Heart Jokes: Paula Tells Them in Boston"
+      }
+    },
+    "retry": "2026-12-20"
+  },
+  "discovery:search:standup comedy": {
+    "label": "Apple Music discovery",
+    "resolved": {},
+    "retry": "2026-12-20"
+  },
   "https://800pgr.lnk.to/Bandwidth": {
     "label": "800 Pound Gorilla",
     "retry": "2026-12-20"
+  },
+  "https://800pgr.lnk.to/BestofGallagher": {
+    "ids": [
+      "6807424432"
+    ],
+    "label": "800 Pound Gorilla",
+    "resolved": {
+      "6807424432": {
+        "group": "comedy",
+        "id": "030985d61353b589bf1c473012389fef5d545697de19bd7e615d9784e16b6917",
+        "label": "800 Pound Gorilla",
+        "link": "https://music.apple.com/us/album/best-of-gallagher/6807424432",
+        "published": "2026-09-11T00:00:00+00:00",
+        "summary": "Gallagher — Best of Gallagher • 800 Pound Gorilla • Released September 11, 2026",
+        "title": "Gallagher — Best of Gallagher"
+      }
+    },
+    "retry": "2027-02-16"
   },
   "https://800pgr.lnk.to/BigStrongBoy": {
     "ids": [
@@ -57,6 +337,13 @@
     },
     "retry": "2027-02-14"
   },
+  "https://800pgr.lnk.to/GOBF": {
+    "ids": [
+      "1852769724"
+    ],
+    "label": "800 Pound Gorilla",
+    "retry": "2027-02-16"
+  },
   "https://800pgr.lnk.to/GallagherLive": {
     "ids": [
       "6807422987"
@@ -74,6 +361,24 @@
       }
     },
     "retry": "2027-02-14"
+  },
+  "https://800pgr.lnk.to/Gallus": {
+    "ids": [
+      "6801155143"
+    ],
+    "label": "800 Pound Gorilla",
+    "resolved": {
+      "6801155143": {
+        "group": "comedy",
+        "id": "097c9a1fdf2705982b7c00b1dc6aa409940dee9564fb4deb522e8c80f3e84f53",
+        "label": "800 Pound Gorilla",
+        "link": "https://music.apple.com/us/album/gallus/6801155143",
+        "published": "2026-08-28T00:00:00+00:00",
+        "summary": "Connor Burns — Gallus • 800 Pound Gorilla • Released August 28, 2026",
+        "title": "Connor Burns — Gallus"
+      }
+    },
+    "retry": "2027-02-16"
   },
   "https://800pgr.lnk.to/GeraldineGloves": {
     "ids": [
@@ -111,6 +416,43 @@
     },
     "retry": "2027-02-14"
   },
+  "https://800pgr.lnk.to/GoodDad": {
+    "ids": [
+      "6788133189"
+    ],
+    "label": "800 Pound Gorilla",
+    "resolved": {
+      "6788133189": {
+        "group": "comedy",
+        "id": "c6fd6e8eb5134e7eeafc301b50155950c4862a19686fb8f37bc7a918ea748a94",
+        "label": "800 Pound Gorilla",
+        "link": "https://music.apple.com/us/album/good-dad-bad-father/6788133189",
+        "published": "2026-07-24T00:00:00+00:00",
+        "summary": "Willie Macc — Good Dad, Bad Father • 800 Pound Gorilla • Released July 24, 2026",
+        "title": "Willie Macc — Good Dad, Bad Father"
+      }
+    },
+    "retry": "2027-02-16"
+  },
+  "https://800pgr.lnk.to/GoodGirl": {
+    "ids": [
+      "1894101379",
+      "6798360504"
+    ],
+    "label": "800 Pound Gorilla",
+    "resolved": {
+      "6798360504": {
+        "group": "comedy",
+        "id": "6e4f521d8c4d0b1bf5c37631221a7b8bd6c4890fa7eb256f0ba792204322e928",
+        "label": "800 Pound Gorilla",
+        "link": "https://music.apple.com/us/album/good-girl/6798360504",
+        "published": "2026-08-14T00:00:00+00:00",
+        "summary": "Nikki Glaser — Good Girl • 800 Pound Gorilla • Released August 14, 2026",
+        "title": "Nikki Glaser — Good Girl"
+      }
+    },
+    "retry": "2027-02-16"
+  },
   "https://800pgr.lnk.to/HellYeah": {
     "ids": [
       "6810398318"
@@ -129,6 +471,42 @@
     },
     "retry": "2027-02-14"
   },
+  "https://800pgr.lnk.to/IntelligentLife": {
+    "ids": [
+      "6807113145"
+    ],
+    "label": "800 Pound Gorilla",
+    "resolved": {
+      "6807113145": {
+        "group": "comedy",
+        "id": "cb4621176cf2545b47c165d00f949e1818c943b5841a91c18ed90e3560f7d19d",
+        "label": "800 Pound Gorilla",
+        "link": "https://music.apple.com/us/album/looking-for-intelligent-life/6807113145",
+        "published": "2026-09-11T00:00:00+00:00",
+        "summary": "Gallagher — Looking for Intelligent Life • 800 Pound Gorilla • Released September 11, 2026",
+        "title": "Gallagher — Looking for Intelligent Life"
+      }
+    },
+    "retry": "2027-02-16"
+  },
+  "https://800pgr.lnk.to/ItAintRight": {
+    "ids": [
+      "6797634354"
+    ],
+    "label": "800 Pound Gorilla",
+    "resolved": {
+      "6797634354": {
+        "group": "comedy",
+        "id": "a89a11bf1553ad100e3c63d57bd8fe5f4333b4cbd18ff02299813fd98185f966",
+        "label": "800 Pound Gorilla",
+        "link": "https://music.apple.com/us/album/it-aint-right/6797634354",
+        "published": "2026-08-21T00:00:00+00:00",
+        "summary": "Sebastian Maniscalco — It Ain't Right • 800 Pound Gorilla • Released August 21, 2026",
+        "title": "Sebastian Maniscalco — It Ain't Right"
+      }
+    },
+    "retry": "2027-02-16"
+  },
   "https://800pgr.lnk.to/LivefromNashville": {
     "ids": [
       "6817395213"
@@ -146,6 +524,150 @@
       }
     },
     "retry": "2027-02-14"
+  },
+  "https://800pgr.lnk.to/Lubricant": {
+    "ids": [
+      "6789188766"
+    ],
+    "label": "800 Pound Gorilla",
+    "resolved": {
+      "6789188766": {
+        "group": "comedy",
+        "id": "ffc64e86aa209c369e877b6e2a567de92df23ccf05c2e1665265d2bd735cbbe6",
+        "label": "800 Pound Gorilla",
+        "link": "https://music.apple.com/us/album/lubricant/6789188766",
+        "published": "2026-07-31T00:00:00+00:00",
+        "summary": "Russell Howard — Lubricant • 800 Pound Gorilla • Released July 31, 2026",
+        "title": "Russell Howard — Lubricant"
+      }
+    },
+    "retry": "2027-02-16"
+  },
+  "https://800pgr.lnk.to/MotherLode": {
+    "ids": [
+      "6795555209"
+    ],
+    "label": "800 Pound Gorilla",
+    "resolved": {
+      "6795555209": {
+        "group": "comedy",
+        "id": "de485aa6fcea9a0f3b99aacbe65e4a97324a080de265162c4ce6dc78c9a3ae99",
+        "label": "800 Pound Gorilla",
+        "link": "https://music.apple.com/us/album/the-mother-lode/6795555209",
+        "published": "2026-08-14T00:00:00+00:00",
+        "summary": "Rosebud Baker — The Mother Lode • 800 Pound Gorilla • Released August 14, 2026",
+        "title": "Rosebud Baker — The Mother Lode"
+      }
+    },
+    "retry": "2027-02-16"
+  },
+  "https://800pgr.lnk.to/Mothership": {
+    "ids": [
+      "6782912058"
+    ],
+    "label": "800 Pound Gorilla",
+    "resolved": {
+      "6782912058": {
+        "group": "comedy",
+        "id": "5a22b6efa41c8ee2b9e2824b5bd4c1115fd49a442e57cd275cc4bf9f33dd4a0c",
+        "label": "800 Pound Gorilla",
+        "link": "https://music.apple.com/us/album/live-from-the-mothership/6782912058",
+        "published": "2026-07-17T00:00:00+00:00",
+        "summary": "Brian Simpson — Live from The Mothership • 800 Pound Gorilla • Released July 17, 2026",
+        "title": "Brian Simpson — Live from The Mothership"
+      }
+    },
+    "retry": "2027-02-16"
+  },
+  "https://800pgr.lnk.to/Neighborly": {
+    "ids": [
+      "6792866326"
+    ],
+    "label": "800 Pound Gorilla",
+    "resolved": {
+      "6792866326": {
+        "group": "comedy",
+        "id": "847f75731ae471aec33225b8f9c914eed384f59066120d6b00942317128f0534",
+        "label": "800 Pound Gorilla",
+        "link": "https://music.apple.com/us/album/neighborly/6792866326",
+        "published": "2026-08-07T00:00:00+00:00",
+        "summary": "Charlie Berens — Neighborly • 800 Pound Gorilla • Released August 07, 2026",
+        "title": "Charlie Berens — Neighborly"
+      }
+    },
+    "retry": "2027-02-16"
+  },
+  "https://800pgr.lnk.to/NightThoughts": {
+    "ids": [
+      "6803215960"
+    ],
+    "label": "800 Pound Gorilla",
+    "resolved": {
+      "6803215960": {
+        "group": "comedy",
+        "id": "e85c8cfe69d15c647d8ab603f7fcc0aca02a3d04756bf6cd37d2a118e05fd826",
+        "label": "800 Pound Gorilla",
+        "link": "https://music.apple.com/us/album/night-thoughts/6803215960",
+        "published": "2026-08-28T00:00:00+00:00",
+        "summary": "Kumail Nanjiani — Night Thoughts • 800 Pound Gorilla • Released August 28, 2026",
+        "title": "Kumail Nanjiani — Night Thoughts"
+      }
+    },
+    "retry": "2027-02-16"
+  },
+  "https://800pgr.lnk.to/PeteAndMe": {
+    "ids": [
+      "6788015856"
+    ],
+    "label": "800 Pound Gorilla",
+    "resolved": {
+      "6788015856": {
+        "group": "comedy",
+        "id": "ed0d888502f0477ff16e4e332d65e54e28d54d0ee568d543e31511cbf152b1cc",
+        "label": "800 Pound Gorilla",
+        "link": "https://music.apple.com/us/album/pete-me/6788015856",
+        "published": "2026-07-17T00:00:00+00:00",
+        "summary": "Graham Kay — Pete & Me • 800 Pound Gorilla • Released July 17, 2026",
+        "title": "Graham Kay — Pete & Me"
+      }
+    },
+    "retry": "2027-02-16"
+  },
+  "https://800pgr.lnk.to/Recalibrate": {
+    "ids": [
+      "6800751488"
+    ],
+    "label": "800 Pound Gorilla",
+    "resolved": {
+      "6800751488": {
+        "group": "comedy",
+        "id": "6efddfaaef97772cea5b5d44363d9b5d5cb4893804aed2d75c5a4f23b71558fb",
+        "label": "800 Pound Gorilla",
+        "link": "https://music.apple.com/us/album/recalibrate/6800751488",
+        "published": "2026-08-28T00:00:00+00:00",
+        "summary": "Russell Howard — Recalibrate • 800 Pound Gorilla • Released August 28, 2026",
+        "title": "Russell Howard — Recalibrate"
+      }
+    },
+    "retry": "2027-02-16"
+  },
+  "https://800pgr.lnk.to/SBSU": {
+    "ids": [
+      "6788844582"
+    ],
+    "label": "800 Pound Gorilla",
+    "resolved": {
+      "6788844582": {
+        "group": "comedy",
+        "id": "a9997db93a0c7ddeb4629f5b61786d39dab5013cc01b80ddfcb3a64d9384a08d",
+        "label": "800 Pound Gorilla",
+        "link": "https://music.apple.com/us/album/screwed-up/6788844582",
+        "published": "2026-07-24T00:00:00+00:00",
+        "summary": "Simon Brodkin — Screwed Up • 800 Pound Gorilla • Released July 24, 2026",
+        "title": "Simon Brodkin — Screwed Up"
+      }
+    },
+    "retry": "2027-02-16"
   },
   "https://800pgr.lnk.to/SurprisedAsYouAre": {
     "ids": [
@@ -223,6 +745,101 @@
     },
     "retry": "2027-02-14"
   },
+  "https://800pgr.lnk.to/beaaw": {
+    "ids": [
+      "6792862992"
+    ],
+    "label": "800 Pound Gorilla",
+    "resolved": {
+      "6792862992": {
+        "group": "comedy",
+        "id": "82ec9b013add30bcf73a5b33d362fd0694f954ea7e486d9fb72c6aed5ce05011",
+        "label": "800 Pound Gorilla",
+        "link": "https://music.apple.com/us/album/alive-and-well/6792862992",
+        "published": "2026-08-07T00:00:00+00:00",
+        "summary": "Brendan Eyre — Alive and Well • 800 Pound Gorilla • Released August 07, 2026",
+        "title": "Brendan Eyre — Alive and Well"
+      }
+    },
+    "retry": "2027-02-16"
+  },
+  "https://800pgr.lnk.to/tkhtb": {
+    "ids": [
+      "6788122571"
+    ],
+    "label": "800 Pound Gorilla",
+    "resolved": {
+      "6788122571": {
+        "group": "comedy",
+        "id": "cae2253f0077f7fe725435fed5631e5484006a95792b1673a7ee7edbdf16d017",
+        "label": "800 Pound Gorilla",
+        "link": "https://music.apple.com/us/album/hot-titty-bungalow/6788122571",
+        "published": "2026-07-10T00:00:00+00:00",
+        "summary": "Tamsyn Kelly — Hot Titty Bungalow • 800 Pound Gorilla • Released July 10, 2026",
+        "title": "Tamsyn Kelly — Hot Titty Bungalow"
+      }
+    },
+    "retry": "2027-02-16"
+  },
+  "https://800pgr.lnk.to/toosoon": {
+    "ids": [
+      "6789212682"
+    ],
+    "label": "800 Pound Gorilla",
+    "retry": "2027-02-16"
+  },
+  "https://arjbarker.bandcamp.com/album/the-mind-field": {
+    "album": {
+      "group": "comedy",
+      "id": "0078378fb67dc2cd35e03cd3a89a8570053ca37bcaae73a7ca8a5c85751984a3",
+      "label": "Blonde Medicine",
+      "link": "https://arjbarker.bandcamp.com/album/the-mind-field",
+      "published": "2026-07-21T00:00:00+00:00",
+      "summary": "Arj Barker — The Mind Field • Blonde Medicine • Released July 21, 2026",
+      "title": "Arj Barker — The Mind Field"
+    },
+    "label": "Blonde Medicine",
+    "retry": "2027-02-16"
+  },
+  "https://aspecialthing.bandcamp.com/album/dads-hero": {
+    "album": {
+      "group": "comedy",
+      "id": "1901786b31a942d6738b414a72fc1efb552ff64e15f89f34947034a1a4c923f2",
+      "label": "Aspecialthing Records",
+      "link": "https://aspecialthing.bandcamp.com/album/dads-hero",
+      "published": "2026-05-22T00:00:00+00:00",
+      "summary": "Taylor Clark — Dad's Hero • Aspecialthing Records • Released May 22, 2026",
+      "title": "Taylor Clark — Dad's Hero"
+    },
+    "label": "Aspecialthing Records",
+    "retry": "2027-02-16"
+  },
+  "https://aspecialthing.bandcamp.com/album/danke-del-mar": {
+    "album": {
+      "group": "comedy",
+      "id": "be72aa8ce5d8d9549089744f7d667732179d4ca48cfebe138f80f787063a3157",
+      "label": "Aspecialthing Records",
+      "link": "https://aspecialthing.bandcamp.com/album/danke-del-mar",
+      "published": "2025-09-26T00:00:00+00:00",
+      "summary": "Paul Danke — Danke Del Mar • Aspecialthing Records • Released September 26, 2025",
+      "title": "Paul Danke — Danke Del Mar"
+    },
+    "label": "Aspecialthing Records",
+    "retry": "2027-02-16"
+  },
+  "https://aspecialthing.bandcamp.com/album/free-state-of-california": {
+    "album": {
+      "group": "comedy",
+      "id": "b97195dc14a457c1b796a088a7cef3284bb4a7870d71ca38bf87cc1cb2356b4a",
+      "label": "Aspecialthing Records",
+      "link": "https://aspecialthing.bandcamp.com/album/free-state-of-california",
+      "published": "2025-11-14T00:00:00+00:00",
+      "summary": "Greg Proops — Free State of California • Aspecialthing Records • Released November 14, 2025",
+      "title": "Greg Proops — Free State of California"
+    },
+    "label": "Aspecialthing Records",
+    "retry": "2027-02-16"
+  },
   "https://aspecialthing.bandcamp.com/album/garbage-plate": {
     "album": {
       "group": "comedy",
@@ -235,6 +852,19 @@
     },
     "label": "Aspecialthing Records",
     "retry": "2027-02-14"
+  },
+  "https://aspecialthing.bandcamp.com/album/here-comes-success": {
+    "album": {
+      "group": "comedy",
+      "id": "b21c8b2adffa1e3377b8f5f3d56d00f5f90732db883730f6a8dc7717fdfc3226",
+      "label": "Aspecialthing Records",
+      "link": "https://aspecialthing.bandcamp.com/album/here-comes-success",
+      "published": "2024-12-13T00:00:00+00:00",
+      "summary": "Sam Wiles — Here Comes Success! • Aspecialthing Records • Released December 13, 2024",
+      "title": "Sam Wiles — Here Comes Success!"
+    },
+    "label": "Aspecialthing Records",
+    "retry": "2027-02-16"
   },
   "https://aspecialthing.bandcamp.com/album/kidding-but-still": {
     "album": {
@@ -249,6 +879,19 @@
     "label": "Aspecialthing Records",
     "retry": "2027-02-14"
   },
+  "https://aspecialthing.bandcamp.com/album/live-in-palmdale": {
+    "album": {
+      "group": "comedy",
+      "id": "b37dd6fb836e7aedac966a167a08ff6d66be89e284cda816a3313c97fb89c56e",
+      "label": "Aspecialthing Records",
+      "link": "https://aspecialthing.bandcamp.com/album/live-in-palmdale",
+      "published": "2026-01-23T00:00:00+00:00",
+      "summary": "Kyle Gass Band — Live In Palmdale • Aspecialthing Records • Released January 23, 2026",
+      "title": "Kyle Gass Band — Live In Palmdale"
+    },
+    "label": "Aspecialthing Records",
+    "retry": "2027-02-16"
+  },
   "https://aspecialthing.bandcamp.com/album/mamona": {
     "album": {
       "group": "comedy",
@@ -261,6 +904,45 @@
     },
     "label": "Aspecialthing Records",
     "retry": "2027-02-14"
+  },
+  "https://aspecialthing.bandcamp.com/album/old-man-yells-at-crowd": {
+    "album": {
+      "group": "comedy",
+      "id": "d0a61566b81a4578feeb0e8caf6ad1a2cd41802b3c7496a7980b0789752dc269",
+      "label": "Aspecialthing Records",
+      "link": "https://aspecialthing.bandcamp.com/album/old-man-yells-at-crowd",
+      "published": "2025-07-25T00:00:00+00:00",
+      "summary": "James Fritz — Old Man Yells At Crowd • Aspecialthing Records • Released July 25, 2025",
+      "title": "James Fritz — Old Man Yells At Crowd"
+    },
+    "label": "Aspecialthing Records",
+    "retry": "2027-02-16"
+  },
+  "https://aspecialthing.bandcamp.com/album/person-of-no-consequence": {
+    "album": {
+      "group": "comedy",
+      "id": "8341f5a63342c1b10917e5f8fdb7e836fa3f4c506b836bc51cb6e1883cdbeb31",
+      "label": "Aspecialthing Records",
+      "link": "https://aspecialthing.bandcamp.com/album/person-of-no-consequence",
+      "published": "2026-03-20T00:00:00+00:00",
+      "summary": "Cameron Esposito — Person of No Consequence • Aspecialthing Records • Released March 20, 2026",
+      "title": "Cameron Esposito — Person of No Consequence"
+    },
+    "label": "Aspecialthing Records",
+    "retry": "2027-02-16"
+  },
+  "https://aspecialthing.bandcamp.com/album/silly-loud-delightful": {
+    "album": {
+      "group": "comedy",
+      "id": "1a5566cb74163ae3f459cbb448ec312a2757b0ab0ac6ce3eba282861e0ec4b28",
+      "label": "Aspecialthing Records",
+      "link": "https://aspecialthing.bandcamp.com/album/silly-loud-delightful",
+      "published": "2025-03-07T00:00:00+00:00",
+      "summary": "Rachel Pegram — Silly, Loud, Delightful! • Aspecialthing Records • Released March 07, 2025",
+      "title": "Rachel Pegram — Silly, Loud, Delightful!"
+    },
+    "label": "Aspecialthing Records",
+    "retry": "2027-02-16"
   },
   "https://aspecialthing.bandcamp.com/album/sparkles": {
     "album": {
@@ -288,6 +970,244 @@
     "label": "Aspecialthing Records",
     "retry": "2027-02-14"
   },
+  "https://aspecialthing.bandcamp.com/album/the-wizards-boy": {
+    "album": {
+      "group": "comedy",
+      "id": "cd332cf0d7c416155b7615c788ae6c494e5537373cb5ed71d2ebdee4e0ccfd57",
+      "label": "Aspecialthing Records",
+      "link": "https://aspecialthing.bandcamp.com/album/the-wizards-boy",
+      "published": "2025-05-02T00:00:00+00:00",
+      "summary": "Simon Gibson — The Wizard's Boy • Aspecialthing Records • Released May 02, 2025",
+      "title": "Simon Gibson — The Wizard's Boy"
+    },
+    "label": "Aspecialthing Records",
+    "retry": "2027-02-16"
+  },
+  "https://aspecialthing.bandcamp.com/album/zach-pugh-does-it-again": {
+    "album": {
+      "group": "comedy",
+      "id": "a7ecd03a76451f590ca395beb22a93bd68ed9751f78747feaa49fcefd1fb80e4",
+      "label": "Aspecialthing Records",
+      "link": "https://aspecialthing.bandcamp.com/album/zach-pugh-does-it-again",
+      "published": "2024-12-06T00:00:00+00:00",
+      "summary": "Zach Pugh — Zach Pugh Does It Again • Aspecialthing Records • Released December 06, 2024",
+      "title": "Zach Pugh — Zach Pugh Does It Again"
+    },
+    "label": "Aspecialthing Records",
+    "retry": "2027-02-16"
+  },
+  "https://bobcatgoldthwait.bandcamp.com/album/soldier-for-christ": {
+    "album": {
+      "group": "comedy",
+      "id": "539c788b214ad91423b3d96d3c0f04b733ed057d42068c2cc60f41c24ff243a4",
+      "label": "PGF Records",
+      "link": "https://bobcatgoldthwait.bandcamp.com/album/soldier-for-christ",
+      "published": "2023-04-26T00:00:00+00:00",
+      "summary": "Bobcat Goldthwait — SOLDIER FOR CHRIST • PGF Records • Released April 26, 2023",
+      "title": "Bobcat Goldthwait — SOLDIER FOR CHRIST"
+    },
+    "label": "PGF Records",
+    "retry": "2027-02-16"
+  },
+  "https://burnthisrecords.bandcamp.com/album/agent-of-f-a-r-c-e": {
+    "album": {
+      "group": "comedy",
+      "id": "b606faacea48047dc715da706e00e29f9bd7b34210284f4b940c0d8fa48fa28c",
+      "label": "Burn This Records",
+      "link": "https://burnthisrecords.bandcamp.com/album/agent-of-f-a-r-c-e",
+      "published": "2026-02-06T00:00:00+00:00",
+      "summary": "Zach Funk — Agent of F.A.R.C.E. • Burn This Records • Released February 06, 2026",
+      "title": "Zach Funk — Agent of F.A.R.C.E."
+    },
+    "label": "Burn This Records",
+    "retry": "2027-02-16"
+  },
+  "https://burnthisrecords.bandcamp.com/album/alright-see-ya": {
+    "album": {
+      "group": "comedy",
+      "id": "6ad3ea156f8d1fc96df93aecb721eaa378d5f3fcde36db7996658a00cd2732c0",
+      "label": "Burn This Records",
+      "link": "https://burnthisrecords.bandcamp.com/album/alright-see-ya",
+      "published": "2026-10-30T00:00:00+00:00",
+      "summary": "Heather Shaw — Alright, See Ya! • Burn This Records • Released October 30, 2026",
+      "title": "Heather Shaw — Alright, See Ya!"
+    },
+    "label": "Burn This Records",
+    "retry": "2027-02-16"
+  },
+  "https://burnthisrecords.bandcamp.com/album/clown-me": {
+    "album": {
+      "group": "comedy",
+      "id": "3d9ffbfdc9b2adb55bf8e5ba39e4ca00f274e6855ac9fe62970a05796db69d98",
+      "label": "Burn This Records",
+      "link": "https://burnthisrecords.bandcamp.com/album/clown-me",
+      "published": "2025-10-17T00:00:00+00:00",
+      "summary": "MK Gannon — Clown Me • Burn This Records • Released October 17, 2025",
+      "title": "MK Gannon — Clown Me"
+    },
+    "label": "Burn This Records",
+    "retry": "2027-02-16"
+  },
+  "https://burnthisrecords.bandcamp.com/album/confessions-of-a-homeschooler": {
+    "album": {
+      "group": "comedy",
+      "id": "cf32bb0d3dc64cb5ee19943cf8ac88d2427bd8c7f59edf6b0a0fa4d6e23136cd",
+      "label": "Burn This Records",
+      "link": "https://burnthisrecords.bandcamp.com/album/confessions-of-a-homeschooler",
+      "published": "2026-02-27T00:00:00+00:00",
+      "summary": "Cortney Warner — Confessions of a Homeschooler • Burn This Records • Released February 27, 2026",
+      "title": "Cortney Warner — Confessions of a Homeschooler"
+    },
+    "label": "Burn This Records",
+    "retry": "2027-02-16"
+  },
+  "https://burnthisrecords.bandcamp.com/album/disney-single": {
+    "label": "Burn This Records",
+    "retry": "2026-12-22"
+  },
+  "https://burnthisrecords.bandcamp.com/album/hot-dog-hands": {
+    "album": {
+      "group": "comedy",
+      "id": "77370e196f1dc24942d97bdf10a062c0c9df366d1ba0a9513e58ba447cb0962d",
+      "label": "Burn This Records",
+      "link": "https://burnthisrecords.bandcamp.com/album/hot-dog-hands",
+      "published": "2025-08-29T00:00:00+00:00",
+      "summary": "Sam Rager — Hot Dog Hands • Burn This Records • Released August 29, 2025",
+      "title": "Sam Rager — Hot Dog Hands"
+    },
+    "label": "Burn This Records",
+    "retry": "2027-02-16"
+  },
+  "https://burnthisrecords.bandcamp.com/album/live-at-the-cobra-club": {
+    "album": {
+      "group": "comedy",
+      "id": "9e3fdb5df71d6b7fccff9809f86c512e4a6fe7c2bf4111e91b60e2e243589423",
+      "label": "Burn This Records",
+      "link": "https://burnthisrecords.bandcamp.com/album/live-at-the-cobra-club",
+      "published": "2026-01-23T00:00:00+00:00",
+      "summary": "John F. O'Donnell — Live at The Cobra Club • Burn This Records • Released January 23, 2026",
+      "title": "John F. O'Donnell — Live at The Cobra Club"
+    },
+    "label": "Burn This Records",
+    "retry": "2027-02-16"
+  },
+  "https://burnthisrecords.bandcamp.com/album/mental-spillness": {
+    "album": {
+      "group": "comedy",
+      "id": "b7b31df2eae002ed000247ae3865b5fa0013362b4b23e1f9c684f2730f6617ad",
+      "label": "Burn This Records",
+      "link": "https://burnthisrecords.bandcamp.com/album/mental-spillness",
+      "published": "2026-07-10T00:00:00+00:00",
+      "summary": "Sal Calanni — Mental Spillness • Burn This Records • Released July 10, 2026",
+      "title": "Sal Calanni — Mental Spillness"
+    },
+    "label": "Burn This Records",
+    "retry": "2027-02-16"
+  },
+  "https://burnthisrecords.bandcamp.com/album/milk-job": {
+    "album": {
+      "group": "comedy",
+      "id": "29738e92d49a429358a8fade849645ab98088632c63d0104010d582ca35419d7",
+      "label": "Burn This Records",
+      "link": "https://burnthisrecords.bandcamp.com/album/milk-job",
+      "published": "2026-03-13T00:00:00+00:00",
+      "summary": "Brandie Posey — Milk Job • Burn This Records • Released March 13, 2026",
+      "title": "Brandie Posey — Milk Job"
+    },
+    "label": "Burn This Records",
+    "retry": "2027-02-16"
+  },
+  "https://burnthisrecords.bandcamp.com/album/normal-father": {
+    "album": {
+      "group": "comedy",
+      "id": "a19d73a385e3a84c8e626a9fed0adf1bcfea4cae5d13fc61f3fa55d42c7e5b20",
+      "label": "Burn This Records",
+      "link": "https://burnthisrecords.bandcamp.com/album/normal-father",
+      "published": "2026-04-03T00:00:00+00:00",
+      "summary": "Geneva Rust-Orta — Normal Father • Burn This Records • Released April 03, 2026",
+      "title": "Geneva Rust-Orta — Normal Father"
+    },
+    "label": "Burn This Records",
+    "retry": "2027-02-16"
+  },
+  "https://burnthisrecords.bandcamp.com/album/old-school": {
+    "album": {
+      "group": "comedy",
+      "id": "75d1ce156d87151ccf5234f5368224a8b0b429e875beaf4311050509b5995908",
+      "label": "Burn This Records",
+      "link": "https://burnthisrecords.bandcamp.com/album/old-school",
+      "published": "2025-10-31T00:00:00+00:00",
+      "summary": "Andy Iwancio — \"old school\" • Burn This Records • Released October 31, 2025",
+      "title": "Andy Iwancio — \"old school\""
+    },
+    "label": "Burn This Records",
+    "retry": "2027-02-16"
+  },
+  "https://burnthisrecords.bandcamp.com/album/son-of-your-dreams": {
+    "album": {
+      "group": "comedy",
+      "id": "52b0257484472d26846f807c5a6a8d129e8d42f85f54df105b21009f224147fd",
+      "label": "Burn This Records",
+      "link": "https://burnthisrecords.bandcamp.com/album/son-of-your-dreams",
+      "published": "2026-10-02T00:00:00+00:00",
+      "summary": "Katie Novotny — Son of Your Dreams • Burn This Records • Released October 02, 2026",
+      "title": "Katie Novotny — Son of Your Dreams"
+    },
+    "label": "Burn This Records",
+    "retry": "2027-02-16"
+  },
+  "https://burnthisrecords.bandcamp.com/album/squint-your-ears-2": {
+    "album": {
+      "group": "comedy",
+      "id": "7756c4954b87bc5d3a8d46a269ca11405c1e8a7dcd7f8c8d43b515bca5c22c63",
+      "label": "Burn This Records",
+      "link": "https://burnthisrecords.bandcamp.com/album/squint-your-ears-2",
+      "published": "2026-08-07T00:00:00+00:00",
+      "summary": "Good Cop / Rad Cop — Squint Your Ears • Burn This Records • Released August 07, 2026",
+      "title": "Good Cop / Rad Cop — Squint Your Ears"
+    },
+    "label": "Burn This Records",
+    "retry": "2027-02-16"
+  },
+  "https://burnthisrecords.bandcamp.com/album/thick-moranis-2": {
+    "album": {
+      "group": "comedy",
+      "id": "2065950fc60f62669750e8319f5c2b20a0fd092c2f100ec54f907c099ef5bacb",
+      "label": "Burn This Records",
+      "link": "https://burnthisrecords.bandcamp.com/album/thick-moranis-2",
+      "published": "2026-12-04T00:00:00+00:00",
+      "summary": "Reid Pegram — Thick Moranis • Burn This Records • Released December 04, 2026",
+      "title": "Reid Pegram — Thick Moranis"
+    },
+    "label": "Burn This Records",
+    "retry": "2027-02-16"
+  },
+  "https://burnthisrecords.bandcamp.com/album/worth-the-trouble": {
+    "album": {
+      "group": "comedy",
+      "id": "c1ba65de49fff964aa9c73ab702c9d7f7496f019d2bb0aa409f4a37200948cac",
+      "label": "Burn This Records",
+      "link": "https://burnthisrecords.bandcamp.com/album/worth-the-trouble",
+      "published": "2025-12-12T00:00:00+00:00",
+      "summary": "Jon Alcabes — Worth The Trouble • Burn This Records • Released December 12, 2025",
+      "title": "Jon Alcabes — Worth The Trouble"
+    },
+    "label": "Burn This Records",
+    "retry": "2027-02-16"
+  },
+  "https://burnthisrecords.bandcamp.com/album/wronged-from-above": {
+    "album": {
+      "group": "comedy",
+      "id": "136d63c12b419cc60c6e1aa87ac63fda6c5c60b94899f50977c41b11cb512988",
+      "label": "Burn This Records",
+      "link": "https://burnthisrecords.bandcamp.com/album/wronged-from-above",
+      "published": "2025-11-21T00:00:00+00:00",
+      "summary": "Jeremy Hellwig — Wronged From Above • Burn This Records • Released November 21, 2025",
+      "title": "Jeremy Hellwig — Wronged From Above"
+    },
+    "label": "Burn This Records",
+    "retry": "2027-02-16"
+  },
   "https://clareokane.bandcamp.com/album/everything-i-know-how-to-do": {
     "album": {
       "group": "comedy",
@@ -313,6 +1233,19 @@
     },
     "label": "Blonde Medicine",
     "retry": "2027-02-14"
+  },
+  "https://derrickcbrown.bandcamp.com/album/a-close-shave-with-heaven": {
+    "album": {
+      "group": "comedy",
+      "id": "2d70a92fb88dc9cfb909a30ee1b92c5b214c5ba638ce59e3d04b88107c329e11",
+      "label": "PGF Records",
+      "link": "https://derrickcbrown.bandcamp.com/album/a-close-shave-with-heaven",
+      "published": "2023-09-14T00:00:00+00:00",
+      "summary": "Derrick Brown — A Close Shave With Heaven • PGF Records • Released September 14, 2023",
+      "title": "Derrick Brown — A Close Shave With Heaven"
+    },
+    "label": "PGF Records",
+    "retry": "2027-02-16"
   },
   "https://dustinnickerson.bandcamp.com/album/is-that-your-dad": {
     "album": {
@@ -353,6 +1286,45 @@
     "label": "Blonde Medicine",
     "retry": "2027-02-14"
   },
+  "https://gianmarcosoresi.bandcamp.com/album/shelf-life-vol-2": {
+    "album": {
+      "group": "comedy",
+      "id": "29409349fb2b533bc4048af5087ec877009594679b5a5dad051ac3f9b463bb84",
+      "label": "Blonde Medicine",
+      "link": "https://gianmarcosoresi.bandcamp.com/album/shelf-life-vol-2",
+      "published": "2026-03-15T00:00:00+00:00",
+      "summary": "Gianmarco Soresi — Shelf Life: Vol. 2 • Blonde Medicine • Released March 15, 2026",
+      "title": "Gianmarco Soresi — Shelf Life: Vol. 2"
+    },
+    "label": "Blonde Medicine",
+    "retry": "2027-02-16"
+  },
+  "https://gianmarcosoresi.bandcamp.com/album/thief-of-joy-live-in-san-francisco": {
+    "album": {
+      "group": "comedy",
+      "id": "ec94fb59cd213a9ace0b57382d1f503eb68404672046a55e34a84850c3a4792d",
+      "label": "Blonde Medicine",
+      "link": "https://gianmarcosoresi.bandcamp.com/album/thief-of-joy-live-in-san-francisco",
+      "published": "2025-10-17T00:00:00+00:00",
+      "summary": "Gianmarco Soresi — Thief of Joy (Live in San Francisco) • Blonde Medicine • Released October 17, 2025",
+      "title": "Gianmarco Soresi — Thief of Joy (Live in San Francisco)"
+    },
+    "label": "Blonde Medicine",
+    "retry": "2027-02-16"
+  },
+  "https://jackiekashian.bandcamp.com/album/alter-kashian": {
+    "album": {
+      "group": "comedy",
+      "id": "2b2c0972f5aae988e7ab2c373db37992771f8c7a956fd57a34918fa20d22df8f",
+      "label": "Blonde Medicine",
+      "link": "https://jackiekashian.bandcamp.com/album/alter-kashian",
+      "published": "2026-03-27T00:00:00+00:00",
+      "summary": "Jackie Kashian — Alter-Kashian • Blonde Medicine • Released March 27, 2026",
+      "title": "Jackie Kashian — Alter-Kashian"
+    },
+    "label": "Blonde Medicine",
+    "retry": "2027-02-16"
+  },
   "https://janetmcnamara.bandcamp.com/album/not-smart-enough": {
     "album": {
       "group": "comedy",
@@ -364,6 +1336,101 @@
       "title": "Janet McNamara — Not Smart Enough"
     },
     "label": "PGF Records",
+    "retry": "2027-02-14"
+  },
+  "https://jonglaser.bandcamp.com/album/jon-glaser-s-soothing-meditations-for-the-solitary-dog": {
+    "label": "PGF Records",
+    "retry": "2026-12-22"
+  },
+  "https://jonozalay.bandcamp.com/album/beat-life-to-death": {
+    "album": {
+      "group": "comedy",
+      "id": "bb997b98fb0233fee17488cd8d836c9d8ef4e03b0489af9e402206401fcc3e85",
+      "label": "Blonde Medicine",
+      "link": "https://jonozalay.bandcamp.com/album/beat-life-to-death",
+      "published": "2025-11-07T00:00:00+00:00",
+      "summary": "Jono Zalay — Beat Life to Death • Blonde Medicine • Released November 07, 2025",
+      "title": "Jono Zalay — Beat Life to Death"
+    },
+    "label": "Blonde Medicine",
+    "retry": "2027-02-16"
+  },
+  "https://kellymacfarland.bandcamp.com/album/hot-gnome": {
+    "album": {
+      "group": "comedy",
+      "id": "6441ee5ac0410bf1bd3d2d57c578861c7d4d238fdd812259f563520c26455d63",
+      "label": "Blonde Medicine",
+      "link": "https://kellymacfarland.bandcamp.com/album/hot-gnome",
+      "published": "2026-04-17T00:00:00+00:00",
+      "summary": "Kelly MacFarland — Hot Gnome • Blonde Medicine • Released April 17, 2026",
+      "title": "Kelly MacFarland — Hot Gnome"
+    },
+    "label": "Blonde Medicine",
+    "retry": "2027-02-16"
+  },
+  "https://lizglazer.bandcamp.com/album/do-you-know-who-im-not": {
+    "album": {
+      "group": "comedy",
+      "id": "71587c5daf0af989fa995ecf062866f1ce9f2c294f07b670202cb5e0be4798f6",
+      "label": "Blonde Medicine",
+      "link": "https://lizglazer.bandcamp.com/album/do-you-know-who-im-not",
+      "published": "2025-12-01T00:00:00+00:00",
+      "summary": "Liz Glazer — Do You Know Who I'm Not? • Blonde Medicine • Released December 01, 2025",
+      "title": "Liz Glazer — Do You Know Who I'm Not?"
+    },
+    "label": "Blonde Medicine",
+    "retry": "2027-02-16"
+  },
+  "https://maevehiggins.bandcamp.com/album/a-very-special-woman": {
+    "album": {
+      "group": "comedy",
+      "id": "c93504eabe7d682a4ec7eea9c6933a90226bed4824173c6d8693764bd427bef2",
+      "label": "PGF Records",
+      "link": "https://maevehiggins.bandcamp.com/album/a-very-special-woman",
+      "published": "2022-11-16T00:00:00+00:00",
+      "summary": "Maeve Higgins — A Very Special Woman • PGF Records • Released November 16, 2022",
+      "title": "Maeve Higgins — A Very Special Woman"
+    },
+    "label": "PGF Records",
+    "retry": "2027-02-16"
+  },
+  "https://myqkaplan.bandcamp.com/album/live-in-between-albums-2-rocky-mountain-hi": {
+    "album": {
+      "group": "comedy",
+      "id": "98c31039d06f06598edb38a0413f5f47563b4f5ddfa96410eab627a8fe95a1bd",
+      "label": "Blonde Medicine",
+      "link": "https://myqkaplan.bandcamp.com/album/live-in-between-albums-2-rocky-mountain-hi",
+      "published": "2026-03-13T00:00:00+00:00",
+      "summary": "Myq Kaplan — Live in Between Albums 2: Rocky Mountain Hi! • Blonde Medicine • Released March 13, 2026",
+      "title": "Myq Kaplan — Live in Between Albums 2: Rocky Mountain Hi!"
+    },
+    "label": "Blonde Medicine",
+    "retry": "2027-02-16"
+  },
+  "https://myqkaplan.bandcamp.com/album/rini": {
+    "album": {
+      "group": "comedy",
+      "id": "b74ca934fe467824ea6c63d81334a12ced194d6852fa36e3532823e541560ebd",
+      "label": "Blonde Medicine",
+      "link": "https://myqkaplan.bandcamp.com/album/rini",
+      "published": "2025-12-12T00:00:00+00:00",
+      "summary": "Myq Kaplan — Rini • Blonde Medicine • Released December 12, 2025",
+      "title": "Myq Kaplan — Rini"
+    },
+    "label": "Blonde Medicine",
+    "retry": "2027-02-16"
+  },
+  "https://natogreen.bandcamp.com/album/the-darkest-hour": {
+    "album": {
+      "group": "comedy",
+      "id": "2c4d99abe20a58b33421427af136c1600e01b1d7e011e2863464871dd3b472c0",
+      "label": "Blonde Medicine",
+      "link": "https://natogreen.bandcamp.com/album/the-darkest-hour",
+      "published": "2026-08-14T00:00:00+00:00",
+      "summary": "Nato Green — The Darkest Hour • Blonde Medicine • Released August 14, 2026",
+      "title": "Nato Green — The Darkest Hour"
+    },
+    "label": "Blonde Medicine",
     "retry": "2027-02-14"
   },
   "https://pgfrecords.bandcamp.com/album/yule-log-jamz-the-world-s-hottest-wood-burning-sounds": {
@@ -421,6 +1488,26 @@
     "label": "Stand Up! Records",
     "retry": "2026-12-20"
   },
+  "https://standuprecords.com/products/richard-pryor-craps-after-hours-double-opaque-olive-vinyl": {
+    "label": "Stand Up! Records",
+    "retry": "2026-12-22"
+  },
+  "https://standuprecords.com/products/richard-pryor-double-vinyl-yellow-with-black-splatter": {
+    "label": "Stand Up! Records",
+    "retry": "2026-12-22"
+  },
+  "https://standuprecords.com/products/richard-pryor-live-at-the-comedy-store-1973-double-clear-with-smoke-swirl-vinyl": {
+    "label": "Stand Up! Records",
+    "retry": "2026-12-22"
+  },
+  "https://standuprecords.com/products/sam-miller-round-trip-clear-vinyl": {
+    "label": "Stand Up! Records",
+    "retry": "2026-12-22"
+  },
+  "https://standuprecords.com/products/tony-camin-a-ass-pocket-of-whimsy-download": {
+    "label": "Stand Up! Records",
+    "retry": "2026-12-22"
+  },
   "https://themandalman.bandcamp.com/album/-": {
     "album": {
       "group": "comedy",
@@ -434,9 +1521,30 @@
     "label": "Blonde Medicine",
     "retry": "2027-02-14"
   },
+  "https://troywalkeresq.bandcamp.com/album/esquire": {
+    "album": {
+      "group": "comedy",
+      "id": "eecd82ea5fcb4e33e24dd17606db7383583f4f90fb4438f9d942a53fe60b2d6a",
+      "label": "Blonde Medicine",
+      "link": "https://troywalkeresq.bandcamp.com/album/esquire",
+      "published": "2026-02-20T00:00:00+00:00",
+      "summary": "Troy Walker — Esquire • Blonde Medicine • Released February 20, 2026",
+      "title": "Troy Walker — Esquire"
+    },
+    "label": "Blonde Medicine",
+    "retry": "2027-02-16"
+  },
   "https://www.monkeybarrelrecords.com/product-page/amy-matthews-commute-with-the-foxes": {
     "label": "Monkey Barrel Records",
     "retry": "2026-12-20"
+  },
+  "https://www.monkeybarrelrecords.com/product-page/ari-eldjárn-eagle-fire-iron-frosted-clear-vinyl-lp": {
+    "label": "Monkey Barrel Records",
+    "retry": "2026-12-22"
+  },
+  "https://www.monkeybarrelrecords.com/product-page/john-kearns-double-take-fade-away-transparent-yellow-vinyl-lp": {
+    "label": "Monkey Barrel Records",
+    "retry": "2026-12-22"
   },
   "https://www.monkeybarrelrecords.com/product-page/john-luke-roberts-it-is-better-brick-red-vinyl-lp": {
     "label": "Monkey Barrel Records",
@@ -475,5 +1583,213 @@
     },
     "label": "PGF Records",
     "retry": "2027-02-14"
+  },
+  "seed:https://burnthisrecords.bandcamp.com/album/mental-spillness": {
+    "album": {
+      "group": "comedy",
+      "id": "b7b31df2eae002ed000247ae3865b5fa0013362b4b23e1f9c684f2730f6617ad",
+      "label": "Burn This Records",
+      "link": "https://burnthisrecords.bandcamp.com/album/mental-spillness",
+      "published": "2026-07-10T00:00:00+00:00",
+      "summary": "Sal Calanni — Mental Spillness • Burn This Records • Released July 10, 2026",
+      "title": "Sal Calanni — Mental Spillness"
+    },
+    "label": "Burn This Records",
+    "retry": "9999-12-31"
+  },
+  "seed:https://burnthisrecords.bandcamp.com/album/son-of-your-dreams": {
+    "album": {
+      "group": "comedy",
+      "id": "52b0257484472d26846f807c5a6a8d129e8d42f85f54df105b21009f224147fd",
+      "label": "Burn This Records",
+      "link": "https://burnthisrecords.bandcamp.com/album/son-of-your-dreams",
+      "published": "2026-10-02T00:00:00+00:00",
+      "summary": "Katie Novotny — Son of Your Dreams • Burn This Records • Released October 02, 2026",
+      "title": "Katie Novotny — Son of Your Dreams"
+    },
+    "label": "Burn This Records",
+    "retry": "9999-12-31"
+  },
+  "seed:https://burnthisrecords.bandcamp.com/album/thick-moranis-2": {
+    "album": {
+      "group": "comedy",
+      "id": "2065950fc60f62669750e8319f5c2b20a0fd092c2f100ec54f907c099ef5bacb",
+      "label": "Burn This Records",
+      "link": "https://burnthisrecords.bandcamp.com/album/thick-moranis-2",
+      "published": "2026-12-04T00:00:00+00:00",
+      "summary": "Reid Pegram — Thick Moranis • Burn This Records • Released December 04, 2026",
+      "title": "Reid Pegram — Thick Moranis"
+    },
+    "label": "Burn This Records",
+    "retry": "9999-12-31"
+  },
+  "seed:https://music.apple.com/us/album/at-carolines-nyc/6774734686": {
+    "album": {
+      "group": "comedy",
+      "id": "cb17df3c02e588d2b520876ba67964dc8aeed3d3c37e2f5171c4a1c8254f4cba",
+      "label": "Comedy Dynamics",
+      "link": "https://music.apple.com/us/album/at-carolines-nyc/6774734686",
+      "published": "2026-06-26T00:00:00+00:00",
+      "summary": "Bob the Drag Queen — At Caroline's NYC • Comedy Dynamics • Released June 26, 2026",
+      "title": "Bob the Drag Queen — At Caroline's NYC"
+    },
+    "label": "Comedy Dynamics",
+    "retry": "9999-12-31"
+  },
+  "seed:https://music.apple.com/us/album/bad-mom/6780573297?i=6780573378": {
+    "album": {
+      "group": "comedy",
+      "id": "fb1f9162c366eba93fddc9fbbd3ffd2dc55f997dc69ee18484570daf476ab7da",
+      "label": "Stark Raving Black",
+      "link": "https://music.apple.com/us/album/bad-mom/6780573297",
+      "published": "2026-07-15T00:00:00+00:00",
+      "summary": "Ophira Eisenberg — I Used to Be Nicer • Stark Raving Black • Released July 15, 2026",
+      "title": "Ophira Eisenberg — I Used to Be Nicer"
+    },
+    "label": "Stark Raving Black",
+    "retry": "9999-12-31"
+  },
+  "seed:https://music.apple.com/us/album/blocks/6828022707": {
+    "album": {
+      "group": "comedy",
+      "id": "8fc72850ae5e8d21ff2b2a8daf0050eead243bf7bae0940bbf68d4d0063145a9",
+      "label": "Goat Song Records",
+      "link": "https://music.apple.com/us/album/blocks/6828022707",
+      "published": "2026-11-02T00:00:00+00:00",
+      "summary": "Neal Brennan — Blocks • Goat Song Records • Released November 02, 2026",
+      "title": "Neal Brennan — Blocks"
+    },
+    "label": "Goat Song Records",
+    "retry": "9999-12-31"
+  },
+  "seed:https://music.apple.com/us/album/delightful/6779362158": {
+    "album": {
+      "group": "comedy",
+      "id": "64252404d6051da8ac93d2fb1b1c44015dae1a689efa41928096626bade3937d",
+      "label": "Comedy Dynamics",
+      "link": "https://music.apple.com/us/album/delightful/6779362158",
+      "published": "2026-07-03T00:00:00+00:00",
+      "summary": "Zack Lyman — Delightful • Comedy Dynamics • Released July 03, 2026",
+      "title": "Zack Lyman — Delightful"
+    },
+    "label": "Comedy Dynamics",
+    "retry": "9999-12-31"
+  },
+  "seed:https://music.apple.com/us/album/empty-nester/6839310763": {
+    "album": {
+      "group": "comedy",
+      "id": "b9454d6d79015f4491b7d4923f1fe98b957d1d604ecc45ba66b693e590d047e1",
+      "label": "Viva Pictures",
+      "link": "https://music.apple.com/us/album/empty-nester/6839310763",
+      "published": "2026-11-14T00:00:00+00:00",
+      "summary": "Chad Daniels — Empty Nester • Viva Pictures • Released November 14, 2026",
+      "title": "Chad Daniels — Empty Nester"
+    },
+    "label": "Viva Pictures",
+    "retry": "9999-12-31"
+  },
+  "seed:https://music.apple.com/us/album/good-girl/6798360504": {
+    "album": {
+      "group": "comedy",
+      "id": "6e4f521d8c4d0b1bf5c37631221a7b8bd6c4890fa7eb256f0ba792204322e928",
+      "label": "800 Pound Gorilla",
+      "link": "https://music.apple.com/us/album/good-girl/6798360504",
+      "published": "2026-08-14T00:00:00+00:00",
+      "summary": "Nikki Glaser — Good Girl • 800 Pound Gorilla • Released August 14, 2026",
+      "title": "Nikki Glaser — Good Girl"
+    },
+    "label": "800 Pound Gorilla",
+    "retry": "9999-12-31"
+  },
+  "seed:https://music.apple.com/us/album/gotta-be-honest/6826405685": {
+    "album": {
+      "group": "comedy",
+      "id": "41b6005579fee9ea78d835a47cf8411ec95756fe9659afd868e5142d473f6f39",
+      "label": "Comedy Dynamics",
+      "link": "https://music.apple.com/us/album/gotta-be-honest/6826405685",
+      "published": "2026-11-06T00:00:00+00:00",
+      "summary": "Chris Alan — Gotta Be Honest • Comedy Dynamics • Released November 06, 2026",
+      "title": "Chris Alan — Gotta Be Honest"
+    },
+    "label": "Comedy Dynamics",
+    "retry": "9999-12-31"
+  },
+  "seed:https://music.apple.com/us/album/keepin-it-will/6817491508": {
+    "album": {
+      "group": "comedy",
+      "id": "5a6a396f697e2b03eae405787f855c3d26e7ce4a6afab9ffc224549ce8e60d75",
+      "label": "Comedy Dynamics",
+      "link": "https://music.apple.com/us/album/keepin-it-will/6817491508",
+      "published": "2026-10-23T00:00:00+00:00",
+      "summary": "J. Will — Keepin' It Will • Comedy Dynamics • Released October 23, 2026",
+      "title": "J. Will — Keepin' It Will"
+    },
+    "label": "Comedy Dynamics",
+    "retry": "9999-12-31"
+  },
+  "seed:https://music.apple.com/us/album/laugh-till-it-hurts/6794038261": {
+    "album": {
+      "group": "comedy",
+      "id": "5513ee82d65ac1b91a340f0d41901223893a5b41ab4077c00610cdb4c3625fbc",
+      "label": "Comedy Dynamics",
+      "link": "https://music.apple.com/us/album/laugh-till-it-hurts/6794038261",
+      "published": "2026-08-07T00:00:00+00:00",
+      "summary": "Anthony Rodia — Laugh Till It Hurts • Comedy Dynamics • Released August 07, 2026",
+      "title": "Anthony Rodia — Laugh Till It Hurts"
+    },
+    "label": "Comedy Dynamics",
+    "retry": "9999-12-31"
+  },
+  "seed:https://music.apple.com/us/album/live-alive/6825842690": {
+    "album": {
+      "group": "comedy",
+      "id": "e7884f9806525a397a6f747959087d1eba252ee4c37d4359cbbd00fcbbc77a1b",
+      "label": "Blonde Medicine",
+      "link": "https://music.apple.com/us/album/live-alive/6825842690",
+      "published": "2026-10-23T00:00:00+00:00",
+      "summary": "Ryan Sickler — Live & Alive • Blonde Medicine • Released October 23, 2026",
+      "title": "Ryan Sickler — Live & Alive"
+    },
+    "label": "Blonde Medicine",
+    "retry": "9999-12-31"
+  },
+  "seed:https://music.apple.com/us/album/long-tiddie-short-story/6824983070": {
+    "album": {
+      "group": "comedy",
+      "id": "deeabbc0550e5a86285849a5e0edfc146aca7a3d01ea1ff28a22da62e2680503",
+      "label": "Blonde Medicine",
+      "link": "https://music.apple.com/us/album/long-tiddie-short-story/6824983070",
+      "published": "2026-11-13T00:00:00+00:00",
+      "summary": "Punkie Johnson — Long Tiddie, Short Story • Blonde Medicine • Released November 13, 2026",
+      "title": "Punkie Johnson — Long Tiddie, Short Story"
+    },
+    "label": "Blonde Medicine",
+    "retry": "9999-12-31"
+  },
+  "seed:https://music.apple.com/us/album/mrs-saturday-night/6786468134": {
+    "album": {
+      "group": "comedy",
+      "id": "6ac12243462269edae2dd3f6974df614b7005e484a5c2015374443779ca4b8c2",
+      "label": "Git-R-Done Records",
+      "link": "https://music.apple.com/us/album/mrs-saturday-night/6786468134",
+      "published": "2026-08-11T00:00:00+00:00",
+      "summary": "Tammy Pescatelli — Mrs. Saturday Night • Git-R-Done Records • Released August 11, 2026",
+      "title": "Tammy Pescatelli — Mrs. Saturday Night"
+    },
+    "label": "Git-R-Done Records",
+    "retry": "9999-12-31"
+  },
+  "seed:https://music.apple.com/us/album/standup-comedy-for-christmas/6828999039": {
+    "album": {
+      "group": "comedy",
+      "id": "ff9ee5d77bebcc8b0eca29a438ab66bb3f3297e94664cb4e0400f83939ae0f67",
+      "label": "iTunes Comedy Chart",
+      "link": "https://music.apple.com/us/album/standup-comedy-for-christmas/6828999039",
+      "published": "2026-11-28T00:00:00+00:00",
+      "summary": "Demetri Martin — Standup Comedy for Christmas • iTunes Comedy Chart • Released November 28, 2026",
+      "title": "Demetri Martin — Standup Comedy for Christmas"
+    },
+    "label": "iTunes Comedy Chart",
+    "retry": "9999-12-31"
   }
 }
