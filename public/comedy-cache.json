@@ -314,6 +314,19 @@
     "label": "Blonde Medicine",
     "retry": "2027-02-14"
   },
+  "https://dustinnickerson.bandcamp.com/album/is-that-your-dad": {
+    "album": {
+      "group": "comedy",
+      "id": "6ce93d809ec759f1fdcca38b89d269ecb405dd0bb7f773b638f5471b16c12b00",
+      "label": "Blonde Medicine",
+      "link": "https://dustinnickerson.bandcamp.com/album/is-that-your-dad",
+      "published": "2026-12-11T00:00:00+00:00",
+      "summary": "Dustin Nickerson — Is That Your Dad?! • Blonde Medicine • Released December 11, 2026",
+      "title": "Dustin Nickerson — Is That Your Dad?!"
+    },
+    "label": "Blonde Medicine",
+    "retry": "2027-02-16"
+  },
   "https://eugenemirman.bandcamp.com/album/here-comes-the-whimsy": {
     "album": {
       "group": "comedy",
@@ -351,19 +364,6 @@
       "title": "Janet McNamara — Not Smart Enough"
     },
     "label": "PGF Records",
-    "retry": "2027-02-14"
-  },
-  "https://natogreen.bandcamp.com/album/the-darkest-hour": {
-    "album": {
-      "group": "comedy",
-      "id": "2c4d99abe20a58b33421427af136c1600e01b1d7e011e2863464871dd3b472c0",
-      "label": "Blonde Medicine",
-      "link": "https://natogreen.bandcamp.com/album/the-darkest-hour",
-      "published": "2026-08-14T00:00:00+00:00",
-      "summary": "Nato Green — The Darkest Hour • Blonde Medicine • Released August 14, 2026",
-      "title": "Nato Green — The Darkest Hour"
-    },
-    "label": "Blonde Medicine",
     "retry": "2027-02-14"
   },
   "https://pgfrecords.bandcamp.com/album/yule-log-jamz-the-world-s-hottest-wood-burning-sounds": {
