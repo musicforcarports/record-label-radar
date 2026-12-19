@@ -222,6 +222,11 @@
     "resolved": {},
     "retry": "2026-12-21"
   },
+  "discovery:search:800 Pound Gorilla Records": {
+    "label": "Apple Music discovery",
+    "resolved": {},
+    "retry": "2026-12-20"
+  },
   "discovery:search:Adam Christie": {
     "label": "Apple Music discovery",
     "resolved": {},
@@ -232,12 +237,27 @@
     "resolved": {},
     "retry": "2026-12-21"
   },
+  "discovery:search:Aparna Nancherla": {
+    "label": "Apple Music discovery",
+    "resolved": {},
+    "retry": "2026-12-21"
+  },
   "discovery:search:Arj Barker": {
     "label": "Apple Music discovery",
     "resolved": {},
     "retry": "2026-12-21"
   },
   "discovery:search:BSeenMedia": {
+    "label": "Apple Music discovery",
+    "resolved": {},
+    "retry": "2026-12-20"
+  },
+  "discovery:search:Beth Stelling": {
+    "label": "Apple Music discovery",
+    "resolved": {},
+    "retry": "2026-12-21"
+  },
+  "discovery:search:Blonde Medicine": {
     "label": "Apple Music discovery",
     "resolved": {},
     "retry": "2026-12-20"
@@ -287,6 +307,11 @@
     },
     "retry": "2026-12-21"
   },
+  "discovery:search:Dan Soder": {
+    "label": "Apple Music discovery",
+    "resolved": {},
+    "retry": "2026-12-21"
+  },
   "discovery:search:Daniel Woodrow": {
     "label": "Apple Music discovery",
     "resolved": {},
@@ -307,7 +332,17 @@
     "resolved": {},
     "retry": "2026-12-21"
   },
+  "discovery:search:Ed Byrne": {
+    "label": "Apple Music discovery",
+    "resolved": {},
+    "retry": "2026-12-21"
+  },
   "discovery:search:Emo Philips": {
+    "label": "Apple Music discovery",
+    "resolved": {},
+    "retry": "2026-12-21"
+  },
+  "discovery:search:Fern Brady": {
     "label": "Apple Music discovery",
     "resolved": {},
     "retry": "2026-12-21"
@@ -347,6 +382,11 @@
     "resolved": {},
     "retry": "2026-12-20"
   },
+  "discovery:search:James Acaster": {
+    "label": "Apple Music discovery",
+    "resolved": {},
+    "retry": "2026-12-21"
+  },
   "discovery:search:Jaron Myers": {
     "label": "Apple Music discovery",
     "resolved": {
@@ -378,6 +418,11 @@
     "retry": "2026-12-21"
   },
   "discovery:search:Jim Norton": {
+    "label": "Apple Music discovery",
+    "resolved": {},
+    "retry": "2026-12-21"
+  },
+  "discovery:search:Jimmy Carr": {
     "label": "Apple Music discovery",
     "resolved": {},
     "retry": "2026-12-21"
@@ -427,7 +472,17 @@
     "resolved": {},
     "retry": "2026-12-20"
   },
+  "discovery:search:Nish Kumar": {
+    "label": "Apple Music discovery",
+    "resolved": {},
+    "retry": "2026-12-21"
+  },
   "discovery:search:Patton Oswalt": {
+    "label": "Apple Music discovery",
+    "resolved": {},
+    "retry": "2026-12-20"
+  },
+  "discovery:search:Punchline Records": {
     "label": "Apple Music discovery",
     "resolved": {},
     "retry": "2026-12-20"
@@ -447,7 +502,22 @@
     "resolved": {},
     "retry": "2026-12-21"
   },
+  "discovery:search:Russell Howard": {
+    "label": "Apple Music discovery",
+    "resolved": {},
+    "retry": "2026-12-21"
+  },
   "discovery:search:Sammy Obeid": {
+    "label": "Apple Music discovery",
+    "resolved": {},
+    "retry": "2026-12-21"
+  },
+  "discovery:search:Sarah Millican": {
+    "label": "Apple Music discovery",
+    "resolved": {},
+    "retry": "2026-12-21"
+  },
+  "discovery:search:Shane Torres": {
     "label": "Apple Music discovery",
     "resolved": {},
     "retry": "2026-12-21"
@@ -477,10 +547,20 @@
     "resolved": {},
     "retry": "2026-12-21"
   },
+  "discovery:search:Stewart Lee": {
+    "label": "Apple Music discovery",
+    "resolved": {},
+    "retry": "2026-12-21"
+  },
   "discovery:search:Taylor Tomlinson": {
     "label": "Apple Music discovery",
     "resolved": {},
     "retry": "2026-12-21"
+  },
+  "discovery:search:aspecialthing records": {
+    "label": "Apple Music discovery",
+    "resolved": {},
+    "retry": "2026-12-20"
   },
   "discovery:search:comedy special": {
     "label": "Apple Music discovery",
