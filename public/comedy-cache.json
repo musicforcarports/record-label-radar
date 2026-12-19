@@ -242,7 +242,17 @@
     "resolved": {},
     "retry": "2026-12-21"
   },
+  "discovery:search:Ardal O'Hanlon": {
+    "label": "Apple Music discovery",
+    "resolved": {},
+    "retry": "2026-12-21"
+  },
   "discovery:search:Arj Barker": {
+    "label": "Apple Music discovery",
+    "resolved": {},
+    "retry": "2026-12-21"
+  },
+  "discovery:search:Atsuko Okatsuka": {
     "label": "Apple Music discovery",
     "resolved": {},
     "retry": "2026-12-21"
@@ -276,6 +286,11 @@
     "label": "Apple Music discovery",
     "resolved": {},
     "retry": "2026-12-21"
+  },
+  "discovery:search:Comedy Central Records": {
+    "label": "Apple Music discovery",
+    "resolved": {},
+    "retry": "2026-12-20"
   },
   "discovery:search:Comedy Dynamics": {
     "label": "Apple Music discovery",
@@ -352,6 +367,11 @@
     "resolved": {},
     "retry": "2026-12-21"
   },
+  "discovery:search:Gabriel Iglesias": {
+    "label": "Apple Music discovery",
+    "resolved": {},
+    "retry": "2026-12-21"
+  },
   "discovery:search:Gary Owen": {
     "label": "Apple Music discovery",
     "resolved": {},
@@ -366,6 +386,16 @@
     "label": "Apple Music discovery",
     "resolved": {},
     "retry": "2026-12-20"
+  },
+  "discovery:search:Hannah Gadsby": {
+    "label": "Apple Music discovery",
+    "resolved": {},
+    "retry": "2026-12-21"
+  },
+  "discovery:search:Hasan Minhaj": {
+    "label": "Apple Music discovery",
+    "resolved": {},
+    "retry": "2026-12-21"
   },
   "discovery:search:Helium Comedy Records": {
     "label": "Apple Music discovery",
@@ -383,6 +413,11 @@
     "retry": "2026-12-20"
   },
   "discovery:search:James Acaster": {
+    "label": "Apple Music discovery",
+    "resolved": {},
+    "retry": "2026-12-21"
+  },
+  "discovery:search:Janelle James": {
     "label": "Apple Music discovery",
     "resolved": {},
     "retry": "2026-12-21"
@@ -412,6 +447,11 @@
     "resolved": {},
     "retry": "2026-12-21"
   },
+  "discovery:search:Jessica Kirson": {
+    "label": "Apple Music discovery",
+    "resolved": {},
+    "retry": "2026-12-21"
+  },
   "discovery:search:Jim Jefferies": {
     "label": "Apple Music discovery",
     "resolved": {},
@@ -423,6 +463,11 @@
     "retry": "2026-12-21"
   },
   "discovery:search:Jimmy Carr": {
+    "label": "Apple Music discovery",
+    "resolved": {},
+    "retry": "2026-12-21"
+  },
+  "discovery:search:Jo Koy": {
     "label": "Apple Music discovery",
     "resolved": {},
     "retry": "2026-12-21"
@@ -477,6 +522,11 @@
     "resolved": {},
     "retry": "2026-12-21"
   },
+  "discovery:search:PGF Records": {
+    "label": "Apple Music discovery",
+    "resolved": {},
+    "retry": "2026-12-20"
+  },
   "discovery:search:Patton Oswalt": {
     "label": "Apple Music discovery",
     "resolved": {},
@@ -502,6 +552,11 @@
     "resolved": {},
     "retry": "2026-12-21"
   },
+  "discovery:search:Ronny Chieng": {
+    "label": "Apple Music discovery",
+    "resolved": {},
+    "retry": "2026-12-21"
+  },
   "discovery:search:Russell Howard": {
     "label": "Apple Music discovery",
     "resolved": {},
@@ -513,6 +568,11 @@
     "retry": "2026-12-21"
   },
   "discovery:search:Sarah Millican": {
+    "label": "Apple Music discovery",
+    "resolved": {},
+    "retry": "2026-12-21"
+  },
+  "discovery:search:Sebastian Maniscalco": {
     "label": "Apple Music discovery",
     "resolved": {},
     "retry": "2026-12-21"
@@ -547,12 +607,27 @@
     "resolved": {},
     "retry": "2026-12-21"
   },
+  "discovery:search:Stand Up! Records": {
+    "label": "Apple Music discovery",
+    "resolved": {},
+    "retry": "2026-12-20"
+  },
   "discovery:search:Stewart Lee": {
     "label": "Apple Music discovery",
     "resolved": {},
     "retry": "2026-12-21"
   },
   "discovery:search:Taylor Tomlinson": {
+    "label": "Apple Music discovery",
+    "resolved": {},
+    "retry": "2026-12-21"
+  },
+  "discovery:search:Wanda Sykes": {
+    "label": "Apple Music discovery",
+    "resolved": {},
+    "retry": "2026-12-21"
+  },
+  "discovery:search:Zainab Johnson": {
     "label": "Apple Music discovery",
     "resolved": {},
     "retry": "2026-12-21"
