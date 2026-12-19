@@ -262,6 +262,7 @@ def validate(sources):
             "feed",
             "comedy",
             "jazz",
+            "comedy-mix",
         ):
             raise ValueError("Invalid feed name: " + slug)
         if s["name"] in names or slug in slugs:
@@ -1181,10 +1182,325 @@ def jazz_albums(history):
     return balanced_jazz([v.get("record") for v in cache.values()], today)
 
 
+# Stand-up back catalog from the US Apple Music album listings. Keep original
+# release dates separate from the date each album is featured in the RSS feed.
+STANDUP_CATALOG = (
+    ("Ali Wong","Baby Cobra","https://music.apple.com/us/album/baby-cobra/1277186687","2017-10-06"),
+    ("Ali Wong","Single Lady (A Netflix Comedy Special)","https://music.apple.com/us/album/single-lady-a-netflix-comedy-special/1832878974","2025-08-15"),
+    ("Andrew Daly","Nine Sweaters","https://music.apple.com/us/album/nine-sweaters/1360185865","2008-09-09"),
+    ("Anthony Jeselnik","Shakespeare","https://music.apple.com/us/album/shakespeare/1834786871","2010-09-21"),
+    ("Anthony Jeselnik","Caligula","https://music.apple.com/us/album/caligula/1834786720","2013-01-15"),
+    ("Anthony Jeselnik","Fire in the Maternity Ward","https://music.apple.com/us/album/fire-in-the-maternity-ward/1738579715","2021-03-12"),
+    ("Anthony Jeselnik","Bones and All (A Netflix Comedy Special)","https://music.apple.com/us/album/bones-and-all-a-netflix-comedy-special/1832878996","2025-08-15"),
+    ("Baron Vaughn","Raised by Cable","https://music.apple.com/us/album/raised-by-cable/1360039393","2011-06-09"),
+    ("Bill Burr","Drop Dead Years","https://music.apple.com/us/album/drop-dead-years/1827010791","2025-08-01"),
+    ("Bob Newhart","The Button-Down Mind Strikes Back","https://music.apple.com/us/album/the-button-down-mind-strikes-back/358164855","1960-01-01"),
+    ("Bob Newhart","The Button-Down Mind of Bob Newhart","https://music.apple.com/us/album/the-button-down-mind-of-bob-newhart/1535970046","1960-09-15"),
+    ("Bob Newhart","Behind the Button-Down Mind of Bob Newhart","https://music.apple.com/us/album/behind-the-button-down-mind-of-bob-newhart/349010673","1961-01-01"),
+    ("Bob Newhart","The Button-Down Mind On TV","https://music.apple.com/us/album/the-button-down-mind-on-tv/268006351","1962-01-01"),
+    ("Bob Newhart","Bob Newhart Faces Bob Newhart","https://music.apple.com/us/album/bob-newhart-faces-bob-newhart/268045611","1964-01-01"),
+    ("Bob Newhart","The Windmills Are Weakening","https://music.apple.com/us/album/the-windmills-are-weakening/267976677","1965-01-01"),
+    ("Bob Newhart","Off the Record","https://music.apple.com/us/album/off-the-record/1739880101","2020-12-17"),
+    ("Brian Posehn","Live in Nerd Rage","https://music.apple.com/us/album/live-in-nerd-rage/158360455","2006-07-11"),
+    ("Brian Posehn","The Fartist","https://music.apple.com/us/album/the-fartist/1211953240","2013-06-25"),
+    ("Brian Regan","I Walked on the Moon","https://music.apple.com/us/album/i-walked-on-the-moon/1734695062","2004-01-01"),
+    ("Chad Daniels","Busy Being Awesome","https://music.apple.com/us/album/busy-being-awesome/360583693","2009-01-27"),
+    ("Chad Daniels","You're the Best","https://music.apple.com/us/album/youre-the-best/529566708","2012-06-19"),
+    ("Chad Daniels","Natural Selection","https://music.apple.com/us/album/natural-selection/834861277","2014-04-01"),
+    ("Chad Daniels","Footprints on the Moon","https://music.apple.com/us/album/footprints-on-the-moon/1744059405","2017-02-03"),
+    ("Chad Daniels","Dad Chaniels","https://music.apple.com/us/album/dad-chaniels/1744061698","2019-04-01"),
+    ("Chad Daniels","Twelfth Night","https://music.apple.com/us/album/twelfth-night/1739480152","2021-09-01"),
+    ("Chad Daniels","For Reels","https://music.apple.com/us/album/for-reels/1854175324","2025-12-12"),
+    ("Chad Daniels","Empty Nester","https://music.apple.com/us/album/empty-nester/6839310763","2026-11-14"),
+    ("Chris Gethard","My Comedy Album","https://music.apple.com/us/album/my-comedy-album/804235512","2014-04-22"),
+    ("Chris Gethard","Career Suicide","https://music.apple.com/us/album/career-suicide/1279438231","2017-01-01"),
+    ("Chris Rock","Roll with the New","https://music.apple.com/us/album/roll-with-the-new/1442976737","1997-04-01"),
+    ("Chris Rock","Bigger & Blacker","https://music.apple.com/us/album/bigger-blacker/1443193858","1999-07-01"),
+    ("Courtney Gilmour","Wonder Woman","https://music.apple.com/us/album/wonder-woman/1774443852","2024-10-25"),
+    ("Dan Cummins","Revenge Is Near","https://music.apple.com/us/album/revenge-is-near/320268115","2009-06-19"),
+    ("Dan Cummins","Hear This!","https://music.apple.com/us/album/hear-this/568816284","2012-10-12"),
+    ("Dan Cummins","Don't Wake the Bear","https://music.apple.com/us/album/dont-wake-the-bear/1154714345","2016-09-30"),
+    ("Dan Cummins","Maybe I'm the Problem","https://music.apple.com/us/album/maybe-im-the-problem/1376800549","2018-01-19"),
+    ("Dan Cummins","Trying To Get Better","https://music.apple.com/us/album/trying-to-get-better/1826901538","2025-08-08"),
+    ("Dana Gould","Funhouse","https://music.apple.com/us/album/funhouse/903584903","1998-11-10"),
+    ("Dana Gould","Perfectly Normal","https://music.apple.com/us/album/perfectly-normal/1793397482","2025-02-14"),
+    ("Dave Attell","Skanks For The Memories","https://music.apple.com/us/album/skanks-for-the-memories/1835415263","2003-02-04"),
+    ("Dave MacLean","Hot and Ready","https://music.apple.com/us/album/hot-and-ready/1840019907","2025-10-09"),
+    ("David Cross","Shut Up, You F*****g Baby!","https://music.apple.com/us/album/shut-up-you-f-g-baby/15367368","2002-11-05"),
+    ("David Cross","I'm from the Future","https://music.apple.com/us/album/im-from-the-future/1740645828","2022-09-16"),
+    ("David Cross","The End of The Beginning of The End","https://music.apple.com/us/album/the-end-of-the-beginning-of-the-end/1888223451","2026-04-10"),
+    ("David Dyer","Uncooked","https://music.apple.com/us/album/uncooked/1220185190","2017-06-30"),
+    ("Demetri Martin","These Are Jokes","https://music.apple.com/us/album/these-are-jokes/1815310639","2006-09-26"),
+    ("Demetri Martin","Standup Comedian","https://music.apple.com/us/album/standup-comedian/1815278149","2012-10-02"),
+    ("Deon Cole","Cole Blooded Seminar","https://music.apple.com/us/album/cole-blooded-seminar/1814861534","2016-06-28"),
+    ("Don Rickles","Speaks!","https://music.apple.com/us/album/speaks/346337023","1969-01-01"),
+    ("Eddie Izzard","Dress to Kill","https://music.apple.com/us/album/dress-to-kill/1577232927","2002-11-26"),
+    ("Eddie Izzard","Glorious","https://music.apple.com/us/album/glorious/1580973620","2003-02-11"),
+    ("Eddie Izzard","Stripped","https://music.apple.com/us/album/stripped/1583607173","2021-10-22"),
+    ("Eddie Izzard","Live from Wembley","https://music.apple.com/us/album/live-from-wembley/1587058648","2021-11-05"),
+    ("Eddie Izzard","Live at Madison Square Garden","https://music.apple.com/us/album/live-at-madison-square-garden/1588434576","2021-11-12"),
+    ("Eddie Izzard","Sexie","https://music.apple.com/us/album/sexie/1587054634","2021-11-19"),
+    ("Eddie Izzard","Wunderbar","https://music.apple.com/us/album/wunderbar/1603481542","2022-02-18"),
+    ("Eddie Murphy","Comedian (Live)","https://music.apple.com/us/album/comedian-live/159846905","1983-01-01"),
+    ("Eddie Pepitone","The Collapse","https://music.apple.com/us/album/the-collapse/1831819152","2025-08-15"),
+    ("Eliza Skinner","Regarding My Lovers","https://music.apple.com/us/album/regarding-my-lovers/1527307424","2020-09-04"),
+    ("Emily Heller","Pasta","https://music.apple.com/us/album/pasta/1437308049","2018-11-02"),
+    ("Emma Arnold","Myself","https://music.apple.com/us/album/myself/1681332324","2023-04-28"),
+    ("Emo Philips","E=mo²","https://music.apple.com/us/album/e-mo/1351402920","1985-07-01"),
+    ("Emo Philips","Live from the Hasty Pudding Theater","https://music.apple.com/us/album/live-from-the-hasty-pudding-theater/1351404278","1987-04-01"),
+    ("Emo Philips","Emo","https://music.apple.com/us/album/emo/1838376775","2025-09-29"),
+    ("Eugene Mirman","God Is a Twelve-Year-Old Boy With Asperger's","https://music.apple.com/us/album/god-is-a-twelve-year-old-boy-with-aspergers/332823819","2009-10-06"),
+    ("Eugene Mirman","An Evening of Comedy in a Fake Underground Laboratory","https://music.apple.com/us/album/an-evening-of-comedy-in-a-fake-underground-laboratory/1815393597","2013-02-05"),
+    ("Gary Gulman","Boyish Man","https://music.apple.com/us/album/boyish-man/1211940044","2006-08-01"),
+    ("Gary Gulman","Conversations with Inanimate Objects","https://music.apple.com/us/album/conversations-with-inanimate-objects/1211938066","2013-12-10"),
+    ("George Carlin","FM & AM","https://music.apple.com/us/album/fm-am/1230269076","1972-01-01"),
+    ("George Carlin","Class Clown","https://music.apple.com/us/album/class-clown/1108626002","1972-04-01"),
+    ("George Carlin","A Place for My Stuff!","https://music.apple.com/us/album/a-place-for-my-stuff/1108633755","1981-04-01"),
+    ("George Carlin","Carlin on Campus","https://music.apple.com/us/album/carlin-on-campus/1108710126","1984-04-01"),
+    ("George Carlin","Jammin' in New York","https://music.apple.com/us/album/jammin-in-new-york/1109020551","1992-11-10"),
+    ("George Carlin","Back in Town","https://music.apple.com/us/album/back-in-town/1109016963","1996-03-30"),
+    ("George Carlin","You Are All Diseased","https://music.apple.com/us/album/you-are-all-diseased/1109017296","1999-02-10"),
+    ("George Carlin","Life Is Worth Losing","https://music.apple.com/us/album/life-is-worth-losing/1108651339","2006-04-01"),
+    ("George Carlin","It's Bad For Ya","https://music.apple.com/us/album/its-bad-for-ya/1108632892","2008-04-01"),
+    ("George Carlin","I Kinda Like It When a Lotta People Die","https://music.apple.com/us/album/i-kinda-like-it-when-a-lotta-people-die/1159872766","2016-09-16"),
+    ("Greg Giraldo","Good Day to Cross a River","https://music.apple.com/us/album/good-day-to-cross-a-river/1859245861","2006-10-24"),
+    ("Greg Giraldo","Midlife Vices","https://music.apple.com/us/album/midlife-vices/1827044211","2009-10-20"),
+    ("Hannibal Buress","My Name Is Hannibal","https://music.apple.com/us/album/my-name-is-hannibal/378898456","2010-07-27"),
+    ("Ian Edwards","Bill Burr Presents IanTalk: Ideas Not Worth Spreading","https://music.apple.com/us/album/bill-burr-presents-iantalk-ideas-not-worth-spreading/1738156328","2020-12-04"),
+    ("Jackie Fabulous","Menoplause","https://music.apple.com/us/album/menoplause/1621822485","2022-07-08"),
+    ("Jackie Kashian","Circus People","https://music.apple.com/us/album/circus-people/1693860099","2005-01-01"),
+    ("Jackie Kashian","This Will Make an Excellent Horcrux","https://music.apple.com/us/album/this-will-make-an-excellent-horcrux/834213897","2014-04-01"),
+    ("Jackie Kashian","Stay-Kashian","https://music.apple.com/us/album/stay-kashian/1693860094","2021-11-09"),
+    ("Jackie Martling","F Jackie","https://music.apple.com/us/album/f-jackie/1615778809","2000-09-19"),
+    ("James Adomian","Path of Most Resistance","https://music.apple.com/us/album/path-of-most-resistance/1762865871","2024-09-19"),
+    ("Jeff Dunham","Relative Disaster","https://music.apple.com/us/album/relative-disaster/1487891288","2019-12-20"),
+    ("Jen Kirkman","Self Help","https://music.apple.com/us/album/self-help/1360034185","2007-02-06"),
+    ("Jessica Kirson","Talking to Myself","https://music.apple.com/us/album/talking-to-myself/1525183399","2020-09-18"),
+    ("Jim Gaffigan","Doing My Time","https://music.apple.com/us/album/doing-my-time/1874684112","2004-12-07"),
+    ("Jim Gaffigan","Beyond the Pale","https://music.apple.com/us/album/beyond-the-pale/1874729379","2006-02-07"),
+    ("Jim Gaffigan","Cinco","https://music.apple.com/us/album/cinco/1206045125","2017-06-13"),
+    ("Jim Gaffigan","Noble Ape","https://music.apple.com/us/album/noble-ape/1364173371","2018-07-13"),
+    ("Jim Gaffigan","Quality Time","https://music.apple.com/us/album/quality-time/1463628884","2019-08-16"),
+    ("Jim Gaffigan","Dark Pale","https://music.apple.com/us/album/dark-pale/1694785932","2023-08-24"),
+    ("Jim Gaffigan","The Prisoner","https://music.apple.com/us/album/the-prisoner/1746598265","2024-06-01"),
+    ("Jim Gaffigan","The Skinny","https://music.apple.com/us/album/the-skinny/1818900797","2025-07-04"),
+    ("Joan Rivers","Presents Mr. Phyllis & Other Funny Stories","https://music.apple.com/us/album/presents-mr-phyllis-other-funny-stories/579001563","1965-01-01"),
+    ("Joan Rivers","The Next to Last Joan Rivers Album","https://music.apple.com/us/album/the-next-to-last-joan-rivers-album/1271000455","1969-04-01"),
+    ("Joan Rivers","What Becomes a Semi-Legend Most?","https://music.apple.com/us/album/what-becomes-a-semi-legend-most/1443189384","1983-01-01"),
+    ("Joe List","Are You Mad at Me?","https://music.apple.com/us/album/are-you-mad-at-me/1826847165","2016-07-15"),
+    ("Joe List","I Hate Myself","https://music.apple.com/us/album/i-hate-myself/1738156660","2020-10-02"),
+    ("Joe List","Enough for Everybody","https://music.apple.com/us/album/enough-for-everybody/1707537753","2023-12-12"),
+    ("Joe Praino","Joe Praino Takes the Stand","https://music.apple.com/us/album/joe-praino-takes-the-stand/1536373007","2016-11-08"),
+    ("Joe White","It's Fine","https://music.apple.com/us/album/its-fine/1484275181","2019-06-14"),
+    ("John Mulaney","The Top Part","https://music.apple.com/us/album/the-top-part/1859242279","2009-03-24"),
+    ("John Mulaney","New in Town","https://music.apple.com/us/album/new-in-town/1859242703","2012-01-28"),
+    ("John Mulaney","The Comeback Kid","https://music.apple.com/us/album/the-comeback-kid/1222073567","2017-06-16"),
+    ("Johnny Taylor","Tangled Up in Plaid","https://music.apple.com/us/album/tangled-up-in-plaid/916425999","2014-09-23"),
+    ("Josh Johnson","Leaps","https://music.apple.com/us/album/leaps/1732305704","2024-02-29"),
+    ("Kevin Nealon","Loose in the Crotch","https://music.apple.com/us/album/loose-in-the-crotch/1868807544","2026-01-30"),
+    ("Kurt Braunohler","How Do I Land?","https://music.apple.com/us/album/how-do-i-land/664946166","2013-08-20"),
+    ("Kurt Braunohler","Perfectly Stupid","https://music.apple.com/us/album/perfectly-stupid/1741153177","2022-10-06"),
+    ("Kyle Kinane","Death of the Party","https://music.apple.com/us/album/death-of-the-party/1360210950","2010-02-02"),
+    ("Kyle Kinane","Whiskey Icarus","https://music.apple.com/us/album/whiskey-icarus/1826846594","2012-01-01"),
+    ("Kyle Kinane","Loose in Chicago","https://music.apple.com/us/album/loose-in-chicago/1815143472","2016-10-18"),
+    ("Kyle Kinane","Shocks & Struts","https://music.apple.com/us/album/shocks-struts/1735043402","2023-07-17"),
+    ("Laurie Kilmartin","45 Jokes About My Dead Dad","https://music.apple.com/us/album/45-jokes-about-my-dead-dad/1241484057","2017-06-09"),
+    ("Laurie Kilmartin","Cis Woke Grief Slut","https://music.apple.com/us/album/cis-woke-grief-slut/1736159405","2024-03-19"),
+    ("Lenny Bruce","Dirty Words - Live 1962","https://music.apple.com/us/album/dirty-words-live-1962/393996411","2010-09-01"),
+    ("Lewis Black","The White Album (Live)","https://music.apple.com/us/album/the-white-album-live/5614969","2000-10-01"),
+    ("Lewis Black","The End of the Universe","https://music.apple.com/us/album/the-end-of-the-universe/5615035","2002-07-01"),
+    ("Lewis Black","Rules of Enragement","https://music.apple.com/us/album/rules-of-enragement/1859229013","2003-09-23"),
+    ("Lewis Black","The Carnegie Hall Performance","https://music.apple.com/us/album/the-carnegie-hall-performance/1859105896","2006-04-25"),
+    ("Lewis Black","Anticipation","https://music.apple.com/us/album/anticipation/1859244847","2008-08-05"),
+    ("Lewis Black","Stark Raving Black","https://music.apple.com/us/album/stark-raving-black/1859229093","2010-06-15"),
+    ("Lewis Black","Black to the Future","https://music.apple.com/us/album/black-to-the-future/1262141689","2017-10-13"),
+    ("Lewis Black","Thanks for Risking Your Life","https://music.apple.com/us/album/thanks-for-risking-your-life/1741448339","2020-09-22"),
+    ("Lindsay Glazer","Thanks, Dad.","https://music.apple.com/us/album/thanks-dad/1680587117","2023-04-14"),
+    ("Marc Maron","Not Sold Out","https://music.apple.com/us/album/not-sold-out/82063066","2005-10-04"),
+    ("Marc Maron","Too Real","https://music.apple.com/us/album/too-real/1736018625","2018-12-14"),
+    ("Marc Maron","More Later","https://music.apple.com/us/album/more-later/1738348560","2020-11-27"),
+    ("Marc Maron","From Bleak To Dark","https://music.apple.com/us/album/from-bleak-to-dark/1705321627","2023-09-15"),
+    ("Marc Maron","Panicked","https://music.apple.com/us/album/panicked/1831757320","2025-08-27"),
+    ("Margaret Cho","Psycho","https://music.apple.com/us/album/psycho/1468990817","2019-08-09"),
+    ("Maria Bamford","How to Win!","https://music.apple.com/us/album/how-to-win/210562649","2007-01-30"),
+    ("Maria Bamford","Ask Me About My New God!","https://music.apple.com/us/album/ask-me-about-my-new-god/1826845439","2013-07-16"),
+    ("Mark Normand","Still Got It","https://music.apple.com/us/album/still-got-it/1874697836","2014-07-14"),
+    ("Mark Normand","Out to Lunch","https://music.apple.com/us/album/out-to-lunch/1737324490","2020-03-13"),
+    ("Matt Braunger","Soak up the Night","https://music.apple.com/us/album/soak-up-the-night/1874720857","2009-07-14"),
+    ("Matt Braunger","Big Dumb Animal","https://music.apple.com/us/album/big-dumb-animal/1211929086","2015-02-06"),
+    ("Matt Braunger","Going Way Back","https://music.apple.com/us/album/going-way-back/1769080157","2018-09-21"),
+    ("Matt Braunger","Doug","https://music.apple.com/us/album/doug/1740430104","2022-09-15"),
+    ("Michelle Biloon","You Can Be an A*****e","https://music.apple.com/us/album/you-can-be-an-a-e/1360202991","2012-08-14"),
+    ("Mike Birbiglia","Two Drink Mike","https://music.apple.com/us/album/two-drink-mike/1859226871","2006-02-07"),
+    ("Mike Birbiglia","My Secret Public Journal","https://music.apple.com/us/album/my-secret-public-journal/1859226658","2007-09-25"),
+    ("Mike Birbiglia","My Girlfriend's Boyfriend","https://music.apple.com/us/album/my-girlfriends-boyfriend/1211935319","2013-11-25"),
+    ("Mike Birbiglia","The Good Life (A Netflix Comedy Special)","https://music.apple.com/us/album/the-good-life-a-netflix-comedy-special/1835144524","2025-08-22"),
+    ("Mitch Hedberg","Strategic Grill Locations","https://music.apple.com/us/album/strategic-grill-locations/1859227317","1999-01-01"),
+    ("Moshe Kasher","Crowd Surfing, Vol. 1","https://music.apple.com/us/album/crowd-surfing-vol-1/1490809934","2020-01-24"),
+    ("Ms. Pat","Rabbit","https://music.apple.com/us/album/rabbit/1735969295","2017-11-10"),
+    ("Myq Kaplan","Vegan Mind Meld","https://music.apple.com/us/album/vegan-mind-meld/1578553556","2010-04-27"),
+    ("Natasha Leggero","Live at Bimbo's","https://music.apple.com/us/album/live-at-bimbos/1815623832","2015-08-22"),
+    ("Nate Bargatze","Yelled at by a Clown","https://music.apple.com/us/album/yelled-at-by-a-clown/1360229586","2012-09-18"),
+    ("Nate Bargatze","Hello, World!","https://music.apple.com/us/album/hello-world/1705507962","2023-09-15"),
+    ("Neal Brennan","Blocks","https://music.apple.com/us/album/blocks/6828022707","2026-11-02"),
+    ("Neil Hamburger","Left for Dead In Malaysia","https://music.apple.com/us/album/left-for-dead-in-malaysia/82192412","1999-01-25"),
+    ("Nikki Glaser","Perfect","https://music.apple.com/us/album/perfect/1815628692","2016-01-01"),
+    ("Nikki Glaser","Good Girl","https://music.apple.com/us/album/good-girl/6798360504","2026-08-14"),
+    ("Nikki Glaser","Good Clean Filth","https://music.apple.com/us/album/good-clean-filth/6836529646","2026-12-04"),
+    ("Norm MacDonald","Me Doing Standup","https://music.apple.com/us/album/me-doing-standup/1874712549","2011-06-14"),
+    ("Patrice O'Neal","Mr. P","https://music.apple.com/us/album/mr-p/1670526661","2012-02-07"),
+    ("Patrice O'Neal","Unreleased","https://music.apple.com/us/album/unreleased/1643718723","2013-08-20"),
+    ("Patrice O'Neal","Patrice O'Neal Live!","https://music.apple.com/us/album/patrice-oneal-live/1740673508","2019-11-30"),
+    ("Patton Oswalt","Feelin' Kinda Patton","https://music.apple.com/us/album/feelin-kinda-patton/1791263162","2004-06-29"),
+    ("Patton Oswalt","Werewolves and Lollipops","https://music.apple.com/us/album/werewolves-and-lollipops/258368231","2007-07-10"),
+    ("Patton Oswalt","Finest Hour","https://music.apple.com/us/album/finest-hour/1835416034","2011-09-19"),
+    ("Patton Oswalt","Annihilation","https://music.apple.com/us/album/annihilation/1441713143","2018-12-21"),
+    ("Paul F. Tompkins","Impersonal","https://music.apple.com/us/album/impersonal/1360099000","2007-06-12"),
+    ("Paul F. Tompkins","Laboring Under Delusions: Live in Brooklyn","https://music.apple.com/us/album/laboring-under-delusions-live-in-brooklyn/1360166376","2012-10-23"),
+    ("Paul F. Tompkins","Crying and Driving","https://music.apple.com/us/album/crying-and-driving/1596193340","2021-11-26"),
+    ("Paul Reiser","Life, Death, & Rice Pudding","https://music.apple.com/us/album/life-death-rice-pudding/1786398077","2024-12-22"),
+    ("Paula Poundstone","Paula Poundstone Goes to College (For One Night)","https://music.apple.com/us/album/paula-poundstone-goes-to-college-for-one-night/1740214023","2021-10-22"),
+    ("Paula Poundstone","Cats, Cops and Stuff","https://music.apple.com/us/album/cats-cops-and-stuff/1739879659","2022-03-01"),
+    ("Paula Poundstone","Live at The Alex","https://music.apple.com/us/album/live-at-the-alex/1844879714","2025-10-24"),
+    ("Pete Holmes","Faces and Sounds","https://music.apple.com/us/album/faces-and-sounds/1237002528","2017-07-07"),
+    ("Rachel Feinstein","Thug Tears","https://music.apple.com/us/album/thug-tears/1815629970","2011-01-01"),
+    ("Rachel Feinstein","Only Whores Wear Purple","https://music.apple.com/us/album/only-whores-wear-purple/1815629910","2016-01-01"),
+    ("Reid Clark","At Chaos","https://music.apple.com/us/album/at-chaos/1846190874","2025-11-21"),
+    ("Richard Pryor","That N****r's Crazy","https://music.apple.com/us/album/that-n-rs-crazy/1059613819","1974-01-01"),
+    ("Richard Pryor","...Is It Something I Said?","https://music.apple.com/us/album/is-it-something-i-said/1059601424","1975-01-01"),
+    ("River Butcher","Butcher","https://music.apple.com/us/album/butcher/1120305813","2016-08-19"),
+    ("Rob Delaney","Jackie","https://music.apple.com/us/album/jackie/1738033949","2020-09-11"),
+    ("Robert Schimmel","Unprotected","https://music.apple.com/us/album/unprotected/298884222","1999-12-07"),
+    ("Robert Schimmel","Life Since Then","https://music.apple.com/us/album/life-since-then/1477122865","2009-01-13"),
+    ("Ron Funches","The Funches of Us","https://music.apple.com/us/album/the-funches-of-us/1212665767","2015-11-13"),
+    ("Ron Funches","Giggle Fit","https://music.apple.com/us/album/giggle-fit/1814657141","2019-01-04"),
+    ("Rory Scovel","Live Without Fear","https://music.apple.com/us/album/live-without-fear/1738579548","2021-06-17"),
+    ("Rory Scovel","Religion, Sex and a Few Things In Between","https://music.apple.com/us/album/religion-sex-and-a-few-things-in-between/1759566173","2024-08-23"),
+    ("Roy Wood Jr","Father Figure","https://music.apple.com/us/album/father-figure/1814644972","2017-02-21"),
+    ("Roy Wood Jr","Lonely Flowers","https://music.apple.com/us/album/lonely-flowers/1832882314","2025-08-29"),
+    ("Sam Jay","Salute Me or Shoot Me","https://music.apple.com/us/album/salute-me-or-shoot-me/1783621363","2024-12-13"),
+    ("Sam Morril","Class Act","https://music.apple.com/us/album/class-act/1815637788","2015-10-23"),
+    ("Sam Morril","Positive Influence","https://music.apple.com/us/album/positive-influence/1814639638","2018-09-14"),
+    ("Sam Morril","I Got This","https://music.apple.com/us/album/i-got-this/1737318785","2020-02-28"),
+    ("Sarah Silverman","Someone You Love","https://music.apple.com/us/album/someone-you-love/1700322127","2023-08-25"),
+    ("Shane Gillis","Live In Austin","https://music.apple.com/us/album/live-in-austin/1703114184","2021-11-24"),
+    ("Shaun Murphy","Neal","https://music.apple.com/us/album/neal/1606446658","2022-02-11"),
+    ("Steven Wright","I Have a Pony","https://music.apple.com/us/album/i-have-a-pony/305064721","1985-01-01"),
+    ("Taylor Williamson","Please Like Me","https://music.apple.com/us/album/please-like-me/1313553406","2017-12-29"),
+    ("Tig Notaro","Good One","https://music.apple.com/us/album/good-one/452703021","2011-08-02"),
+    ("Tig Notaro","Boyish Girl Interrupted","https://music.apple.com/us/album/boyish-girl-interrupted/1125475827","2016-08-05"),
+    ("Tig Notaro","Drawn","https://music.apple.com/us/album/drawn/1603366020","2022-02-04"),
+    ("Todd Barry","Medium Energy","https://music.apple.com/us/album/medium-energy/1826844944","2005-10-25"),
+    ("Todd Barry","The Crowd Work Tour","https://music.apple.com/us/album/the-crowd-work-tour/1211952789","2016-08-12"),
+    ("Tom Segura","White Girls with Cornrows","https://music.apple.com/us/album/white-girls-with-cornrows/1607501214","2012-10-01"),
+    ("Tom Segura","Completely Normal","https://music.apple.com/us/album/completely-normal/1211938875","2014-03-18"),
+    ("Tom Segura","Mostly Stories","https://music.apple.com/us/album/mostly-stories/1220187308","2017-04-28"),
+    ("Tony Sam","Scaredy Cat","https://music.apple.com/us/album/scaredy-cat/918913749","2014-10-07"),
+    ("Wyatt Cenac","Brooklyn","https://music.apple.com/us/album/brooklyn/1304231914","2014-10-21"),
+    ("Wyatt Cenac","LoFi Brooklyn","https://music.apple.com/us/album/lofi-brooklyn/1788551263","2024-12-31"),
+)
+
+
+MIX_SLUG = "comedy-mix"
+MIX_SIZE = 50
+MIX_DAILY = 10
+
+
+def mix_artist(title):
+    return album_key(re.split(r"\s[—–-]\s", title, maxsplit=1)[0])
+
+
+def mix_picks(albums, now, history):
+    """Keep 50 different comics. Each new edition adds 10 at the front."""
+    day = now.date()
+    records = {}
+    for artist, album, link, stamp in STANDUP_CATALOG:
+        rec = album_record("Stand-up", artist + " — " + album, link, stamp)
+        if stamp <= day.isoformat():
+            records[apple_album_id(link)] = rec
+    for rec in albums:
+        key = apple_album_id(rec.get("link"))
+        title = rec.get("title", "")
+        if (key and rec["link"].startswith("https://music.apple.com/us/album/")
+                and len(re.split(r"\s[—–-]\s", title, maxsplit=1)) == 2
+                and mix_artist(title) not in ("", "variousartists", "various")
+                and not unwanted_comedy(title)
+                and rec.get("published", "")[:10] <= day.isoformat()):
+            records.setdefault(key, rec)
+
+    # If an earlier build exists, retain its dates and order even if a source
+    # went offline. Never redate the same release on each scheduled refresh.
+    same_day = history and history[0]["published"][:10] == day.isoformat()
+    if same_day:
+        return history
+    retained = history[:MIX_SIZE - MIX_DAILY]
+    used = {mix_artist(r["title"]) for r in history[:MIX_SIZE]}
+    last_artist, last_album = {}, {}
+    for i, r in enumerate(history):
+        last_artist.setdefault(mix_artist(r["title"]), i)
+        last_album.setdefault(apple_album_id(r["link"]), i)
+    pool = []
+    for key, rec in records.items():
+        artist = mix_artist(rec["title"])
+        age = (day - dt.date.fromisoformat(rec["published"][:10])).days
+        if age < 0 or artist in used:
+            continue
+        # Older plays get first choice across artists and within each catalog.
+        order = hashlib.sha256((day.isoformat() + ":" + key).encode()).hexdigest()
+        pool.append((age < COMEDY_DAYS, -last_artist.get(artist, 9999),
+                     -last_album.get(key, 9999), order, key, artist, rec))
+    pool.sort(key=lambda row: row[1:4])
+    new = []
+    for slot in range(MIX_SIZE - len(retained)):
+        recent = slot % MIX_DAILY in (1, 6)
+        choice = next((r for r in pool if r[0] == recent and r[5] not in used), None)
+        if choice is None:
+            choice = next((r for r in pool if r[5] not in used), None)
+        if choice is None:
+            break
+        _, _, _, _, key, artist, rec = choice
+        used.add(artist)
+        # Publication dates refer to this editorial selection. The actual
+        # release year is kept in the description and in the directory.
+        featured = now - dt.timedelta(seconds=slot)
+        year = rec["published"][:4]
+        anchor = '<a href="{}">{}</a>'.format(html.escape(rec["link"]), html.escape(rec["title"]))
+        new.append(dict(title=rec["title"], link=rec["link"], group=MIX_SLUG,
+                        label="Stand-up · " + year, id="comedy-mix-apple-" + key,
+                        published=featured.isoformat(),
+                        summary=f'<p>{anchor} ({year})</p>'))
+    return (new + history)[:500]
+
+
+def publish_mix(albums, base):
+    directory = OUT / MIX_SLUG
+    directory.mkdir(exist_ok=True)
+    path = OUT / "comedy-mix-cache.json"
+    try:
+        prior = json.loads(path.read_text(encoding="utf-8"))
+        if not isinstance(prior, list) or not all(
+                isinstance(r, dict) and r.get("group") == MIX_SLUG and
+                all(isinstance(r.get(k), str) for k in ("published", "id", "title", "label", "summary", "link"))
+                and apple_album_id(r["link"]) for r in prior):
+            prior = []
+    except (OSError, ValueError):
+        prior = []
+    history = mix_picks(albums, NOW, prior)
+    items = history[:MIX_SIZE]
+    source = dict(name="Comedy Mix", slug=MIX_SLUG, aggregate=True,
+                  file="comedy-mix/feed.xml", url=base + "/#comedy-mix",
+                  genre="50 comedians · 10 rotating picks per day · Explicit material",
+                  description="Stand-up from the archives and recent releases. Each entry links to an Apple Music album. Dates mark when the picks were featured.")
+    write_feed(source, items, base)
+    path.write_text(json.dumps(history, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    print(len(items), "Comedy Mix albums")
+    return source, items
+
+
 def write_feed(source, items, base):
     rss = ET.Element("rss", version="2.0")
     ch = ET.SubElement(rss, "channel")
-    filename = source["slug"] + ".xml"
+    filename = source.get("file", source["slug"] + ".xml")
     for k, v in [
         ("title", source["name"]),
         ("link", source["url"]),
@@ -1233,7 +1549,7 @@ def panel(source, items, status, base):
     esc = html.escape
     slug = source["slug"]
     name = esc(source["name"])
-    feed = esc(f"{base}/{slug}.xml")
+    feed = esc(base + "/" + source.get("file", slug + ".xml"))
     extras = slug == "blue-note" or source.get("group") == "comedy"
     title = esc(source["genre"])
     if slug == "jazz":
@@ -1271,19 +1587,25 @@ def panel(source, items, status, base):
         else f' · <a href="{esc(source["url"])}">Visit source</a>'
     )
     group = "optional" if extras else "primary"
+    listen = ""
+    if slug == MIX_SLUG:
+        listen = ('<p class="links">For continuous routines, listen live on '
+                  '<a href="https://www.iheart.com/live/iheart-comedy-4902/">iHeart Comedy</a> or '
+                  '<a href="https://live365.com/station/LAD-Comedy-Radio-a18017">Laugh After Dark</a>. '
+                  'These stations have their own lineups.</p>')
     return f"""<article id="{slug}" class="{group}">
 <div class="row"><div><h3>{name}</h3><p>{title}</p></div>
 <button type="button" aria-label="Copy RSS link for {name}" data-link="{feed}">Copy RSS</button></div>
-<details><summary>{n} {noun}<span class="sr"> for {name}</span></summary>{warning}
+{listen}<details><summary>{n} {noun}<span class="sr"> for {name}</span></summary>{warning}
 <label><span class="sr">{name} </span>RSS address<input readonly value="{feed}" onfocus="this.select()"></label>
 <p class="links"><a href="{feed}">Open RSS</a>{source_link}</p>
 <ul>{''.join(lines)}</ul></details></article>"""
 
 
-def render(panels, combined, jazz):
+def render(panels, combined, jazz, mix=""):
     music = "".join(panels["music"])
     comedy = "".join(panels["comedy"])
-    count = len(panels["music"]) + 1
+    count = len(panels["music"]) + 1 + bool(mix)
     total = count + 1 + len(panels["comedy"])
     checked = NOW.strftime("%b %d, %Y · %H:%M UTC")
     return (
@@ -1335,6 +1657,7 @@ footer{padding-top:25px;padding-bottom:40px}footer p{margin-top:6px}
 </header>
 <main><section><h2>Jazz &amp; comedy</h2>"""
         + jazz
+        + mix
         + combined
         + """</section>
 <section id="music"><h2>Individual music labels</h2>"""
@@ -1444,12 +1767,14 @@ def main():
         base,
     )
     print(len(albums), "recent comedy albums")
-    for feed, items in [(jazz_station, titles), (station, albums)]:
+    mix_station, picks = publish_mix(albums, base)
+    mix = panel(mix_station, picks, {}, base)
+    for feed, items in [(jazz_station, titles), (station, albums), (mix_station, picks)]:
         status.append(
             dict(
                 name=feed["name"],
-                url=base + "/" + feed["slug"] + ".xml",
-                file=feed["slug"] + ".xml",
+                url=base + "/" + feed.get("file", feed["slug"] + ".xml"),
+                file=feed.get("file", feed["slug"] + ".xml"),
                 count=len(items),
                 found=len(items),
                 aggregate=True,
@@ -1460,7 +1785,7 @@ def main():
         path.write_text(
             json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8"
         )
-    (OUT / "index.html").write_text(render(panels, combined, jazz), encoding="utf-8")
+    (OUT / "index.html").write_text(render(panels, combined, jazz, mix), encoding="utf-8")
     (OUT / ".nojekyll").touch()
     (OUT / "feed.xml").unlink(missing_ok=True)
     successful = sum(bool(row["found"]) for row in status if not row.get("aggregate"))
