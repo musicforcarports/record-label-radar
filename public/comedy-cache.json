@@ -222,7 +222,27 @@
     "resolved": {},
     "retry": "2026-12-21"
   },
+  "discovery:search:Adam Christie": {
+    "label": "Apple Music discovery",
+    "resolved": {},
+    "retry": "2026-12-21"
+  },
+  "discovery:search:Ali Siddiq": {
+    "label": "Apple Music discovery",
+    "resolved": {},
+    "retry": "2026-12-21"
+  },
   "discovery:search:Arj Barker": {
+    "label": "Apple Music discovery",
+    "resolved": {},
+    "retry": "2026-12-21"
+  },
+  "discovery:search:BSeenMedia": {
+    "label": "Apple Music discovery",
+    "resolved": {},
+    "retry": "2026-12-20"
+  },
+  "discovery:search:Brian Simpson": {
     "label": "Apple Music discovery",
     "resolved": {},
     "retry": "2026-12-21"
@@ -272,12 +292,37 @@
     "resolved": {},
     "retry": "2026-12-21"
   },
+  "discovery:search:Don't Tell Comedy Presents": {
+    "label": "Apple Music discovery",
+    "resolved": {},
+    "retry": "2026-12-20"
+  },
   "discovery:search:Drew Lynch": {
     "label": "Apple Music discovery",
     "resolved": {},
     "retry": "2026-12-21"
   },
+  "discovery:search:Dustin Nickerson": {
+    "label": "Apple Music discovery",
+    "resolved": {},
+    "retry": "2026-12-21"
+  },
   "discovery:search:Emo Philips": {
+    "label": "Apple Music discovery",
+    "resolved": {},
+    "retry": "2026-12-21"
+  },
+  "discovery:search:Fortune Feimster": {
+    "label": "Apple Music discovery",
+    "resolved": {},
+    "retry": "2026-12-21"
+  },
+  "discovery:search:Gary Owen": {
+    "label": "Apple Music discovery",
+    "resolved": {},
+    "retry": "2026-12-21"
+  },
+  "discovery:search:Gianmarco Soresi": {
     "label": "Apple Music discovery",
     "resolved": {},
     "retry": "2026-12-21"
@@ -288,6 +333,11 @@
     "retry": "2026-12-20"
   },
   "discovery:search:Helium Comedy Records": {
+    "label": "Apple Music discovery",
+    "resolved": {},
+    "retry": "2026-12-20"
+  },
+  "discovery:search:Howl & Roar Records": {
     "label": "Apple Music discovery",
     "resolved": {},
     "retry": "2026-12-20"
@@ -347,6 +397,16 @@
     "resolved": {},
     "retry": "2026-12-21"
   },
+  "discovery:search:Maddy Kelly": {
+    "label": "Apple Music discovery",
+    "resolved": {},
+    "retry": "2026-12-21"
+  },
+  "discovery:search:Maeve Higgins": {
+    "label": "Apple Music discovery",
+    "resolved": {},
+    "retry": "2026-12-21"
+  },
   "discovery:search:Margaret Cho": {
     "label": "Apple Music discovery",
     "resolved": {},
@@ -372,6 +432,11 @@
     "resolved": {},
     "retry": "2026-12-20"
   },
+  "discovery:search:Real Good Comedy Records": {
+    "label": "Apple Music discovery",
+    "resolved": {},
+    "retry": "2026-12-20"
+  },
   "discovery:search:Rhizome Comedy": {
     "label": "Apple Music discovery",
     "resolved": {},
@@ -387,7 +452,32 @@
     "resolved": {},
     "retry": "2026-12-21"
   },
+  "discovery:search:Sheng Wang": {
+    "label": "Apple Music discovery",
+    "resolved": {
+      "810397f31c4aeb06f934b3ef1b5e0e5c5fa8bf766162595f854014e1877294a6": {
+        "group": "comedy",
+        "id": "810397f31c4aeb06f934b3ef1b5e0e5c5fa8bf766162595f854014e1877294a6",
+        "label": "Apple Music discovery",
+        "link": "https://music.apple.com/us/album/purple-a-netflix-comedy-special/6799540999",
+        "published": "2026-08-07T00:00:00+00:00",
+        "summary": "Sheng Wang — Purple (A Netflix Comedy Special) • Apple Music discovery • Released August 07, 2026",
+        "title": "Sheng Wang — Purple (A Netflix Comedy Special)"
+      }
+    },
+    "retry": "2026-12-21"
+  },
   "discovery:search:Sophia Johnson": {
+    "label": "Apple Music discovery",
+    "resolved": {},
+    "retry": "2026-12-21"
+  },
+  "discovery:search:Sophie Hughes": {
+    "label": "Apple Music discovery",
+    "resolved": {},
+    "retry": "2026-12-21"
+  },
+  "discovery:search:Taylor Tomlinson": {
     "label": "Apple Music discovery",
     "resolved": {},
     "retry": "2026-12-21"
