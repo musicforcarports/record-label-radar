@@ -337,7 +337,17 @@
     "resolved": {},
     "retry": "2026-12-20"
   },
+  "discovery:search:Doug Stanhope": {
+    "label": "Apple Music discovery",
+    "resolved": {},
+    "retry": "2026-12-21"
+  },
   "discovery:search:Drew Lynch": {
+    "label": "Apple Music discovery",
+    "resolved": {},
+    "retry": "2026-12-21"
+  },
+  "discovery:search:Drew Michael": {
     "label": "Apple Music discovery",
     "resolved": {},
     "retry": "2026-12-21"
@@ -373,6 +383,11 @@
     "retry": "2026-12-21"
   },
   "discovery:search:Gary Owen": {
+    "label": "Apple Music discovery",
+    "resolved": {},
+    "retry": "2026-12-21"
+  },
+  "discovery:search:Geoffrey Asmus": {
     "label": "Apple Music discovery",
     "resolved": {},
     "retry": "2026-12-21"
@@ -472,6 +487,21 @@
     "resolved": {},
     "retry": "2026-12-21"
   },
+  "discovery:search:Joe Pera": {
+    "label": "Apple Music discovery",
+    "resolved": {},
+    "retry": "2026-12-21"
+  },
+  "discovery:search:Jon Dore": {
+    "label": "Apple Music discovery",
+    "resolved": {},
+    "retry": "2026-12-21"
+  },
+  "discovery:search:Josh Gondelman": {
+    "label": "Apple Music discovery",
+    "resolved": {},
+    "retry": "2026-12-21"
+  },
   "discovery:search:Just for Laughs Live Sessions": {
     "label": "Apple Music discovery",
     "resolved": {},
@@ -502,10 +532,25 @@
     "resolved": {},
     "retry": "2026-12-20"
   },
+  "discovery:search:Matt Braunger": {
+    "label": "Apple Music discovery",
+    "resolved": {},
+    "retry": "2026-12-21"
+  },
   "discovery:search:Michelle Wolf": {
     "label": "Apple Music discovery",
     "resolved": {},
     "retry": "2026-12-20"
+  },
+  "discovery:search:Moses Storm": {
+    "label": "Apple Music discovery",
+    "resolved": {},
+    "retry": "2026-12-21"
+  },
+  "discovery:search:Moshe Kasher": {
+    "label": "Apple Music discovery",
+    "resolved": {},
+    "retry": "2026-12-21"
   },
   "discovery:search:Neal Brennan": {
     "label": "Apple Music discovery",
@@ -537,6 +582,11 @@
     "resolved": {},
     "retry": "2026-12-20"
   },
+  "discovery:search:Raanan Hershberg": {
+    "label": "Apple Music discovery",
+    "resolved": {},
+    "retry": "2026-12-21"
+  },
   "discovery:search:Real Good Comedy Records": {
     "label": "Apple Music discovery",
     "resolved": {},
@@ -558,6 +608,11 @@
     "retry": "2026-12-21"
   },
   "discovery:search:Russell Howard": {
+    "label": "Apple Music discovery",
+    "resolved": {},
+    "retry": "2026-12-21"
+  },
+  "discovery:search:Sam Tallent": {
     "label": "Apple Music discovery",
     "resolved": {},
     "retry": "2026-12-21"
@@ -623,6 +678,11 @@
     "retry": "2026-12-21"
   },
   "discovery:search:Wanda Sykes": {
+    "label": "Apple Music discovery",
+    "resolved": {},
+    "retry": "2026-12-21"
+  },
+  "discovery:search:Zach Galifianakis": {
     "label": "Apple Music discovery",
     "resolved": {},
     "retry": "2026-12-21"
