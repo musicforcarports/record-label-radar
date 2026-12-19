@@ -82,6 +82,11 @@
     "resolved": {},
     "retry": "2026-12-21"
   },
+  "discovery:match:danjamescommunityservice": {
+    "label": "Howl & Roar Records",
+    "resolved": {},
+    "retry": "2026-12-22"
+  },
   "discovery:match:dereksheenunrelatable": {
     "label": "Blonde Medicine",
     "resolved": {},
@@ -127,6 +132,11 @@
     },
     "retry": "2027-01-01"
   },
+  "discovery:match:howlandroarrecordsjenexfiles": {
+    "label": "Howl & Roar Records",
+    "resolved": {},
+    "retry": "2026-12-22"
+  },
   "discovery:match:katezasowskigarbageplate": {
     "label": "Aspecialthing Records",
     "resolved": {},
@@ -146,6 +156,11 @@
       }
     },
     "retry": "2027-01-01"
+  },
+  "discovery:match:lauramcleanlesbianwomanalternativecomedy": {
+    "label": "Howl & Roar Records",
+    "resolved": {},
+    "retry": "2026-12-22"
   },
   "discovery:match:melstephenssparkles": {
     "label": "Aspecialthing Records",
@@ -207,10 +222,20 @@
     "resolved": {},
     "retry": "2026-12-21"
   },
+  "discovery:search:Arj Barker": {
+    "label": "Apple Music discovery",
+    "resolved": {},
+    "retry": "2026-12-21"
+  },
   "discovery:search:Burn This Records": {
     "label": "Apple Music discovery",
     "resolved": {},
     "retry": "2026-12-20"
+  },
+  "discovery:search:Callum O'Neil": {
+    "label": "Apple Music discovery",
+    "resolved": {},
+    "retry": "2026-12-21"
   },
   "discovery:search:Comedy Dynamics": {
     "label": "Apple Music discovery",
@@ -222,7 +247,37 @@
     "resolved": {},
     "retry": "2026-12-20"
   },
+  "discovery:search:Counterfeit Sounds": {
+    "label": "Apple Music discovery",
+    "resolved": {},
+    "retry": "2026-12-20"
+  },
+  "discovery:search:D.L. Hughley": {
+    "label": "Apple Music discovery",
+    "resolved": {
+      "7aaf5c7128cc6f7f31d3f5a49eb8358e05f731b223eca459dda664da64038b1b": {
+        "group": "comedy",
+        "id": "7aaf5c7128cc6f7f31d3f5a49eb8358e05f731b223eca459dda664da64038b1b",
+        "label": "Apple Music discovery",
+        "link": "https://music.apple.com/us/album/laughing-with-a-legend-dl-hughley-in/6804252187",
+        "published": "2026-08-23T00:00:00+00:00",
+        "summary": "D.L. Hughley — Laughing With A Legend: DL Hughley in conversation with Septimius The Great • Apple Music discovery • Released August 23, 2026",
+        "title": "D.L. Hughley — Laughing With A Legend: DL Hughley in conversation with Septimius The Great"
+      }
+    },
+    "retry": "2026-12-21"
+  },
+  "discovery:search:Daniel Woodrow": {
+    "label": "Apple Music discovery",
+    "resolved": {},
+    "retry": "2026-12-21"
+  },
   "discovery:search:Drew Lynch": {
+    "label": "Apple Music discovery",
+    "resolved": {},
+    "retry": "2026-12-21"
+  },
+  "discovery:search:Emo Philips": {
     "label": "Apple Music discovery",
     "resolved": {},
     "retry": "2026-12-21"
@@ -237,12 +292,57 @@
     "resolved": {},
     "retry": "2026-12-20"
   },
+  "discovery:search:JFL Originals": {
+    "label": "Apple Music discovery",
+    "resolved": {},
+    "retry": "2026-12-20"
+  },
+  "discovery:search:Jaron Myers": {
+    "label": "Apple Music discovery",
+    "resolved": {
+      "ba89801843dcee7d74de51230121b93acfd3dee3f08996fc9345a471074393d7": {
+        "group": "comedy",
+        "id": "ba89801843dcee7d74de51230121b93acfd3dee3f08996fc9345a471074393d7",
+        "label": "Apple Music discovery",
+        "link": "https://music.apple.com/us/album/happier/6841505668",
+        "published": "2026-12-18T00:00:00+00:00",
+        "summary": "Jaron Myers — Happier • Apple Music discovery • Released December 18, 2026",
+        "title": "Jaron Myers — Happier"
+      }
+    },
+    "retry": "2026-12-21"
+  },
+  "discovery:search:Jeff Ross": {
+    "label": "Apple Music discovery",
+    "resolved": {},
+    "retry": "2026-12-21"
+  },
   "discovery:search:Jena Friedman": {
     "label": "Apple Music discovery",
     "resolved": {},
     "retry": "2026-12-21"
   },
   "discovery:search:Jim Jefferies": {
+    "label": "Apple Music discovery",
+    "resolved": {},
+    "retry": "2026-12-21"
+  },
+  "discovery:search:Jim Norton": {
+    "label": "Apple Music discovery",
+    "resolved": {},
+    "retry": "2026-12-21"
+  },
+  "discovery:search:Just for Laughs Live Sessions": {
+    "label": "Apple Music discovery",
+    "resolved": {},
+    "retry": "2026-12-20"
+  },
+  "discovery:search:Kate Davis": {
+    "label": "Apple Music discovery",
+    "resolved": {},
+    "retry": "2026-12-21"
+  },
+  "discovery:search:Katt Williams": {
     "label": "Apple Music discovery",
     "resolved": {},
     "retry": "2026-12-21"
@@ -262,6 +362,11 @@
     "resolved": {},
     "retry": "2026-12-20"
   },
+  "discovery:search:Netflix Is A Joke": {
+    "label": "Apple Music discovery",
+    "resolved": {},
+    "retry": "2026-12-20"
+  },
   "discovery:search:Patton Oswalt": {
     "label": "Apple Music discovery",
     "resolved": {},
@@ -272,7 +377,17 @@
     "resolved": {},
     "retry": "2026-12-20"
   },
+  "discovery:search:Robert Hawkins": {
+    "label": "Apple Music discovery",
+    "resolved": {},
+    "retry": "2026-12-21"
+  },
   "discovery:search:Sammy Obeid": {
+    "label": "Apple Music discovery",
+    "resolved": {},
+    "retry": "2026-12-21"
+  },
+  "discovery:search:Sophia Johnson": {
     "label": "Apple Music discovery",
     "resolved": {},
     "retry": "2026-12-21"
@@ -378,6 +493,31 @@
       }
     },
     "retry": "2027-02-14"
+  },
+  "https://800pgr.lnk.to/BitsandPieces": {
+    "ids": [
+      "6775886610"
+    ],
+    "label": "800 Pound Gorilla",
+    "resolved": {
+      "6775886610": {
+        "group": "comedy",
+        "id": "cb5bd8e5f2c9436c72d7ac0a003c2f5c4f64c368afbf92f0d1738176bba6e3f2",
+        "label": "800 Pound Gorilla",
+        "link": "https://music.apple.com/us/album/bits-pieces/6775886610",
+        "published": "2026-06-26T00:00:00+00:00",
+        "summary": "Jourdain Fisher — Bits & Pieces • 800 Pound Gorilla • Released June 26, 2026",
+        "title": "Jourdain Fisher — Bits & Pieces"
+      }
+    },
+    "retry": "2027-02-17"
+  },
+  "https://800pgr.lnk.to/Braunger": {
+    "ids": [
+      "1496437550"
+    ],
+    "label": "800 Pound Gorilla",
+    "retry": "2027-02-17"
   },
   "https://800pgr.lnk.to/Cookies": {
     "ids": [
@@ -585,6 +725,13 @@
     },
     "retry": "2027-02-16"
   },
+  "https://800pgr.lnk.to/Killer": {
+    "ids": [
+      "1891118021"
+    ],
+    "label": "800 Pound Gorilla",
+    "retry": "2027-02-17"
+  },
   "https://800pgr.lnk.to/LivefromNashville": {
     "ids": [
       "6817395213"
@@ -620,6 +767,13 @@
       }
     },
     "retry": "2027-02-16"
+  },
+  "https://800pgr.lnk.to/MBDoug": {
+    "ids": [
+      "1646366374"
+    ],
+    "label": "800 Pound Gorilla",
+    "retry": "2027-02-17"
   },
   "https://800pgr.lnk.to/MotherLode": {
     "ids": [
@@ -693,6 +847,13 @@
     },
     "retry": "2027-02-16"
   },
+  "https://800pgr.lnk.to/OKGenX": {
+    "ids": [
+      "1740574481"
+    ],
+    "label": "800 Pound Gorilla",
+    "retry": "2027-02-17"
+  },
   "https://800pgr.lnk.to/PeteAndMe": {
     "ids": [
       "6788015856"
@@ -710,6 +871,24 @@
       }
     },
     "retry": "2027-02-16"
+  },
+  "https://800pgr.lnk.to/RHLP": {
+    "ids": [
+      "6775886535"
+    ],
+    "label": "800 Pound Gorilla",
+    "resolved": {
+      "6775886535": {
+        "group": "comedy",
+        "id": "fc62b32905368e3a85b347633c3545764891c8875efc788476ea7554b89de8cb",
+        "label": "800 Pound Gorilla",
+        "link": "https://music.apple.com/us/album/live-at-the-london-palladium/6775886535",
+        "published": "2026-06-26T00:00:00+00:00",
+        "summary": "Russell Howard — Live at The London Palladium • 800 Pound Gorilla • Released June 26, 2026",
+        "title": "Russell Howard — Live at The London Palladium"
+      }
+    },
+    "retry": "2027-02-17"
   },
   "https://800pgr.lnk.to/Recalibrate": {
     "ids": [
@@ -746,6 +925,13 @@
       }
     },
     "retry": "2027-02-16"
+  },
+  "https://800pgr.lnk.to/Shlesinger": {
+    "ids": [
+      "1520110602"
+    ],
+    "label": "800 Pound Gorilla",
+    "retry": "2027-02-17"
   },
   "https://800pgr.lnk.to/SurprisedAsYouAre": {
     "ids": [
@@ -1074,6 +1260,214 @@
     "label": "Aspecialthing Records",
     "retry": "2027-02-16"
   },
+  "https://billyjamesrecords.bandcamp.com/album/alex-fortin-i-am-their-king": {
+    "album": {
+      "group": "comedy",
+      "id": "695933df9d16d2b3f35cb45a71b62ace460deea5d17266148dd8b2cad27672c9",
+      "label": "Billy James Records",
+      "link": "https://billyjamesrecords.bandcamp.com/album/alex-fortin-i-am-their-king",
+      "published": "2022-10-22T00:00:00+00:00",
+      "summary": "Alex Fortin — Alex Fortin - I Am Their King • Billy James Records • Released October 22, 2022",
+      "title": "Alex Fortin — Alex Fortin - I Am Their King"
+    },
+    "label": "Billy James Records",
+    "retry": "2027-02-17"
+  },
+  "https://billyjamesrecords.bandcamp.com/album/are-you-there-god-its-me-mildred": {
+    "album": {
+      "group": "comedy",
+      "id": "396188979366d7e4f6d5636f2cfc31c550d774b7e1f4573aa2bd4f739a080736",
+      "label": "Billy James Records",
+      "link": "https://billyjamesrecords.bandcamp.com/album/are-you-there-god-its-me-mildred",
+      "published": "2023-10-31T00:00:00+00:00",
+      "summary": "Lisa Baker — Are you there God? It's me, Mildred • Billy James Records • Released October 31, 2023",
+      "title": "Lisa Baker — Are you there God? It's me, Mildred"
+    },
+    "label": "Billy James Records",
+    "retry": "2027-02-17"
+  },
+  "https://billyjamesrecords.bandcamp.com/album/brent-ayton-live-at-the-comic-strip": {
+    "album": {
+      "group": "comedy",
+      "id": "60f222cc7deeb9908fb0e51cf4b38727464232d8e7552577bcb59d75433cc6d0",
+      "label": "Billy James Records",
+      "link": "https://billyjamesrecords.bandcamp.com/album/brent-ayton-live-at-the-comic-strip",
+      "published": "2023-04-01T00:00:00+00:00",
+      "summary": "Brent Ayton — Brent Ayton - Live at the Comic Strip • Billy James Records • Released April 01, 2023",
+      "title": "Brent Ayton — Brent Ayton - Live at the Comic Strip"
+    },
+    "label": "Billy James Records",
+    "retry": "2027-02-17"
+  },
+  "https://billyjamesrecords.bandcamp.com/album/celeste-lampa-25": {
+    "album": {
+      "group": "comedy",
+      "id": "0194f82c3c0a8515ab92044d49a387525c813b35d6e7c9f52fa383984bd51f49",
+      "label": "Billy James Records",
+      "link": "https://billyjamesrecords.bandcamp.com/album/celeste-lampa-25",
+      "published": "2022-01-19T00:00:00+00:00",
+      "summary": "Celeste Lampa — Celeste Lampa - 25% • Billy James Records • Released January 19, 2022",
+      "title": "Celeste Lampa — Celeste Lampa - 25%"
+    },
+    "label": "Billy James Records",
+    "retry": "2027-02-17"
+  },
+  "https://billyjamesrecords.bandcamp.com/album/comin-home": {
+    "album": {
+      "group": "comedy",
+      "id": "81984abc9d5cfa1f4803c864e16e7041e95a89a7daffc196818ef2ccba0c6434",
+      "label": "Billy James Records",
+      "link": "https://billyjamesrecords.bandcamp.com/album/comin-home",
+      "published": "2024-07-29T00:00:00+00:00",
+      "summary": "Kyle Patan — Comin' Home • Billy James Records • Released July 29, 2024",
+      "title": "Kyle Patan — Comin' Home"
+    },
+    "label": "Billy James Records",
+    "retry": "2027-02-17"
+  },
+  "https://billyjamesrecords.bandcamp.com/album/darcy-boon-collins-while-it-still-works": {
+    "album": {
+      "group": "comedy",
+      "id": "9f0c85ed13bfa9a9a22585af07392a949bb87f26151f7ee6c024d5d5e87ba387",
+      "label": "Billy James Records",
+      "link": "https://billyjamesrecords.bandcamp.com/album/darcy-boon-collins-while-it-still-works",
+      "published": "2023-07-28T00:00:00+00:00",
+      "summary": "Darcy Boon Collins — Darcy Boon Collins - While It Still Works • Billy James Records • Released July 28, 2023",
+      "title": "Darcy Boon Collins — Darcy Boon Collins - While It Still Works"
+    },
+    "label": "Billy James Records",
+    "retry": "2027-02-17"
+  },
+  "https://billyjamesrecords.bandcamp.com/album/edmonton": {
+    "album": {
+      "group": "comedy",
+      "id": "736a7457525c2162e73ee022f35bba7dd9131672925871931b7b3757cd5d14a9",
+      "label": "Billy James Records",
+      "link": "https://billyjamesrecords.bandcamp.com/album/edmonton",
+      "published": "2024-04-04T00:00:00+00:00",
+      "summary": "Will Hannigan — Edmonton • Billy James Records • Released April 04, 2024",
+      "title": "Will Hannigan — Edmonton"
+    },
+    "label": "Billy James Records",
+    "retry": "2027-02-17"
+  },
+  "https://billyjamesrecords.bandcamp.com/album/kathleen-mcgee-registered-at-mcdonalds": {
+    "album": {
+      "group": "comedy",
+      "id": "7d33c888a469c885e167ba6b0d5e42c7e40f5d725f479838867357ff226c569c",
+      "label": "Billy James Records",
+      "link": "https://billyjamesrecords.bandcamp.com/album/kathleen-mcgee-registered-at-mcdonalds",
+      "published": "2022-01-31T00:00:00+00:00",
+      "summary": "Kathleen McGee — Kathleen McGee - Registered at McDonalds • Billy James Records • Released January 31, 2022",
+      "title": "Kathleen McGee — Kathleen McGee - Registered at McDonalds"
+    },
+    "label": "Billy James Records",
+    "retry": "2027-02-17"
+  },
+  "https://billyjamesrecords.bandcamp.com/album/kent-tilley-running-out-of-batteries": {
+    "album": {
+      "group": "comedy",
+      "id": "4ce854ac1af105df1b75825c6ed0ebfbe1a45f7ce6ef7e8ebdafd6f82224e50d",
+      "label": "Billy James Records",
+      "link": "https://billyjamesrecords.bandcamp.com/album/kent-tilley-running-out-of-batteries",
+      "published": "2022-05-26T00:00:00+00:00",
+      "summary": "Kent Tilley — Kent Tilley - Running out of Batteries • Billy James Records • Released May 26, 2022",
+      "title": "Kent Tilley — Kent Tilley - Running out of Batteries"
+    },
+    "label": "Billy James Records",
+    "retry": "2027-02-17"
+  },
+  "https://billyjamesrecords.bandcamp.com/album/kerry-unger-public-defender": {
+    "album": {
+      "group": "comedy",
+      "id": "fae639e0e0336057d4878c2c7a3b952dc402d87d66f3c354ead2dd1a9222b199",
+      "label": "Billy James Records",
+      "link": "https://billyjamesrecords.bandcamp.com/album/kerry-unger-public-defender",
+      "published": "2022-06-23T00:00:00+00:00",
+      "summary": "Kerry Unger — Kerry Unger - Public Defender • Billy James Records • Released June 23, 2022",
+      "title": "Kerry Unger — Kerry Unger - Public Defender"
+    },
+    "label": "Billy James Records",
+    "retry": "2027-02-17"
+  },
+  "https://billyjamesrecords.bandcamp.com/album/kevin-stobo-walmart-hot": {
+    "album": {
+      "group": "comedy",
+      "id": "47d0eb72a9a873c6fa98fab419a1f06d8df8231b565494db8f15f22b519aaef3",
+      "label": "Billy James Records",
+      "link": "https://billyjamesrecords.bandcamp.com/album/kevin-stobo-walmart-hot",
+      "published": "2023-07-21T00:00:00+00:00",
+      "summary": "Kevin Stobo — Kevin Stobo - Walmart Hot • Billy James Records • Released July 21, 2023",
+      "title": "Kevin Stobo — Kevin Stobo - Walmart Hot"
+    },
+    "label": "Billy James Records",
+    "retry": "2027-02-17"
+  },
+  "https://billyjamesrecords.bandcamp.com/album/lisa-baker-super-newfie": {
+    "album": {
+      "group": "comedy",
+      "id": "38cf4beffddfaad638ef325c458743bb02fb1d6ed63df2f20cbf293e1051d0b4",
+      "label": "Billy James Records",
+      "link": "https://billyjamesrecords.bandcamp.com/album/lisa-baker-super-newfie",
+      "published": "2022-02-28T00:00:00+00:00",
+      "summary": "Lisa Baker — Lisa Baker - Super Newfie • Billy James Records • Released February 28, 2022",
+      "title": "Lisa Baker — Lisa Baker - Super Newfie"
+    },
+    "label": "Billy James Records",
+    "retry": "2027-02-17"
+  },
+  "https://billyjamesrecords.bandcamp.com/album/lori-ferguson-ford-antique-vag": {
+    "album": {
+      "group": "comedy",
+      "id": "ff4b94a54ca8e85f2de77b2d9cc738c74769b836a090fd3a1bb389d48d862118",
+      "label": "Billy James Records",
+      "link": "https://billyjamesrecords.bandcamp.com/album/lori-ferguson-ford-antique-vag",
+      "published": "2022-06-25T00:00:00+00:00",
+      "summary": "Lori Ferguson-Ford — Lori Ferguson-Ford - Antique Vag • Billy James Records • Released June 25, 2022",
+      "title": "Lori Ferguson-Ford — Lori Ferguson-Ford - Antique Vag"
+    },
+    "label": "Billy James Records",
+    "retry": "2027-02-17"
+  },
+  "https://billyjamesrecords.bandcamp.com/album/mark-mccue-son-of-a-drama-teacher": {
+    "album": {
+      "group": "comedy",
+      "id": "f466e572e6d80247eeeec06a1745eb9e15606a8685b055bea6c66062f5d36e38",
+      "label": "Billy James Records",
+      "link": "https://billyjamesrecords.bandcamp.com/album/mark-mccue-son-of-a-drama-teacher",
+      "published": "2022-05-18T00:00:00+00:00",
+      "summary": "Mark McCue — Mark McCue - Son of a Drama Teacher • Billy James Records • Released May 18, 2022",
+      "title": "Mark McCue — Mark McCue - Son of a Drama Teacher"
+    },
+    "label": "Billy James Records",
+    "retry": "2027-02-17"
+  },
+  "https://billyjamesrecords.bandcamp.com/album/natasha-lyn-myles-balanced-bitch": {
+    "album": {
+      "group": "comedy",
+      "id": "a8632a3a78be7fcfcf568a7c3320ead377e1bd97945b5afee787e8ae6d0026fc",
+      "label": "Billy James Records",
+      "link": "https://billyjamesrecords.bandcamp.com/album/natasha-lyn-myles-balanced-bitch",
+      "published": "2022-09-10T00:00:00+00:00",
+      "summary": "Natasha Lyn Myles — Natasha Lyn Myles - Balanced Bitch • Billy James Records • Released September 10, 2022",
+      "title": "Natasha Lyn Myles — Natasha Lyn Myles - Balanced Bitch"
+    },
+    "label": "Billy James Records",
+    "retry": "2027-02-17"
+  },
+  "https://billyjamesrecords.bandcamp.com/album/son-of-a-sensei": {
+    "album": {
+      "group": "comedy",
+      "id": "5011536f0bee4db6580ab7da691d1ead154aef69619e8cf3df7e4a8beb2414be",
+      "label": "Billy James Records",
+      "link": "https://billyjamesrecords.bandcamp.com/album/son-of-a-sensei",
+      "published": "2024-06-07T00:00:00+00:00",
+      "summary": "Toben Spencer-Lang — Son of a Sensei • Billy James Records • Released June 07, 2024",
+      "title": "Toben Spencer-Lang — Son of a Sensei"
+    },
+    "label": "Billy James Records",
+    "retry": "2027-02-17"
+  },
   "https://bobcatgoldthwait.bandcamp.com/album/soldier-for-christ": {
     "album": {
       "group": "comedy",
@@ -1299,6 +1693,19 @@
     "label": "PGF Records",
     "retry": "2027-02-14"
   },
+  "https://danjames.bandcamp.com/album/community-service": {
+    "album": {
+      "group": "comedy",
+      "id": "5a572f1b20e0a7bfa39eb352c5fc9b8acc1391764ddc753351a6e7191c3b0db9",
+      "label": "Howl & Roar Records",
+      "link": "https://danjames.bandcamp.com/album/community-service",
+      "published": "2026-07-01T00:00:00+00:00",
+      "summary": "Dan James — Community Service • Howl & Roar Records • Released July 01, 2026",
+      "title": "Dan James — Community Service"
+    },
+    "label": "Howl & Roar Records",
+    "retry": "2027-02-17"
+  },
   "https://dereksheen.bandcamp.com/album/unrelatable": {
     "album": {
       "group": "comedy",
@@ -1351,6 +1758,18 @@
     "label": "PGF Records",
     "retry": "2027-02-14"
   },
+  "https://ffm.to/009mjn7": {
+    "label": "Real Good Comedy Records",
+    "retry": "2026-12-23"
+  },
+  "https://ffm.to/4v2x2ge": {
+    "label": "Real Good Comedy Records",
+    "retry": "2026-12-23"
+  },
+  "https://ffm.to/omkrzza": {
+    "label": "Real Good Comedy Records",
+    "retry": "2026-12-23"
+  },
   "https://gianmarcosoresi.bandcamp.com/album/he-dont-miss-a-full-hour-of-crowd-work": {
     "album": {
       "group": "comedy",
@@ -1390,6 +1809,175 @@
     "label": "Blonde Medicine",
     "retry": "2027-02-16"
   },
+  "https://howlroarrecords.bandcamp.com/album/3rd-most-improved": {
+    "album": {
+      "group": "comedy",
+      "id": "080b35587e518c5828821e0a9445f25ca1878ad6583225a5d2deed21e674eecc",
+      "label": "Howl & Roar Records",
+      "link": "https://howlroarrecords.bandcamp.com/album/3rd-most-improved",
+      "published": "2025-07-31T00:00:00+00:00",
+      "summary": "Rachel Manson — 3rd Most Improved • Howl & Roar Records • Released July 31, 2025",
+      "title": "Rachel Manson — 3rd Most Improved"
+    },
+    "label": "Howl & Roar Records",
+    "retry": "2027-02-17"
+  },
+  "https://howlroarrecords.bandcamp.com/album/a-one-night-stand-with-mary-walsh": {
+    "album": {
+      "group": "comedy",
+      "id": "fbf9e978b180fb5a49a43ec4d6ca8483054f8a51acc730195c4248f6dbc80596",
+      "label": "Howl & Roar Records",
+      "link": "https://howlroarrecords.bandcamp.com/album/a-one-night-stand-with-mary-walsh",
+      "published": "2025-09-05T00:00:00+00:00",
+      "summary": "Mary Walsh — A One Night Stand with Mary Walsh • Howl & Roar Records • Released September 05, 2025",
+      "title": "Mary Walsh — A One Night Stand with Mary Walsh"
+    },
+    "label": "Howl & Roar Records",
+    "retry": "2027-02-17"
+  },
+  "https://howlroarrecords.bandcamp.com/album/and-bee-is-thriving": {
+    "album": {
+      "group": "comedy",
+      "id": "7955c55d26961a45fcf713f7785607f7d583d6c9b8da19be4a89199fb78e89b6",
+      "label": "Howl & Roar Records",
+      "link": "https://howlroarrecords.bandcamp.com/album/and-bee-is-thriving",
+      "published": "2026-05-30T00:00:00+00:00",
+      "summary": "Bee Bertrand — ...And Bee Is Thriving • Howl & Roar Records • Released May 30, 2026",
+      "title": "Bee Bertrand — ...And Bee Is Thriving"
+    },
+    "label": "Howl & Roar Records",
+    "retry": "2027-02-17"
+  },
+  "https://howlroarrecords.bandcamp.com/album/call-me-hutch": {
+    "album": {
+      "group": "comedy",
+      "id": "e37a724d8348d1329c7367d35cbc98c935960e1ece3af306aab23de0248b5b87",
+      "label": "Howl & Roar Records",
+      "link": "https://howlroarrecords.bandcamp.com/album/call-me-hutch",
+      "published": "2025-09-12T00:00:00+00:00",
+      "summary": "Paul Hutcheson — Call Me Hutch • Howl & Roar Records • Released September 12, 2025",
+      "title": "Paul Hutcheson — Call Me Hutch"
+    },
+    "label": "Howl & Roar Records",
+    "retry": "2027-02-17"
+  },
+  "https://howlroarrecords.bandcamp.com/album/come-snacky": {
+    "album": {
+      "group": "comedy",
+      "id": "8eabd938050f322292f7fbb8839614207f7ea8be906b7b8981b564fc97d5936a",
+      "label": "Howl & Roar Records",
+      "link": "https://howlroarrecords.bandcamp.com/album/come-snacky",
+      "published": "2026-05-08T00:00:00+00:00",
+      "summary": "Jessie Olsen — Come Snacky • Howl & Roar Records • Released May 08, 2026",
+      "title": "Jessie Olsen — Come Snacky"
+    },
+    "label": "Howl & Roar Records",
+    "retry": "2027-02-17"
+  },
+  "https://howlroarrecords.bandcamp.com/album/jen-ex-files": {
+    "album": {
+      "group": "comedy",
+      "id": "c0ea8bcfb2add7310b8333688acfbecbc3c1cd30522dcb19191d9cafe8b12dc4",
+      "label": "Howl & Roar Records",
+      "link": "https://howlroarrecords.bandcamp.com/album/jen-ex-files",
+      "published": "2026-10-01T00:00:00+00:00",
+      "summary": "Howl & Roar Records — Jen Ex Files • Howl & Roar Records • Released October 01, 2026",
+      "title": "Howl & Roar Records — Jen Ex Files"
+    },
+    "label": "Howl & Roar Records",
+    "retry": "2027-02-17"
+  },
+  "https://howlroarrecords.bandcamp.com/album/latina-interrupted": {
+    "album": {
+      "group": "comedy",
+      "id": "2251924ad96995f157fe7529130ee733898b4eb71267ab75fe29f677890e90de",
+      "label": "Howl & Roar Records",
+      "link": "https://howlroarrecords.bandcamp.com/album/latina-interrupted",
+      "published": "2025-08-16T00:00:00+00:00",
+      "summary": "Howl & Roar Records — LATINA INTERRUPTED • Howl & Roar Records • Released August 16, 2025",
+      "title": "Howl & Roar Records — LATINA INTERRUPTED"
+    },
+    "label": "Howl & Roar Records",
+    "retry": "2027-02-17"
+  },
+  "https://howlroarrecords.bandcamp.com/album/lesbian-woman-alternative-comedy": {
+    "album": {
+      "group": "comedy",
+      "id": "df5a66a40bde5321d4b4bc5a2277f608460e8e393df2fadbc0a9713b383d3b2d",
+      "label": "Howl & Roar Records",
+      "link": "https://howlroarrecords.bandcamp.com/album/lesbian-woman-alternative-comedy",
+      "published": "2026-06-26T00:00:00+00:00",
+      "summary": "Laura McLean — Lesbian Woman Alternative Comedy • Howl & Roar Records • Released June 26, 2026",
+      "title": "Laura McLean — Lesbian Woman Alternative Comedy"
+    },
+    "label": "Howl & Roar Records",
+    "retry": "2027-02-17"
+  },
+  "https://howlroarrecords.bandcamp.com/album/normal-married-2": {
+    "album": {
+      "group": "comedy",
+      "id": "45cf0ac8c6f4880ffb9756239d9dde3ae089e8f7571ac29f885bee2b5c11409d",
+      "label": "Howl & Roar Records",
+      "link": "https://howlroarrecords.bandcamp.com/album/normal-married-2",
+      "published": "2025-09-25T00:00:00+00:00",
+      "summary": "Sophie Haze — Normal Married • Howl & Roar Records • Released September 25, 2025",
+      "title": "Sophie Haze — Normal Married"
+    },
+    "label": "Howl & Roar Records",
+    "retry": "2027-02-17"
+  },
+  "https://howlroarrecords.bandcamp.com/album/smoke-show": {
+    "album": {
+      "group": "comedy",
+      "id": "5d8caf61384ee726bb6d233d9abdb19bfc2769780db3483fb31e0dc3b0dfba39",
+      "label": "Howl & Roar Records",
+      "link": "https://howlroarrecords.bandcamp.com/album/smoke-show",
+      "published": "2025-09-29T00:00:00+00:00",
+      "summary": "Deborah Kimmett — Smoke Show • Howl & Roar Records • Released September 29, 2025",
+      "title": "Deborah Kimmett — Smoke Show"
+    },
+    "label": "Howl & Roar Records",
+    "retry": "2027-02-17"
+  },
+  "https://howlroarrecords.bandcamp.com/album/succulent": {
+    "album": {
+      "group": "comedy",
+      "id": "dc6ce52884c32690acbd669b789cc60c9d299bc8eb9638b85143efdd92a4d8f4",
+      "label": "Howl & Roar Records",
+      "link": "https://howlroarrecords.bandcamp.com/album/succulent",
+      "published": "2026-04-16T00:00:00+00:00",
+      "summary": "Sophie Hughes — Succulent • Howl & Roar Records • Released April 16, 2026",
+      "title": "Sophie Hughes — Succulent"
+    },
+    "label": "Howl & Roar Records",
+    "retry": "2027-02-17"
+  },
+  "https://howlroarrecords.bandcamp.com/album/thanks-for-the-healthcare": {
+    "album": {
+      "group": "comedy",
+      "id": "1a10e4c67c2e839efaec3ea003a610632faa969531a81f31f509f9b051517069",
+      "label": "Howl & Roar Records",
+      "link": "https://howlroarrecords.bandcamp.com/album/thanks-for-the-healthcare",
+      "published": "2026-02-27T00:00:00+00:00",
+      "summary": "Jules Balluffi — Thanks for the Healthcare • Howl & Roar Records • Released February 27, 2026",
+      "title": "Jules Balluffi — Thanks for the Healthcare"
+    },
+    "label": "Howl & Roar Records",
+    "retry": "2027-02-17"
+  },
+  "https://howlroarrecords.bandcamp.com/album/yaw-attuah": {
+    "album": {
+      "group": "comedy",
+      "id": "6ab117093ad291adada5fe4ffbd4dc1c318f579ab008b7fd0b8420ef45e5dddd",
+      "label": "Howl & Roar Records",
+      "link": "https://howlroarrecords.bandcamp.com/album/yaw-attuah",
+      "published": "2026-01-23T00:00:00+00:00",
+      "summary": "Yaw Attuah — Yaw Attuah • Howl & Roar Records • Released January 23, 2026",
+      "title": "Yaw Attuah — Yaw Attuah"
+    },
+    "label": "Howl & Roar Records",
+    "retry": "2027-02-17"
+  },
   "https://jackiekashian.bandcamp.com/album/alter-kashian": {
     "album": {
       "group": "comedy",
@@ -1415,6 +2003,19 @@
     },
     "label": "PGF Records",
     "retry": "2027-02-14"
+  },
+  "https://joannaross.bandcamp.com/album/hot-50-2": {
+    "album": {
+      "group": "comedy",
+      "id": "144fdefe59b57ea0b913a54564b561a893d8901b20a6f60a8ef4bced1476452b",
+      "label": "Howl & Roar Records",
+      "link": "https://joannaross.bandcamp.com/album/hot-50-2",
+      "published": "2026-04-16T00:00:00+00:00",
+      "summary": "JoAnna Ross — Hot 50! • Howl & Roar Records • Released April 16, 2026",
+      "title": "JoAnna Ross — Hot 50!"
+    },
+    "label": "Howl & Roar Records",
+    "retry": "2027-02-17"
   },
   "https://jonglaser.bandcamp.com/album/jon-glaser-s-soothing-meditations-for-the-solitary-dog": {
     "label": "PGF Records",
@@ -1445,6 +2046,19 @@
     },
     "label": "Blonde Medicine",
     "retry": "2027-02-16"
+  },
+  "https://kylebergstresser.bandcamp.com/album/you-gotta-get-used-to-the-boy": {
+    "album": {
+      "group": "comedy",
+      "id": "0e5934586fe1496b766b6ae905f885fe584ab8c3f13ac89786f4ae08e23a2d1d",
+      "label": "Howl & Roar Records",
+      "link": "https://kylebergstresser.bandcamp.com/album/you-gotta-get-used-to-the-boy",
+      "published": "2026-05-20T00:00:00+00:00",
+      "summary": "Kyle Bergstresser — You Gotta Get Used To The Boy • Howl & Roar Records • Released May 20, 2026",
+      "title": "Kyle Bergstresser — You Gotta Get Used To The Boy"
+    },
+    "label": "Howl & Roar Records",
+    "retry": "2027-02-17"
   },
   "https://lizglazer.bandcamp.com/album/do-you-know-who-im-not": {
     "album": {
@@ -1612,6 +2226,134 @@
     "label": "Blonde Medicine",
     "retry": "2027-02-16"
   },
+  "https://vyd.co/ATitBetweenThePetunias ": {
+    "label": "Counterfeit Sounds",
+    "retry": "2026-12-23"
+  },
+  "https://vyd.co/AdrenalineAndCortisol": {
+    "label": "Counterfeit Sounds",
+    "retry": "2026-12-23"
+  },
+  "https://vyd.co/AdultSports": {
+    "label": "Counterfeit Sounds",
+    "retry": "2026-12-23"
+  },
+  "https://vyd.co/AloneRanger": {
+    "label": "Counterfeit Sounds",
+    "retry": "2026-12-23"
+  },
+  "https://vyd.co/BrentButtEasilyDistracted": {
+    "label": "Counterfeit Sounds",
+    "retry": "2026-12-23"
+  },
+  "https://vyd.co/Chowderhead": {
+    "label": "Counterfeit Sounds",
+    "retry": "2026-12-23"
+  },
+  "https://vyd.co/ClassicStandupComedian": {
+    "label": "Counterfeit Sounds",
+    "retry": "2026-12-23"
+  },
+  "https://vyd.co/CounterfeitSoundsFirst": {
+    "label": "Counterfeit Sounds",
+    "retry": "2026-12-23"
+  },
+  "https://vyd.co/CounterfeitSoundsGood": {
+    "label": "Counterfeit Sounds",
+    "retry": "2026-12-23"
+  },
+  "https://vyd.co/CounterfeitSoundsLegit": {
+    "label": "Counterfeit Sounds",
+    "retry": "2026-12-23"
+  },
+  "https://vyd.co/CounterfeitSoundsPlausible": {
+    "label": "Counterfeit Sounds",
+    "retry": "2026-12-23"
+  },
+  "https://vyd.co/CounterfeitSoundsRight": {
+    "label": "Counterfeit Sounds",
+    "retry": "2026-12-23"
+  },
+  "https://vyd.co/DelicateDelinquent": {
+    "label": "Counterfeit Sounds",
+    "retry": "2026-12-23"
+  },
+  "https://vyd.co/FreezerBaby": {
+    "label": "Counterfeit Sounds",
+    "retry": "2026-12-23"
+  },
+  "https://vyd.co/FullOnCanadianMeltdown": {
+    "label": "Counterfeit Sounds",
+    "retry": "2026-12-23"
+  },
+  "https://vyd.co/GamsBoy": {
+    "label": "Counterfeit Sounds",
+    "retry": "2026-12-23"
+  },
+  "https://vyd.co/GrownUpLady": {
+    "label": "Counterfeit Sounds",
+    "retry": "2026-12-23"
+  },
+  "https://vyd.co/HonourableIntentions": {
+    "label": "Counterfeit Sounds",
+    "retry": "2026-12-23"
+  },
+  "https://vyd.co/HowieMandelDoesAShow": {
+    "label": "Counterfeit Sounds",
+    "retry": "2026-12-23"
+  },
+  "https://vyd.co/ICantDoIt": {
+    "label": "Counterfeit Sounds",
+    "retry": "2026-12-23"
+  },
+  "https://vyd.co/ImNervous": {
+    "label": "Counterfeit Sounds",
+    "retry": "2026-12-23"
+  },
+  "https://vyd.co/ManOfScience": {
+    "label": "Counterfeit Sounds",
+    "retry": "2026-12-23"
+  },
+  "https://vyd.co/NoRefunds": {
+    "label": "Counterfeit Sounds",
+    "retry": "2026-12-23"
+  },
+  "https://vyd.co/NotTheCoolestGuy": {
+    "label": "Counterfeit Sounds",
+    "retry": "2026-12-23"
+  },
+  "https://vyd.co/Nubian30": {
+    "label": "Counterfeit Sounds",
+    "retry": "2026-12-23"
+  },
+  "https://vyd.co/Sidelined": {
+    "label": "Counterfeit Sounds",
+    "retry": "2026-12-23"
+  },
+  "https://vyd.co/SoftBugEgoJazz": {
+    "label": "Counterfeit Sounds",
+    "retry": "2026-12-23"
+  },
+  "https://vyd.co/StandUpForCanada": {
+    "label": "Counterfeit Sounds",
+    "retry": "2026-12-23"
+  },
+  "https://vyd.co/StandUpForCanadaVol2": {
+    "label": "Counterfeit Sounds",
+    "retry": "2026-12-23"
+  },
+  "https://vyd.co/TheDyingBoy": {
+    "label": "Counterfeit Sounds",
+    "retry": "2026-12-23"
+  },
+  "https://vyd.co/TrophyWife": {
+    "label": "Counterfeit Sounds",
+    "retry": "2026-12-23"
+  },
+  "https://vyd.co/WhosLivingBetterThanUs": {
+    "label": "Counterfeit Sounds",
+    "retry": "2026-12-23"
+  },
   "https://www.monkeybarrelrecords.com/product-page/amy-matthews-commute-with-the-foxes": {
     "label": "Monkey Barrel Records",
     "retry": "2026-12-20"
@@ -1740,6 +2482,19 @@
     "label": "Goat Song Records",
     "retry": "9999-12-31"
   },
+  "seed:https://music.apple.com/us/album/classic-standup-comedian/6790852313": {
+    "album": {
+      "group": "comedy",
+      "id": "8dd3395f1894779144c8809963821db187022036384682010120951e21ea68c8",
+      "label": "Counterfeit Sounds",
+      "link": "https://music.apple.com/us/album/classic-standup-comedian/6790852313",
+      "published": "2026-08-14T00:00:00+00:00",
+      "summary": "Maddy Kelly — Classic Standup Comedian • Counterfeit Sounds • Released August 14, 2026",
+      "title": "Maddy Kelly — Classic Standup Comedian"
+    },
+    "label": "Counterfeit Sounds",
+    "retry": "9999-12-31"
+  },
   "seed:https://music.apple.com/us/album/delightful/6779362158": {
     "album": {
       "group": "comedy",
@@ -1790,6 +2545,19 @@
       "title": "Chris Alan — Gotta Be Honest"
     },
     "label": "Comedy Dynamics",
+    "retry": "9999-12-31"
+  },
+  "seed:https://music.apple.com/us/album/just-for-laughs-live-sessions-2026-vol-6/6803939019": {
+    "album": {
+      "group": "comedy",
+      "id": "49df94b373749dd51f37503b5278b7b597a1b36ad011a144ade47c489c5878ef",
+      "label": "JFL Originals",
+      "link": "https://music.apple.com/us/album/just-for-laughs-live-sessions-2026-vol-6/6803939019",
+      "published": "2026-08-21T00:00:00+00:00",
+      "summary": "Various Artists — Just for Laughs Live Sessions 2026, Vol. 6 • JFL Originals • Released August 21, 2026",
+      "title": "Various Artists — Just for Laughs Live Sessions 2026, Vol. 6"
+    },
+    "label": "JFL Originals",
     "retry": "9999-12-31"
   },
   "seed:https://music.apple.com/us/album/keepin-it-will/6817491508": {
@@ -1868,6 +2636,45 @@
       "title": "Demetri Martin — Standup Comedy for Christmas"
     },
     "label": "iTunes Comedy Chart",
+    "retry": "9999-12-31"
+  },
+  "seed:https://music.apple.com/us/album/take-a-banana-for-the-ride/6804066009": {
+    "album": {
+      "group": "comedy",
+      "id": "74155ffb453a5eac4a583a40af1b2a1ec2959a5d9e2fb7b9aff7343f98f28717",
+      "label": "Universal Records",
+      "link": "https://music.apple.com/us/album/take-a-banana-for-the-ride/6804066009",
+      "published": "2026-08-28T00:00:00+00:00",
+      "summary": "Jeff Ross — Take A Banana For The Ride • Universal Records • Released August 28, 2026",
+      "title": "Jeff Ross — Take A Banana For The Ride"
+    },
+    "label": "Universal Records",
+    "retry": "9999-12-31"
+  },
+  "seed:https://music.apple.com/us/album/the-last-report-a-netflix-comedy-special/6796500763": {
+    "album": {
+      "group": "comedy",
+      "id": "2979344513171d28c8f6b73ecdfe9a0e502bfdc3cd668f551ca942ab80627068",
+      "label": "Netflix Is A Joke",
+      "link": "https://music.apple.com/us/album/the-last-report-a-netflix-comedy-special/6796500763",
+      "published": "2026-07-31T00:00:00+00:00",
+      "summary": "Katt Williams — The Last Report (A Netflix Comedy Special) • Netflix Is A Joke • Released July 31, 2026",
+      "title": "Katt Williams — The Last Report (A Netflix Comedy Special)"
+    },
+    "label": "Netflix Is A Joke",
+    "retry": "9999-12-31"
+  },
+  "seed:https://music.apple.com/us/album/unconceivable/6795226675": {
+    "album": {
+      "group": "comedy",
+      "id": "6ea9c555c005dd20b9eb4a5a9d089f0f886878eb0fcf5463dc08ba3c6576b227",
+      "label": "BSeenMedia",
+      "link": "https://music.apple.com/us/album/unconceivable/6795226675",
+      "published": "2026-09-04T00:00:00+00:00",
+      "summary": "Jim Norton — Unconceivable • BSeenMedia • Released September 04, 2026",
+      "title": "Jim Norton — Unconceivable"
+    },
+    "label": "BSeenMedia",
     "retry": "9999-12-31"
   }
 }
