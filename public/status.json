@@ -148,8 +148,17 @@
     "name": "New Comedy Albums",
     "url": "https://musicforcarports.github.io/record-label-radar/comedy.xml",
     "file": "comedy.xml",
-    "count": 62,
-    "found": 62,
+    "count": 64,
+    "found": 64,
+    "aggregate": true,
+    "error": ""
+  },
+  {
+    "name": "Comedy Mix",
+    "url": "https://musicforcarports.github.io/record-label-radar/comedy-mix/feed.xml",
+    "file": "comedy-mix/feed.xml",
+    "count": 50,
+    "found": 50,
     "aggregate": true,
     "error": ""
   }

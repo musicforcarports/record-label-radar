@@ -2,6 +2,24 @@
   "discovery:chart-and-labels": {
     "label": "Cross-label discovery",
     "resolved": {
+      "011a291a3e4c67a38d2f6350e5f574966d88599c6b1bbac3346904f4e401d589": {
+        "group": "comedy",
+        "id": "011a291a3e4c67a38d2f6350e5f574966d88599c6b1bbac3346904f4e401d589",
+        "label": "iTunes Comedy Chart",
+        "link": "https://music.apple.com/us/album/kyle-gordon-is-everywhere/6788502342",
+        "published": "2026-10-02T00:00:00+00:00",
+        "summary": "Kyle Gordon — Kyle Gordon Is Everywhere • iTunes Comedy Chart • Released October 02, 2026",
+        "title": "Kyle Gordon — Kyle Gordon Is Everywhere"
+      },
+      "1eddf6d1497ac4411be74d2cd2abe00a71aa3bcd10762879ba1b0e2b9d2c5a68": {
+        "group": "comedy",
+        "id": "1eddf6d1497ac4411be74d2cd2abe00a71aa3bcd10762879ba1b0e2b9d2c5a68",
+        "label": "iTunes Comedy Chart",
+        "link": "https://music.apple.com/us/album/big-face-big-laughs/6847842926",
+        "published": "2026-12-18T00:00:00+00:00",
+        "summary": "The Rick Burgess Show — Big Face Big Laughs • iTunes Comedy Chart • Released December 18, 2026",
+        "title": "The Rick Burgess Show — Big Face Big Laughs"
+      },
       "2fc53c4cb83a4e16df552f3ddeff0b165e5e7373d47adf4826576deb1a6e90a6": {
         "group": "comedy",
         "id": "2fc53c4cb83a4e16df552f3ddeff0b165e5e7373d47adf4826576deb1a6e90a6",
@@ -57,7 +75,7 @@
         "title": "Jonnie W. — Right Where You Belong"
       }
     },
-    "retry": "2026-12-19"
+    "retry": "2026-12-20"
   },
   "discovery:match:arjbarkerthemindfield": {
     "label": "Blonde Medicine",
@@ -204,6 +222,11 @@
     "resolved": {},
     "retry": "2026-12-20"
   },
+  "discovery:search:Drew Lynch": {
+    "label": "Apple Music discovery",
+    "resolved": {},
+    "retry": "2026-12-21"
+  },
   "discovery:search:Goat Song Records": {
     "label": "Apple Music discovery",
     "resolved": {},
@@ -213,6 +236,16 @@
     "label": "Apple Music discovery",
     "resolved": {},
     "retry": "2026-12-20"
+  },
+  "discovery:search:Jena Friedman": {
+    "label": "Apple Music discovery",
+    "resolved": {},
+    "retry": "2026-12-21"
+  },
+  "discovery:search:Jim Jefferies": {
+    "label": "Apple Music discovery",
+    "resolved": {},
+    "retry": "2026-12-21"
   },
   "discovery:search:Margaret Cho": {
     "label": "Apple Music discovery",
@@ -238,6 +271,11 @@
     "label": "Apple Music discovery",
     "resolved": {},
     "retry": "2026-12-20"
+  },
+  "discovery:search:Sammy Obeid": {
+    "label": "Apple Music discovery",
+    "resolved": {},
+    "retry": "2026-12-21"
   },
   "discovery:search:comedy special": {
     "label": "Apple Music discovery",

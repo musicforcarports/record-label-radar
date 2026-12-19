@@ -5,8 +5,16 @@
     <link>https://musicforcarports.github.io/record-label-radar/#comedy</link>
     <description>Recent comedy albums with confirmed release dates from label catalogs, independent artists and Apple Music discovery, newest first.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 18 Dec 2026 19:13:32 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 01:06:44 GMT</lastBuildDate>
     <atom:link href="https://musicforcarports.github.io/record-label-radar/comedy.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>The Rick Burgess Show — Big Face Big Laughs</title>
+      <link>https://music.apple.com/us/album/big-face-big-laughs/6847842926</link>
+      <description>The Rick Burgess Show — Big Face Big Laughs • iTunes Comedy Chart • Released December 18, 2026</description>
+      <category>iTunes Comedy Chart</category>
+      <guid isPermaLink="false">1eddf6d1497ac4411be74d2cd2abe00a71aa3bcd10762879ba1b0e2b9d2c5a68</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
     <item>
       <title>Jonnie W. — Right Where You Belong</title>
       <link>https://music.apple.com/us/album/right-where-you-belong/6841158989</link>
@@ -189,6 +197,14 @@
       <description>Katie Novotny — Son of Your Dreams • Burn This Records • Released October 02, 2026</description>
       <category>Burn This Records</category>
       <guid isPermaLink="false">52b0257484472d26846f807c5a6a8d129e8d42f85f54df105b21009f224147fd</guid>
+      <pubDate>Fri, 02 Oct 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Kyle Gordon — Kyle Gordon Is Everywhere</title>
+      <link>https://music.apple.com/us/album/kyle-gordon-is-everywhere/6788502342</link>
+      <description>Kyle Gordon — Kyle Gordon Is Everywhere • iTunes Comedy Chart • Released October 02, 2026</description>
+      <category>iTunes Comedy Chart</category>
+      <guid isPermaLink="false">011a291a3e4c67a38d2f6350e5f574966d88599c6b1bbac3346904f4e401d589</guid>
       <pubDate>Fri, 02 Oct 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
