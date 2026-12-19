@@ -40,7 +40,20 @@ def canonical(url):
     )
 
 
+import time
+from threading import Lock
+
+_apple_lock = Lock()
+_next_apple = 0.0
+
+
 def fetch(url, *, short=False):
+    global _next_apple
+    if urlsplit(url).hostname == "itunes.apple.com":
+        # Space calls from both the album workers and the discovery queue.
+        with _apple_lock:
+            time.sleep(max(0.0, _next_apple - time.monotonic()))
+            _next_apple = time.monotonic() + 3.2
     attempts = 1 if short else 2
     for attempt in range(attempts):
         try:
@@ -351,6 +364,8 @@ PGF_MUSIC = "https://pgfrecords.bandcamp.com/music"
 COMEDY_CHART = "https://www.popvortex.com/music/charts/comedy-albums.php"
 COMEDY_DYNAMICS = "https://www.comedydynamics.com/catalog/"
 EXTRA_BANDCAMP = {
+    "Howl & Roar Records": "https://howlroarrecords.bandcamp.com/music",
+    "Billy James Records": "https://billyjamesrecords.bandcamp.com/music",
     "Burn This Records": "https://burnthisrecords.bandcamp.com/music",
     "Rhizome / Helium Comedy": "https://rhizomecomedy.bandcamp.com/music",
 }
@@ -363,6 +378,11 @@ COMEDY_QUERIES = (
     "standup comedy", "stand up comedy", "comedy special",
     "Comedy Dynamics", "Comedy Records", "Helium Comedy Records",
     "Rhizome Comedy", "Goat Song Records", "Burn This Records",
+    "Just for Laughs Live Sessions", "JFL Originals", "Netflix Is A Joke",
+    "Counterfeit Sounds", "Howl & Roar Records", "BSeenMedia",
+    "Don't Tell Comedy Presents", "Real Good Comedy Records", "Punchline Records",
+    "Blonde Medicine", "aspecialthing records", "800 Pound Gorilla Records",
+    "Comedy Central Records", "Stand Up! Records", "PGF Records",
 )
 # Artist searches supplement labels whose release pages are largely images.
 # Rotate a small group daily, keeping dated matches in the same persistent cache.
@@ -375,6 +395,11 @@ COMEDY_ARTISTS = (
 # Known audio albums checked on Apple Music or Bandcamp in December 2026.
 # These are release dates, not discovery dates; the normal window expires them.
 COMEDY_SEEDS = (
+    ("Netflix Is A Joke", "Katt Williams — The Last Report (A Netflix Comedy Special)", "https://music.apple.com/us/album/the-last-report-a-netflix-comedy-special/6796500763", "2026-07-31"),
+    ("Counterfeit Sounds", "Maddy Kelly — Classic Standup Comedian", "https://music.apple.com/us/album/classic-standup-comedian/6790852313", "2026-08-14"),
+    ("JFL Originals", "Various Artists — Just for Laughs Live Sessions 2026, Vol. 6", "https://music.apple.com/us/album/just-for-laughs-live-sessions-2026-vol-6/6803939019", "2026-08-21"),
+    ("BSeenMedia", "Jim Norton — Unconceivable", "https://music.apple.com/us/album/unconceivable/6795226675", "2026-09-04"),
+    ("Universal Records", "Jeff Ross — Take A Banana For The Ride", "https://music.apple.com/us/album/take-a-banana-for-the-ride/6804066009", "2026-08-28"),
     ("Comedy Dynamics", "Zack Lyman — Delightful", "https://music.apple.com/us/album/delightful/6779362158", "2026-07-03"),
     ("Comedy Dynamics", "Bob the Drag Queen — At Caroline's NYC", "https://music.apple.com/us/album/at-carolines-nyc/6774734686", "2026-06-26"),
     ("Comedy Dynamics", "Anthony Rodia — Laugh Till It Hurts", "https://music.apple.com/us/album/laugh-till-it-hurts/6794038261", "2026-08-07"),
@@ -513,12 +538,78 @@ def direct_album_links(page, base):
     return ids
 
 
+# These catalogs use landing pages instead of links directly to Apple Music.
+# Only follow their named album hosts. Audio, genre and date checks happen in
+# the existing Apple lookup, never on the strength of the listing alone.
+COMEDY_HUBS = {
+    "Don't Tell Comedy": ("https://www.donttellcomedy.com/albums/", ("distrokid.com", "www.distrokid.com")),
+    "Counterfeit Sounds": ("https://www.counterfeitpictures.com/sounds/", ("vyd.co",)),
+    "Real Good Comedy Records": ("https://realgoodcomedyrecords.com/", ("ffm.to",)),
+}
+
+
+def hub_links(page, base, allowed):
+    seen = set()
+    for anchor in page.select("a[href]"):
+        url = urljoin(base, anchor["href"])
+        parsed = urlsplit(url)
+        if parsed.scheme != "https" or parsed.hostname not in allowed or parsed.path in ("", "/"):
+            continue
+        if "distrokid.com" in parsed.hostname and "/hyperfollow/" not in parsed.path:
+            continue
+        url = canonical(url)
+        if url not in seen:
+            seen.add(url)
+            yield url, txt(anchor)
+
+
+def watch_list():
+    # Supplement the original label searches with artist-specific album searches.
+    # Every album still needs a qualifying audio release date.
+    more = (
+        "Jaron Myers", "Katt Williams", "Jim Norton", "Jeff Ross", "Maddy Kelly",
+        "Gary Owen", "Adam Christie", "Maeve Higgins", "Dustin Nickerson", "Gianmarco Soresi",
+        "Sophie Hughes", "Sheng Wang", "Brian Simpson", "Taylor Tomlinson", "Fortune Feimster",
+        "Ali Siddiq", "Dan Soder", "Shane Torres", "Beth Stelling", "Aparna Nancherla",
+        "James Acaster", "Nish Kumar", "Fern Brady", "Stewart Lee", "Russell Howard",
+        "Sarah Millican", "Jimmy Carr", "Ed Byrne", "Hannah Gadsby", "Ardal O'Hanlon",
+        "Jessica Kirson", "Wanda Sykes", "Janelle James", "Zainab Johnson", "Hasan Minhaj",
+        "Ronny Chieng", "Atsuko Okatsuka", "Jo Koy", "Gabriel Iglesias", "Sebastian Maniscalco",
+        "Matt Braunger", "Josh Gondelman", "Jon Dore", "Moshe Kasher", "Joe Pera",
+        "Raanan Hershberg", "Sam Tallent", "Geoffrey Asmus", "Moses Storm", "Drew Michael",
+        "Zach Galifianakis", "Doug Stanhope", "Kevin Hart", "Dave Chappelle", "Dave Hill",
+        "Connor Burns", "Liam Withnail", "Cameron Esposito", "Gareth Reynolds", "Ian Bagg",
+        "Chris Fleming", "Aisha Tyler", "Jeff Arcuri", "Michelle Buteau", "Leanne Morgan",
+        "Robert Smigel", "Mike Lawrence", "Joe DeRosa", "Mike Vecchione", "Joe Zimmerman",
+        "Chris Gethard", "Josh Johnson", "Marc Maron", "Lewis Black", "David Cross",
+        "Judy Gold", "Janeane Garofalo", "Erin Maguire", "Karen Morgan", "Feraz Ozel",
+    )
+    return tuple(dict.fromkeys((*COMEDY_ARTISTS, *more, *(r[0] for r in STANDUP_CATALOG))))
+
+
+def discovery_queue(cache, today):
+    # Use oldest successful check first so a failed day can't skip a section
+    # of the roster. Only commit retry markers after a successful request.
+    for candidates, maximum, is_artist in ((COMEDY_QUERIES, 4, False), (watch_list(), 12, True)):
+        due = sorted(candidates, key=lambda q: cache.get("discovery:search:" + q, {}).get("retry", ""))
+        ready = [q for q in due if cache.get("discovery:search:" + q, {}).get("retry", "") <= today.isoformat()]
+        for name in ready[:maximum]:
+            yield name, is_artist
+
+
 def expanded_catalog_jobs():
     jobs = {}
+    for label, (url, hosts) in COMEDY_HUBS.items():
+        try:
+            page = BeautifulSoup(fetch(url, short=True).content, "html.parser")
+            for link, title in list(hub_links(page, url, hosts))[:40]:
+                jobs[link] = (label, title)
+        except Exception as exc:
+            print(label, "album links unavailable:", str(exc)[:100])
     for label, url in EXTRA_BANDCAMP.items():
         try:
             pg = BeautifulSoup(fetch(url, short=True).content, "html.parser")
-            for link, title in list(bandcamp(pg, url))[:18]:
+            for link, title in list(bandcamp(pg, url))[:28]:
                 if "/album/" in link and (urlsplit(link).hostname or "").endswith(".bandcamp.com"):
                     jobs[canonical(link)] = (label, title)
         except Exception as exc:
@@ -584,18 +675,18 @@ def supplement_comedy(cache, today, albums):
         merged.update({r["id"]: r for r in found})
         cache[key] = {"label": "Cross-label discovery", "retry": (today + dt.timedelta(days=1)).isoformat(), "resolved": merged}
     # Apple catalog searches add cross-label and self-released comedy.
-    pivot = (today.toordinal() * 4) % len(COMEDY_ARTISTS)
-    artists = tuple(COMEDY_ARTISTS[(pivot + k) % len(COMEDY_ARTISTS)] for k in range(4))
-    for q in (*COMEDY_QUERIES, *artists):
+    for q, is_artist in discovery_queue(cache, today):
         key = "discovery:search:" + q
         old = cache.get(key, {})
         if today.isoformat() < old.get("retry", ""):
             continue
         try:
             found = apple_search(q, "Apple Music discovery", today)
+            if is_artist:
+                found = [r for r in found if mix_artist(r["title"]) == album_key(q)]
             merged = dict(old.get("resolved", {}))
             merged.update({r["id"]: r for r in found})
-            cache[key] = {"label": "Apple Music discovery", "retry": (today + dt.timedelta(days=2)).isoformat(), "resolved": merged}
+            cache[key] = {"label": "Apple Music discovery", "retry": (today + dt.timedelta(days=2 if is_artist else 1)).isoformat(), "resolved": merged}
         except Exception as exc:
             print("Apple discovery unavailable:", q, str(exc)[:90])
             break
@@ -643,7 +734,7 @@ def album_candidates(history, sources):
         try:
             pg = BeautifulSoup(fetch(AUDIO_URL, short=True).content, "html.parser")
             cards = pg.select('a[href*="800pgr.lnk.to/"]:has(img)')
-            for a in cards[:32]:
+            for a in cards[:64]:
                 if urlsplit(a["href"]).hostname == "800pgr.lnk.to":
                     add("800-pound-gorilla", a["href"].replace("http://", "https://"))
         except Exception as exc:
@@ -651,7 +742,7 @@ def album_candidates(history, sources):
     if "pgf" in labels:
         try:
             pg = BeautifulSoup(fetch(PGF_MUSIC, short=True).content, "html.parser")
-            for url, title in list(bandcamp(pg, PGF_MUSIC))[:15]:
+            for url, title in list(bandcamp(pg, PGF_MUSIC))[:25]:
                 if "/album/" in url and urlsplit(url).hostname.endswith(
                     ".bandcamp.com"
                 ):
@@ -667,7 +758,7 @@ def album_candidates(history, sources):
     ]:
         if slug not in labels:
             continue
-        limit = 22 if host == "bandcamp.com" else 12
+        limit = 35 if host == "bandcamp.com" else 18
         for item in history:
             if item["label"] != labels[slug] or item.get("version") != 2:
                 continue
@@ -706,14 +797,17 @@ def album_candidates(history, sources):
 
 
 def album_details(url, label, title):
-    page = BeautifulSoup(fetch(url, short=True).content, "html.parser", from_encoding="utf-8")
+    response = fetch(url, short=True)
+    if label in COMEDY_HUBS and apple_album_id(getattr(response, "url", "")):
+        return {"ids": [apple_album_id(response.url)]}
+    page = BeautifulSoup(response.content, "html.parser", from_encoding="utf-8")
     band = page.select_one("script[data-tralbum]")
     if band:
         data = json.loads(band["data-tralbum"])
         cur = data.get("current") or {}
         stamp = data.get("album_release_date") or cur.get("release_date")
-        if not title:
-            title = compact(str(data.get("artist") or "")) + " — " + compact(str(cur.get("title") or ""))
+        if data.get("artist") and cur.get("title") and " — " not in title:
+            title = compact(str(data["artist"])) + " — " + compact(str(cur["title"]))
         tracks = data.get("trackinfo")
         if stamp and cur.get("type") != "track" and not unwanted_comedy(title) and (not isinstance(tracks, list) or len(tracks) >= 2):
             return {
@@ -722,6 +816,9 @@ def album_details(url, label, title):
                 )
             }
     ids = sorted(direct_album_links(page, url))
+    if label in COMEDY_HUBS:
+        # Never import unrelated recommendation carousels from a landing page.
+        return {"ids": ids} if len(ids) == 1 else {}
     if not ids and label == "Comedy Dynamics":
         for a in page.select("a[href]"):
             if txt(a).casefold() not in ("itunes", "apple music"):
@@ -1531,6 +1628,10 @@ def write_feed(source, items, base):
             raise ValueError("Wrong label in " + filename)
         el = ET.SubElement(ch, "item")
         desc = item.get("summary") or (item["title"] + " · " + source["name"])
+        if source["slug"] == "comedy" and apple_album_id(item["link"]):
+            desc = '<p><a href="{}">{}</a></p><p>{}</p>'.format(
+                html.escape(item["link"]), html.escape(item["title"]), html.escape(desc)
+            )
         for k, v in [
             ("title", item["title"]),
             ("link", item["link"]),
@@ -1555,7 +1656,8 @@ def panel(source, items, status, base):
     if slug == "jazz":
         title = "Blue Note, Impulse!, ECM, Jazz Dispensary and International Anthem"
     if slug == "comedy":
-        title = f"Comedy albums released in the last {COMEDY_DAYS} days"
+        matched = sum(bool(apple_album_id(r["link"])) for r in items)
+        title = f"Last {COMEDY_DAYS} days · {matched} direct Apple Music links · Newest first"
     lines = []
     for item in items:
         stamp = ""
