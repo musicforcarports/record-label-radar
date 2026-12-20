@@ -352,7 +352,7 @@
   "discovery:search:BSeenMedia": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-20"
+    "retry": "2026-12-21"
   },
   "discovery:search:Baron Vaughn": {
     "label": "Apple Music discovery",
@@ -409,12 +409,22 @@
     "resolved": {},
     "retry": "2026-12-22"
   },
+  "discovery:search:Chad Daniels": {
+    "label": "Apple Music discovery",
+    "resolved": {},
+    "retry": "2026-12-22"
+  },
   "discovery:search:Chris Fleming": {
     "label": "Apple Music discovery",
     "resolved": {},
     "retry": "2026-12-22"
   },
   "discovery:search:Chris Gethard": {
+    "label": "Apple Music discovery",
+    "resolved": {},
+    "retry": "2026-12-22"
+  },
+  "discovery:search:Chris Rock": {
     "label": "Apple Music discovery",
     "resolved": {},
     "retry": "2026-12-22"
@@ -442,7 +452,12 @@
   "discovery:search:Counterfeit Sounds": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-20"
+    "retry": "2026-12-21"
+  },
+  "discovery:search:Courtney Gilmour": {
+    "label": "Apple Music discovery",
+    "resolved": {},
+    "retry": "2026-12-22"
   },
   "discovery:search:D.L. Hughley": {
     "label": "Apple Music discovery",
@@ -459,15 +474,30 @@
     },
     "retry": "2026-12-21"
   },
+  "discovery:search:Dan Cummins": {
+    "label": "Apple Music discovery",
+    "resolved": {},
+    "retry": "2026-12-22"
+  },
   "discovery:search:Dan Soder": {
     "label": "Apple Music discovery",
     "resolved": {},
     "retry": "2026-12-21"
   },
+  "discovery:search:Dana Gould": {
+    "label": "Apple Music discovery",
+    "resolved": {},
+    "retry": "2026-12-22"
+  },
   "discovery:search:Daniel Woodrow": {
     "label": "Apple Music discovery",
     "resolved": {},
     "retry": "2026-12-21"
+  },
+  "discovery:search:Dave Attell": {
+    "label": "Apple Music discovery",
+    "resolved": {},
+    "retry": "2026-12-22"
   },
   "discovery:search:Dave Chappelle": {
     "label": "Apple Music discovery",
@@ -479,7 +509,32 @@
     "resolved": {},
     "retry": "2026-12-22"
   },
+  "discovery:search:Dave MacLean": {
+    "label": "Apple Music discovery",
+    "resolved": {},
+    "retry": "2026-12-22"
+  },
   "discovery:search:David Cross": {
+    "label": "Apple Music discovery",
+    "resolved": {},
+    "retry": "2026-12-22"
+  },
+  "discovery:search:David Dyer": {
+    "label": "Apple Music discovery",
+    "resolved": {},
+    "retry": "2026-12-22"
+  },
+  "discovery:search:Demetri Martin": {
+    "label": "Apple Music discovery",
+    "resolved": {},
+    "retry": "2026-12-22"
+  },
+  "discovery:search:Deon Cole": {
+    "label": "Apple Music discovery",
+    "resolved": {},
+    "retry": "2026-12-22"
+  },
+  "discovery:search:Don Rickles": {
     "label": "Apple Music discovery",
     "resolved": {},
     "retry": "2026-12-22"
@@ -487,7 +542,7 @@
   "discovery:search:Don't Tell Comedy Presents": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-20"
+    "retry": "2026-12-21"
   },
   "discovery:search:Doug Stanhope": {
     "label": "Apple Music discovery",
@@ -513,6 +568,11 @@
     "label": "Apple Music discovery",
     "resolved": {},
     "retry": "2026-12-21"
+  },
+  "discovery:search:Eddie Izzard": {
+    "label": "Apple Music discovery",
+    "resolved": {},
+    "retry": "2026-12-22"
   },
   "discovery:search:Emo Philips": {
     "label": "Apple Music discovery",
@@ -597,7 +657,7 @@
   "discovery:search:Howl & Roar Records": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-20"
+    "retry": "2026-12-21"
   },
   "discovery:search:Ian Bagg": {
     "label": "Apple Music discovery",
