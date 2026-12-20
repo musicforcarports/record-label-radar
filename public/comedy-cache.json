@@ -314,6 +314,21 @@
     "resolved": {},
     "retry": "2026-12-21"
   },
+  "discovery:search:Ali Wong": {
+    "label": "Apple Music discovery",
+    "resolved": {},
+    "retry": "2026-12-22"
+  },
+  "discovery:search:Andrew Daly": {
+    "label": "Apple Music discovery",
+    "resolved": {},
+    "retry": "2026-12-22"
+  },
+  "discovery:search:Anthony Jeselnik": {
+    "label": "Apple Music discovery",
+    "resolved": {},
+    "retry": "2026-12-22"
+  },
   "discovery:search:Aparna Nancherla": {
     "label": "Apple Music discovery",
     "resolved": {},
@@ -339,15 +354,40 @@
     "resolved": {},
     "retry": "2026-12-20"
   },
+  "discovery:search:Baron Vaughn": {
+    "label": "Apple Music discovery",
+    "resolved": {},
+    "retry": "2026-12-22"
+  },
   "discovery:search:Beth Stelling": {
     "label": "Apple Music discovery",
     "resolved": {},
     "retry": "2026-12-21"
   },
+  "discovery:search:Bill Burr": {
+    "label": "Apple Music discovery",
+    "resolved": {},
+    "retry": "2026-12-22"
+  },
   "discovery:search:Blonde Medicine": {
     "label": "Apple Music discovery",
     "resolved": {},
     "retry": "2026-12-20"
+  },
+  "discovery:search:Bob Newhart": {
+    "label": "Apple Music discovery",
+    "resolved": {},
+    "retry": "2026-12-22"
+  },
+  "discovery:search:Brian Posehn": {
+    "label": "Apple Music discovery",
+    "resolved": {},
+    "retry": "2026-12-22"
+  },
+  "discovery:search:Brian Regan": {
+    "label": "Apple Music discovery",
+    "resolved": {},
+    "retry": "2026-12-22"
   },
   "discovery:search:Brian Simpson": {
     "label": "Apple Music discovery",
@@ -357,7 +397,7 @@
   "discovery:search:Burn This Records": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-20"
+    "retry": "2026-12-21"
   },
   "discovery:search:Callum O'Neil": {
     "label": "Apple Music discovery",
@@ -479,6 +519,26 @@
     "resolved": {},
     "retry": "2026-12-21"
   },
+  "discovery:search:Erin Maguire": {
+    "label": "Apple Music discovery",
+    "resolved": {
+      "deef09132ef017cb847ab93dee9281b79ae55dcc6fbbd003dd86cb0b79e108d3": {
+        "group": "comedy",
+        "id": "deef09132ef017cb847ab93dee9281b79ae55dcc6fbbd003dd86cb0b79e108d3",
+        "label": "Apple Music discovery",
+        "link": "https://music.apple.com/us/album/party-clown/6842205763",
+        "published": "2026-12-11T00:00:00+00:00",
+        "summary": "Erin Maguire — Party Clown • Apple Music discovery • Released December 11, 2026",
+        "title": "Erin Maguire — Party Clown"
+      }
+    },
+    "retry": "2026-12-22"
+  },
+  "discovery:search:Feraz Ozel": {
+    "label": "Apple Music discovery",
+    "resolved": {},
+    "retry": "2026-12-22"
+  },
   "discovery:search:Fern Brady": {
     "label": "Apple Music discovery",
     "resolved": {},
@@ -547,12 +607,17 @@
   "discovery:search:JFL Originals": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-20"
+    "retry": "2026-12-21"
   },
   "discovery:search:James Acaster": {
     "label": "Apple Music discovery",
     "resolved": {},
     "retry": "2026-12-21"
+  },
+  "discovery:search:Janeane Garofalo": {
+    "label": "Apple Music discovery",
+    "resolved": {},
+    "retry": "2026-12-22"
   },
   "discovery:search:Janelle James": {
     "label": "Apple Music discovery",
@@ -652,7 +717,12 @@
   "discovery:search:Just for Laughs Live Sessions": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-20"
+    "retry": "2026-12-21"
+  },
+  "discovery:search:Karen Morgan": {
+    "label": "Apple Music discovery",
+    "resolved": {},
+    "retry": "2026-12-22"
   },
   "discovery:search:Kate Davis": {
     "label": "Apple Music discovery",
@@ -757,7 +827,7 @@
   "discovery:search:Netflix Is A Joke": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-20"
+    "retry": "2026-12-21"
   },
   "discovery:search:Nish Kumar": {
     "label": "Apple Music discovery",
