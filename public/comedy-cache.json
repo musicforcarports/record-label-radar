@@ -374,6 +374,11 @@
     "resolved": {},
     "retry": "2026-12-22"
   },
+  "discovery:search:Chris Gethard": {
+    "label": "Apple Music discovery",
+    "resolved": {},
+    "retry": "2026-12-22"
+  },
   "discovery:search:Comedy Central Records": {
     "label": "Apple Music discovery",
     "resolved": {},
@@ -387,7 +392,7 @@
   "discovery:search:Comedy Records": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-20"
+    "retry": "2026-12-21"
   },
   "discovery:search:Connor Burns": {
     "label": "Apple Music discovery",
@@ -430,6 +435,11 @@
     "retry": "2026-12-22"
   },
   "discovery:search:Dave Hill": {
+    "label": "Apple Music discovery",
+    "resolved": {},
+    "retry": "2026-12-22"
+  },
+  "discovery:search:David Cross": {
     "label": "Apple Music discovery",
     "resolved": {},
     "retry": "2026-12-22"
@@ -507,7 +517,7 @@
   "discovery:search:Goat Song Records": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-20"
+    "retry": "2026-12-21"
   },
   "discovery:search:Hannah Gadsby": {
     "label": "Apple Music discovery",
@@ -522,7 +532,7 @@
   "discovery:search:Helium Comedy Records": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-20"
+    "retry": "2026-12-21"
   },
   "discovery:search:Howl & Roar Records": {
     "label": "Apple Music discovery",
@@ -604,10 +614,20 @@
     "resolved": {},
     "retry": "2026-12-21"
   },
+  "discovery:search:Joe DeRosa": {
+    "label": "Apple Music discovery",
+    "resolved": {},
+    "retry": "2026-12-22"
+  },
   "discovery:search:Joe Pera": {
     "label": "Apple Music discovery",
     "resolved": {},
     "retry": "2026-12-21"
+  },
+  "discovery:search:Joe Zimmerman": {
+    "label": "Apple Music discovery",
+    "resolved": {},
+    "retry": "2026-12-22"
   },
   "discovery:search:Jon Dore": {
     "label": "Apple Music discovery",
@@ -618,6 +638,16 @@
     "label": "Apple Music discovery",
     "resolved": {},
     "retry": "2026-12-21"
+  },
+  "discovery:search:Josh Johnson": {
+    "label": "Apple Music discovery",
+    "resolved": {},
+    "retry": "2026-12-22"
+  },
+  "discovery:search:Judy Gold": {
+    "label": "Apple Music discovery",
+    "resolved": {},
+    "retry": "2026-12-22"
   },
   "discovery:search:Just for Laughs Live Sessions": {
     "label": "Apple Music discovery",
@@ -639,6 +669,26 @@
     "resolved": {},
     "retry": "2026-12-22"
   },
+  "discovery:search:Leanne Morgan": {
+    "label": "Apple Music discovery",
+    "resolved": {
+      "cf17f253ff1308047e8fa7a0e0eba297ce2aa1dac9d49f990ba61bbd47d0cc1d": {
+        "group": "comedy",
+        "id": "cf17f253ff1308047e8fa7a0e0eba297ce2aa1dac9d49f990ba61bbd47d0cc1d",
+        "label": "Apple Music discovery",
+        "link": "https://music.apple.com/us/album/unspeakable-things-a-netflix-comedy-special/6800191808",
+        "published": "2026-08-10T00:00:00+00:00",
+        "summary": "Leanne Morgan — Unspeakable Things (A Netflix Comedy Special) • Apple Music discovery • Released August 10, 2026",
+        "title": "Leanne Morgan — Unspeakable Things (A Netflix Comedy Special)"
+      }
+    },
+    "retry": "2026-12-22"
+  },
+  "discovery:search:Lewis Black": {
+    "label": "Apple Music discovery",
+    "resolved": {},
+    "retry": "2026-12-22"
+  },
   "discovery:search:Liam Withnail": {
     "label": "Apple Music discovery",
     "resolved": {},
@@ -653,6 +703,11 @@
     "label": "Apple Music discovery",
     "resolved": {},
     "retry": "2026-12-21"
+  },
+  "discovery:search:Marc Maron": {
+    "label": "Apple Music discovery",
+    "resolved": {},
+    "retry": "2026-12-22"
   },
   "discovery:search:Margaret Cho": {
     "label": "Apple Music discovery",
@@ -673,6 +728,16 @@
     "label": "Apple Music discovery",
     "resolved": {},
     "retry": "2026-12-20"
+  },
+  "discovery:search:Mike Lawrence": {
+    "label": "Apple Music discovery",
+    "resolved": {},
+    "retry": "2026-12-22"
+  },
+  "discovery:search:Mike Vecchione": {
+    "label": "Apple Music discovery",
+    "resolved": {},
+    "retry": "2026-12-22"
   },
   "discovery:search:Moses Storm": {
     "label": "Apple Music discovery",
@@ -727,12 +792,17 @@
   "discovery:search:Rhizome Comedy": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-20"
+    "retry": "2026-12-21"
   },
   "discovery:search:Robert Hawkins": {
     "label": "Apple Music discovery",
     "resolved": {},
     "retry": "2026-12-21"
+  },
+  "discovery:search:Robert Smigel": {
+    "label": "Apple Music discovery",
+    "resolved": {},
+    "retry": "2026-12-22"
   },
   "discovery:search:Ronny Chieng": {
     "label": "Apple Music discovery",
