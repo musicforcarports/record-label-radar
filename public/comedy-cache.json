@@ -451,7 +451,7 @@
   "discovery:search:Comedy Records": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-21"
+    "retry": "2026-12-22"
   },
   "discovery:search:Connor Burns": {
     "label": "Apple Music discovery",
@@ -686,7 +686,7 @@
   "discovery:search:Goat Song Records": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-21"
+    "retry": "2026-12-22"
   },
   "discovery:search:Greg Giraldo": {
     "label": "Apple Music discovery",
@@ -711,7 +711,7 @@
   "discovery:search:Helium Comedy Records": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-21"
+    "retry": "2026-12-22"
   },
   "discovery:search:Howl & Roar Records": {
     "label": "Apple Music discovery",
@@ -1078,30 +1078,104 @@
     "resolved": {},
     "retry": "2026-12-23"
   },
+  "discovery:search:Myq Kaplan": {
+    "label": "Apple Music discovery",
+    "resolved": {},
+    "retry": "2026-12-23"
+  },
+  "discovery:search:Natasha Leggero": {
+    "label": "Apple Music discovery",
+    "resolved": {},
+    "retry": "2026-12-23"
+  },
+  "discovery:search:Nate Bargatze": {
+    "label": "Apple Music discovery",
+    "resolved": {},
+    "retry": "2026-12-23"
+  },
   "discovery:search:Neal Brennan": {
     "label": "Apple Music discovery",
     "resolved": {},
     "retry": "2026-12-20"
+  },
+  "discovery:search:Neil Hamburger": {
+    "label": "Apple Music discovery",
+    "resolved": {},
+    "retry": "2026-12-23"
   },
   "discovery:search:Netflix Is A Joke": {
     "label": "Apple Music discovery",
     "resolved": {},
     "retry": "2026-12-21"
   },
+  "discovery:search:Nikki Glaser": {
+    "label": "Apple Music discovery",
+    "resolved": {},
+    "retry": "2026-12-23"
+  },
   "discovery:search:Nish Kumar": {
     "label": "Apple Music discovery",
     "resolved": {},
     "retry": "2026-12-21"
+  },
+  "discovery:search:Norm MacDonald": {
+    "label": "Apple Music discovery",
+    "resolved": {},
+    "retry": "2026-12-23"
   },
   "discovery:search:PGF Records": {
     "label": "Apple Music discovery",
     "resolved": {},
     "retry": "2026-12-22"
   },
+  "discovery:search:Patrice O'Neal": {
+    "label": "Apple Music discovery",
+    "resolved": {},
+    "retry": "2026-12-23"
+  },
   "discovery:search:Patton Oswalt": {
     "label": "Apple Music discovery",
     "resolved": {},
     "retry": "2026-12-20"
+  },
+  "discovery:search:Paul F. Tompkins": {
+    "label": "Apple Music discovery",
+    "resolved": {},
+    "retry": "2026-12-23"
+  },
+  "discovery:search:Paul Reiser": {
+    "label": "Apple Music discovery",
+    "resolved": {},
+    "retry": "2026-12-23"
+  },
+  "discovery:search:Paula Poundstone": {
+    "label": "Apple Music discovery",
+    "resolved": {
+      "8e5166798485a07271645e169cbc943628b8a28775b64be4cdb333376b91a86b": {
+        "group": "comedy",
+        "id": "8e5166798485a07271645e169cbc943628b8a28775b64be4cdb333376b91a86b",
+        "label": "Apple Music discovery",
+        "link": "https://music.apple.com/us/album/i-heart-jokes-paula-tells-them-in-maine/6788128917",
+        "published": "2026-07-10T00:00:00+00:00",
+        "summary": "Paula Poundstone — I Heart Jokes: Paula Tells Them in Maine • Apple Music discovery • Released July 10, 2026",
+        "title": "Paula Poundstone — I Heart Jokes: Paula Tells Them in Maine"
+      },
+      "de3a10985437064e50ce8ec09442be9649574a02fd1bfb6d8b8906400ebdb1fe": {
+        "group": "comedy",
+        "id": "de3a10985437064e50ce8ec09442be9649574a02fd1bfb6d8b8906400ebdb1fe",
+        "label": "Apple Music discovery",
+        "link": "https://music.apple.com/us/album/i-heart-jokes-paula-tells-them-in-boston/6788124164",
+        "published": "2026-07-10T00:00:00+00:00",
+        "summary": "Paula Poundstone — I Heart Jokes: Paula Tells Them in Boston • Apple Music discovery • Released July 10, 2026",
+        "title": "Paula Poundstone — I Heart Jokes: Paula Tells Them in Boston"
+      }
+    },
+    "retry": "2026-12-23"
+  },
+  "discovery:search:Pete Holmes": {
+    "label": "Apple Music discovery",
+    "resolved": {},
+    "retry": "2026-12-23"
   },
   "discovery:search:Punchline Records": {
     "label": "Apple Music discovery",
@@ -1113,6 +1187,11 @@
     "resolved": {},
     "retry": "2026-12-21"
   },
+  "discovery:search:Rachel Feinstein": {
+    "label": "Apple Music discovery",
+    "resolved": {},
+    "retry": "2026-12-23"
+  },
   "discovery:search:Real Good Comedy Records": {
     "label": "Apple Music discovery",
     "resolved": {},
@@ -1121,7 +1200,7 @@
   "discovery:search:Rhizome Comedy": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-21"
+    "retry": "2026-12-22"
   },
   "discovery:search:Robert Hawkins": {
     "label": "Apple Music discovery",
