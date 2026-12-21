@@ -137,6 +137,15 @@
         "summary": "Jonnie W. — Right Where You Belong • iTunes Comedy Chart • Released December 17, 2026",
         "title": "Jonnie W. — Right Where You Belong"
       },
+      "deb58d36e5874f0a28c13520c04dde27dc71fce32560fd65c63954e65bfb958c": {
+        "group": "comedy",
+        "id": "deb58d36e5874f0a28c13520c04dde27dc71fce32560fd65c63954e65bfb958c",
+        "label": "iTunes Comedy Chart",
+        "link": "https://music.apple.com/us/album/mortality-a-netflix-comedy-special/6799540532",
+        "published": "2026-08-07T00:00:00+00:00",
+        "summary": "Ricky Gervais — Mortality (A Netflix Comedy Special) • iTunes Comedy Chart • Released August 07, 2026",
+        "title": "Ricky Gervais — Mortality (A Netflix Comedy Special)"
+      },
       "e7884f9806525a397a6f747959087d1eba252ee4c37d4359cbbd00fcbbc77a1b": {
         "group": "comedy",
         "id": "e7884f9806525a397a6f747959087d1eba252ee4c37d4359cbbd00fcbbc77a1b",
@@ -147,12 +156,12 @@
         "title": "Ryan Sickler — Live & Alive"
       }
     },
-    "retry": "2026-12-21"
+    "retry": "2026-12-22"
   },
   "discovery:match:arjbarkerthemindfield": {
     "label": "Blonde Medicine",
     "resolved": {},
-    "retry": "2026-12-21"
+    "retry": "2026-12-24"
   },
   "discovery:match:danjamescommunityservice": {
     "label": "Howl & Roar Records",
@@ -162,17 +171,17 @@
   "discovery:match:dereksheenunrelatable": {
     "label": "Blonde Medicine",
     "resolved": {},
-    "retry": "2026-12-21"
+    "retry": "2026-12-24"
   },
   "discovery:match:dustinnickersonisthatyourdad": {
     "label": "Blonde Medicine",
     "resolved": {},
-    "retry": "2026-12-21"
+    "retry": "2026-12-24"
   },
   "discovery:match:gianmarcosoresihedontmissafullhourofcrowdwork": {
     "label": "Blonde Medicine",
     "resolved": {},
-    "retry": "2026-12-21"
+    "retry": "2026-12-24"
   },
   "discovery:match:goodcopradcopsquintyourears": {
     "label": "Burn This Records",
@@ -212,7 +221,7 @@
   "discovery:match:katezasowskigarbageplate": {
     "label": "Aspecialthing Records",
     "resolved": {},
-    "retry": "2026-12-21"
+    "retry": "2026-12-24"
   },
   "discovery:match:katienovotnysonofyourdreams": {
     "label": "Burn This Records",
@@ -237,12 +246,12 @@
   "discovery:match:melstephenssparkles": {
     "label": "Aspecialthing Records",
     "resolved": {},
-    "retry": "2026-12-21"
+    "retry": "2026-12-24"
   },
   "discovery:match:natogreenthedarkesthour": {
     "label": "Blonde Medicine",
     "resolved": {},
-    "retry": "2026-12-21"
+    "retry": "2026-12-24"
   },
   "discovery:match:reidpegramthickmoranis": {
     "label": "Burn This Records",
@@ -292,7 +301,7 @@
   "discovery:match:vanessagonzalezmamona": {
     "label": "Aspecialthing Records",
     "resolved": {},
-    "retry": "2026-12-21"
+    "retry": "2026-12-24"
   },
   "discovery:search:800 Pound Gorilla Records": {
     "label": "Apple Music discovery",
@@ -372,7 +381,7 @@
   "discovery:search:Blonde Medicine": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-20"
+    "retry": "2026-12-22"
   },
   "discovery:search:Bob Newhart": {
     "label": "Apple Music discovery",
@@ -574,6 +583,31 @@
     "resolved": {},
     "retry": "2026-12-22"
   },
+  "discovery:search:Eddie Murphy": {
+    "label": "Apple Music discovery",
+    "resolved": {},
+    "retry": "2026-12-23"
+  },
+  "discovery:search:Eddie Pepitone": {
+    "label": "Apple Music discovery",
+    "resolved": {},
+    "retry": "2026-12-23"
+  },
+  "discovery:search:Eliza Skinner": {
+    "label": "Apple Music discovery",
+    "resolved": {},
+    "retry": "2026-12-23"
+  },
+  "discovery:search:Emily Heller": {
+    "label": "Apple Music discovery",
+    "resolved": {},
+    "retry": "2026-12-23"
+  },
+  "discovery:search:Emma Arnold": {
+    "label": "Apple Music discovery",
+    "resolved": {},
+    "retry": "2026-12-23"
+  },
   "discovery:search:Emo Philips": {
     "label": "Apple Music discovery",
     "resolved": {},
@@ -593,6 +627,11 @@
       }
     },
     "retry": "2026-12-22"
+  },
+  "discovery:search:Eugene Mirman": {
+    "label": "Apple Music discovery",
+    "resolved": {},
+    "retry": "2026-12-23"
   },
   "discovery:search:Feraz Ozel": {
     "label": "Apple Music discovery",
@@ -619,6 +658,11 @@
     "resolved": {},
     "retry": "2026-12-22"
   },
+  "discovery:search:Gary Gulman": {
+    "label": "Apple Music discovery",
+    "resolved": {},
+    "retry": "2026-12-23"
+  },
   "discovery:search:Gary Owen": {
     "label": "Apple Music discovery",
     "resolved": {},
@@ -628,6 +672,11 @@
     "label": "Apple Music discovery",
     "resolved": {},
     "retry": "2026-12-21"
+  },
+  "discovery:search:George Carlin": {
+    "label": "Apple Music discovery",
+    "resolved": {},
+    "retry": "2026-12-23"
   },
   "discovery:search:Gianmarco Soresi": {
     "label": "Apple Music discovery",
@@ -639,10 +688,20 @@
     "resolved": {},
     "retry": "2026-12-21"
   },
+  "discovery:search:Greg Giraldo": {
+    "label": "Apple Music discovery",
+    "resolved": {},
+    "retry": "2026-12-23"
+  },
   "discovery:search:Hannah Gadsby": {
     "label": "Apple Music discovery",
     "resolved": {},
     "retry": "2026-12-21"
+  },
+  "discovery:search:Hannibal Buress": {
+    "label": "Apple Music discovery",
+    "resolved": {},
+    "retry": "2026-12-23"
   },
   "discovery:search:Hasan Minhaj": {
     "label": "Apple Music discovery",
@@ -664,10 +723,20 @@
     "resolved": {},
     "retry": "2026-12-22"
   },
+  "discovery:search:Ian Edwards": {
+    "label": "Apple Music discovery",
+    "resolved": {},
+    "retry": "2026-12-23"
+  },
   "discovery:search:JFL Originals": {
     "label": "Apple Music discovery",
     "resolved": {},
     "retry": "2026-12-21"
+  },
+  "discovery:search:Jackie Fabulous": {
+    "label": "Apple Music discovery",
+    "resolved": {},
+    "retry": "2026-12-23"
   },
   "discovery:search:James Acaster": {
     "label": "Apple Music discovery",
@@ -907,7 +976,7 @@
   "discovery:search:Punchline Records": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-20"
+    "retry": "2026-12-22"
   },
   "discovery:search:Raanan Hershberg": {
     "label": "Apple Music discovery",
@@ -917,7 +986,7 @@
   "discovery:search:Real Good Comedy Records": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-20"
+    "retry": "2026-12-22"
   },
   "discovery:search:Rhizome Comedy": {
     "label": "Apple Music discovery",
@@ -1027,7 +1096,7 @@
   "discovery:search:aspecialthing records": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-20"
+    "retry": "2026-12-22"
   },
   "discovery:search:comedy special": {
     "label": "Apple Music discovery",
