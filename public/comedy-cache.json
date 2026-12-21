@@ -306,7 +306,7 @@
   "discovery:search:800 Pound Gorilla Records": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-20"
+    "retry": "2026-12-22"
   },
   "discovery:search:Adam Christie": {
     "label": "Apple Music discovery",
@@ -441,7 +441,7 @@
   "discovery:search:Comedy Central Records": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-20"
+    "retry": "2026-12-22"
   },
   "discovery:search:Comedy Dynamics": {
     "label": "Apple Music discovery",
@@ -738,10 +738,25 @@
     "resolved": {},
     "retry": "2026-12-23"
   },
+  "discovery:search:Jackie Kashian": {
+    "label": "Apple Music discovery",
+    "resolved": {},
+    "retry": "2026-12-23"
+  },
+  "discovery:search:Jackie Martling": {
+    "label": "Apple Music discovery",
+    "resolved": {},
+    "retry": "2026-12-23"
+  },
   "discovery:search:James Acaster": {
     "label": "Apple Music discovery",
     "resolved": {},
     "retry": "2026-12-21"
+  },
+  "discovery:search:James Adomian": {
+    "label": "Apple Music discovery",
+    "resolved": {},
+    "retry": "2026-12-23"
   },
   "discovery:search:Janeane Garofalo": {
     "label": "Apple Music discovery",
@@ -773,10 +788,30 @@
     "resolved": {},
     "retry": "2026-12-22"
   },
+  "discovery:search:Jeff Dunham": {
+    "label": "Apple Music discovery",
+    "resolved": {
+      "bcac680bb27fb48b4a19a1db114720299425d9442c506d2964b06d57482069f9": {
+        "group": "comedy",
+        "id": "bcac680bb27fb48b4a19a1db114720299425d9442c506d2964b06d57482069f9",
+        "label": "Apple Music discovery",
+        "link": "https://music.apple.com/us/album/jeff-dunhams-250th-red-white-and-blue-birthday-special/6793198001",
+        "published": "2026-07-31T00:00:00+00:00",
+        "summary": "Jeff Dunham — Jeff Dunham's 250th Red, White, and Blue Birthday Special • Apple Music discovery • Released July 31, 2026",
+        "title": "Jeff Dunham — Jeff Dunham's 250th Red, White, and Blue Birthday Special"
+      }
+    },
+    "retry": "2026-12-23"
+  },
   "discovery:search:Jeff Ross": {
     "label": "Apple Music discovery",
     "resolved": {},
     "retry": "2026-12-21"
+  },
+  "discovery:search:Jen Kirkman": {
+    "label": "Apple Music discovery",
+    "resolved": {},
+    "retry": "2026-12-23"
   },
   "discovery:search:Jena Friedman": {
     "label": "Apple Music discovery",
@@ -787,6 +822,11 @@
     "label": "Apple Music discovery",
     "resolved": {},
     "retry": "2026-12-21"
+  },
+  "discovery:search:Jim Gaffigan": {
+    "label": "Apple Music discovery",
+    "resolved": {},
+    "retry": "2026-12-23"
   },
   "discovery:search:Jim Jefferies": {
     "label": "Apple Music discovery",
@@ -808,20 +848,50 @@
     "resolved": {},
     "retry": "2026-12-21"
   },
+  "discovery:search:Joan Rivers": {
+    "label": "Apple Music discovery",
+    "resolved": {},
+    "retry": "2026-12-23"
+  },
   "discovery:search:Joe DeRosa": {
     "label": "Apple Music discovery",
     "resolved": {},
     "retry": "2026-12-22"
+  },
+  "discovery:search:Joe List": {
+    "label": "Apple Music discovery",
+    "resolved": {},
+    "retry": "2026-12-23"
   },
   "discovery:search:Joe Pera": {
     "label": "Apple Music discovery",
     "resolved": {},
     "retry": "2026-12-21"
   },
+  "discovery:search:Joe Praino": {
+    "label": "Apple Music discovery",
+    "resolved": {},
+    "retry": "2026-12-23"
+  },
+  "discovery:search:Joe White": {
+    "label": "Apple Music discovery",
+    "resolved": {},
+    "retry": "2026-12-23"
+  },
   "discovery:search:Joe Zimmerman": {
     "label": "Apple Music discovery",
     "resolved": {},
     "retry": "2026-12-22"
+  },
+  "discovery:search:John Mulaney": {
+    "label": "Apple Music discovery",
+    "resolved": {},
+    "retry": "2026-12-23"
+  },
+  "discovery:search:Johnny Taylor": {
+    "label": "Apple Music discovery",
+    "resolved": {},
+    "retry": "2026-12-23"
   },
   "discovery:search:Jon Dore": {
     "label": "Apple Music discovery",
@@ -966,7 +1036,7 @@
   "discovery:search:PGF Records": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-20"
+    "retry": "2026-12-22"
   },
   "discovery:search:Patton Oswalt": {
     "label": "Apple Music discovery",
@@ -1066,7 +1136,7 @@
   "discovery:search:Stand Up! Records": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-20"
+    "retry": "2026-12-22"
   },
   "discovery:search:Stewart Lee": {
     "label": "Apple Music discovery",
