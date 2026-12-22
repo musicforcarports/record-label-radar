@@ -397,7 +397,7 @@
   "discovery:search:BSeenMedia": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-21"
+    "retry": "2026-12-23"
   },
   "discovery:search:Baron Vaughn": {
     "label": "Apple Music discovery",
@@ -497,7 +497,7 @@
   "discovery:search:Counterfeit Sounds": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-21"
+    "retry": "2026-12-23"
   },
   "discovery:search:Courtney Gilmour": {
     "label": "Apple Music discovery",
@@ -587,7 +587,7 @@
   "discovery:search:Don't Tell Comedy Presents": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-21"
+    "retry": "2026-12-23"
   },
   "discovery:search:Doug Stanhope": {
     "label": "Apple Music discovery",
@@ -752,7 +752,7 @@
   "discovery:search:Howl & Roar Records": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-21"
+    "retry": "2026-12-23"
   },
   "discovery:search:Ian Bagg": {
     "label": "Apple Music discovery",
@@ -1047,7 +1047,7 @@
   "discovery:search:Margaret Cho": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-20"
+    "retry": "2026-12-24"
   },
   "discovery:search:Maria Bamford": {
     "label": "Apple Music discovery",
@@ -1077,7 +1077,7 @@
   "discovery:search:Michelle Wolf": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-20"
+    "retry": "2026-12-24"
   },
   "discovery:search:Mike Birbiglia": {
     "label": "Apple Music discovery",
@@ -1132,7 +1132,7 @@
   "discovery:search:Neal Brennan": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-20"
+    "retry": "2026-12-24"
   },
   "discovery:search:Neil Hamburger": {
     "label": "Apple Music discovery",
@@ -1172,7 +1172,7 @@
   "discovery:search:Patton Oswalt": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-20"
+    "retry": "2026-12-24"
   },
   "discovery:search:Paul F. Tompkins": {
     "label": "Apple Music discovery",
@@ -1343,6 +1343,11 @@
     "resolved": {},
     "retry": "2026-12-21"
   },
+  "discovery:search:Shaun Murphy": {
+    "label": "Apple Music discovery",
+    "resolved": {},
+    "retry": "2026-12-24"
+  },
   "discovery:search:Sheng Wang": {
     "label": "Apple Music discovery",
     "resolved": {
@@ -1373,6 +1378,11 @@
     "resolved": {},
     "retry": "2026-12-22"
   },
+  "discovery:search:Steven Wright": {
+    "label": "Apple Music discovery",
+    "resolved": {},
+    "retry": "2026-12-24"
+  },
   "discovery:search:Stewart Lee": {
     "label": "Apple Music discovery",
     "resolved": {},
@@ -1383,10 +1393,40 @@
     "resolved": {},
     "retry": "2026-12-21"
   },
+  "discovery:search:Taylor Williamson": {
+    "label": "Apple Music discovery",
+    "resolved": {},
+    "retry": "2026-12-24"
+  },
+  "discovery:search:Tig Notaro": {
+    "label": "Apple Music discovery",
+    "resolved": {},
+    "retry": "2026-12-24"
+  },
+  "discovery:search:Todd Barry": {
+    "label": "Apple Music discovery",
+    "resolved": {},
+    "retry": "2026-12-24"
+  },
+  "discovery:search:Tom Segura": {
+    "label": "Apple Music discovery",
+    "resolved": {},
+    "retry": "2026-12-24"
+  },
+  "discovery:search:Tony Sam": {
+    "label": "Apple Music discovery",
+    "resolved": {},
+    "retry": "2026-12-24"
+  },
   "discovery:search:Wanda Sykes": {
     "label": "Apple Music discovery",
     "resolved": {},
     "retry": "2026-12-21"
+  },
+  "discovery:search:Wyatt Cenac": {
+    "label": "Apple Music discovery",
+    "resolved": {},
+    "retry": "2026-12-24"
   },
   "discovery:search:Zach Galifianakis": {
     "label": "Apple Music discovery",
