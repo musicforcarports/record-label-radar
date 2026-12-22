@@ -20,6 +20,15 @@
         "summary": "Donald Graybosch — Total Cheeseball • iTunes Comedy Chart • Released December 16, 2026",
         "title": "Donald Graybosch — Total Cheeseball"
       },
+      "155e24c41611888fc11492a06e4c43b0bf7af193abdb7e00091ff71f856bfc5b": {
+        "group": "comedy",
+        "id": "155e24c41611888fc11492a06e4c43b0bf7af193abdb7e00091ff71f856bfc5b",
+        "label": "iTunes Comedy Chart",
+        "link": "https://music.apple.com/us/album/first-annual-retirement-special/6794057391",
+        "published": "2026-08-28T00:00:00+00:00",
+        "summary": "Michael Ian Black — First Annual Retirement Special • iTunes Comedy Chart • Released August 28, 2026",
+        "title": "Michael Ian Black — First Annual Retirement Special"
+      },
       "1eddf6d1497ac4411be74d2cd2abe00a71aa3bcd10762879ba1b0e2b9d2c5a68": {
         "group": "comedy",
         "id": "1eddf6d1497ac4411be74d2cd2abe00a71aa3bcd10762879ba1b0e2b9d2c5a68",
@@ -74,6 +83,15 @@
         "summary": "Tom Segura — Teacher (A Netflix Comedy Special) • iTunes Comedy Chart • Released August 12, 2026",
         "title": "Tom Segura — Teacher (A Netflix Comedy Special)"
       },
+      "6efddfaaef97772cea5b5d44363d9b5d5cb4893804aed2d75c5a4f23b71558fb": {
+        "group": "comedy",
+        "id": "6efddfaaef97772cea5b5d44363d9b5d5cb4893804aed2d75c5a4f23b71558fb",
+        "label": "iTunes Comedy Chart",
+        "link": "https://music.apple.com/us/album/recalibrate/6800751488",
+        "published": "2026-08-28T00:00:00+00:00",
+        "summary": "Russell Howard — Recalibrate • iTunes Comedy Chart • Released August 28, 2026",
+        "title": "Russell Howard — Recalibrate"
+      },
       "72a17fdc9272ab179ce79e9976f89a6aa9caf1397b833e266c7e0b478948a099": {
         "group": "comedy",
         "id": "72a17fdc9272ab179ce79e9976f89a6aa9caf1397b833e266c7e0b478948a099",
@@ -91,6 +109,15 @@
         "published": "2026-12-04T00:00:00+00:00",
         "summary": "Nikki Glaser — Good Clean Filth • iTunes Comedy Chart • Released December 04, 2026",
         "title": "Nikki Glaser — Good Clean Filth"
+      },
+      "a5fb54219888fdb633e393fbfe543b891b5c142948f9103507d94152028d05cb": {
+        "group": "comedy",
+        "id": "a5fb54219888fdb633e393fbfe543b891b5c142948f9103507d94152028d05cb",
+        "label": "iTunes Comedy Chart",
+        "link": "https://music.apple.com/us/album/ridiculous-a-netflix-comedy-special/6800188615",
+        "published": "2026-08-07T00:00:00+00:00",
+        "summary": "Louis C.K. — Ridiculous (A Netflix Comedy Special) • iTunes Comedy Chart • Released August 07, 2026",
+        "title": "Louis C.K. — Ridiculous (A Netflix Comedy Special)"
       },
       "a7ef00cf80c3178ac7bf51ea088a1c105ada50c0a0cf50daf6d4a2e32ca07dba": {
         "group": "comedy",
@@ -137,6 +164,15 @@
         "summary": "Jonnie W. — Right Where You Belong • iTunes Comedy Chart • Released December 17, 2026",
         "title": "Jonnie W. — Right Where You Belong"
       },
+      "cf17f253ff1308047e8fa7a0e0eba297ce2aa1dac9d49f990ba61bbd47d0cc1d": {
+        "group": "comedy",
+        "id": "cf17f253ff1308047e8fa7a0e0eba297ce2aa1dac9d49f990ba61bbd47d0cc1d",
+        "label": "iTunes Comedy Chart",
+        "link": "https://music.apple.com/us/album/unspeakable-things-a-netflix-comedy-special/6800191808",
+        "published": "2026-08-10T00:00:00+00:00",
+        "summary": "Leanne Morgan — Unspeakable Things (A Netflix Comedy Special) • iTunes Comedy Chart • Released August 10, 2026",
+        "title": "Leanne Morgan — Unspeakable Things (A Netflix Comedy Special)"
+      },
       "deb58d36e5874f0a28c13520c04dde27dc71fce32560fd65c63954e65bfb958c": {
         "group": "comedy",
         "id": "deb58d36e5874f0a28c13520c04dde27dc71fce32560fd65c63954e65bfb958c",
@@ -156,7 +192,7 @@
         "title": "Ryan Sickler — Live & Alive"
       }
     },
-    "retry": "2026-12-22"
+    "retry": "2026-12-23"
   },
   "discovery:match:arjbarkerthemindfield": {
     "label": "Blonde Medicine",
@@ -166,7 +202,7 @@
   "discovery:match:danjamescommunityservice": {
     "label": "Howl & Roar Records",
     "resolved": {},
-    "retry": "2026-12-22"
+    "retry": "2026-12-25"
   },
   "discovery:match:dereksheenunrelatable": {
     "label": "Blonde Medicine",
@@ -216,7 +252,7 @@
   "discovery:match:howlandroarrecordsjenexfiles": {
     "label": "Howl & Roar Records",
     "resolved": {},
-    "retry": "2026-12-22"
+    "retry": "2026-12-25"
   },
   "discovery:match:katezasowskigarbageplate": {
     "label": "Aspecialthing Records",
@@ -241,7 +277,7 @@
   "discovery:match:lauramcleanlesbianwomanalternativecomedy": {
     "label": "Howl & Roar Records",
     "resolved": {},
-    "retry": "2026-12-22"
+    "retry": "2026-12-25"
   },
   "discovery:match:melstephenssparkles": {
     "label": "Aspecialthing Records",
@@ -406,7 +442,7 @@
   "discovery:search:Burn This Records": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-21"
+    "retry": "2026-12-23"
   },
   "discovery:search:Callum O'Neil": {
     "label": "Apple Music discovery",
@@ -731,7 +767,7 @@
   "discovery:search:JFL Originals": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-21"
+    "retry": "2026-12-23"
   },
   "discovery:search:Jackie Fabulous": {
     "label": "Apple Music discovery",
@@ -916,7 +952,7 @@
   "discovery:search:Just for Laughs Live Sessions": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-21"
+    "retry": "2026-12-23"
   },
   "discovery:search:Karen Morgan": {
     "label": "Apple Music discovery",
@@ -1106,7 +1142,7 @@
   "discovery:search:Netflix Is A Joke": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-21"
+    "retry": "2026-12-23"
   },
   "discovery:search:Nikki Glaser": {
     "label": "Apple Music discovery",
@@ -1197,30 +1233,80 @@
     "resolved": {},
     "retry": "2026-12-22"
   },
+  "discovery:search:Reid Clark": {
+    "label": "Apple Music discovery",
+    "resolved": {},
+    "retry": "2026-12-24"
+  },
   "discovery:search:Rhizome Comedy": {
     "label": "Apple Music discovery",
     "resolved": {},
     "retry": "2026-12-22"
+  },
+  "discovery:search:Richard Pryor": {
+    "label": "Apple Music discovery",
+    "resolved": {},
+    "retry": "2026-12-24"
+  },
+  "discovery:search:River Butcher": {
+    "label": "Apple Music discovery",
+    "resolved": {},
+    "retry": "2026-12-24"
+  },
+  "discovery:search:Rob Delaney": {
+    "label": "Apple Music discovery",
+    "resolved": {},
+    "retry": "2026-12-24"
   },
   "discovery:search:Robert Hawkins": {
     "label": "Apple Music discovery",
     "resolved": {},
     "retry": "2026-12-21"
   },
+  "discovery:search:Robert Schimmel": {
+    "label": "Apple Music discovery",
+    "resolved": {},
+    "retry": "2026-12-24"
+  },
   "discovery:search:Robert Smigel": {
     "label": "Apple Music discovery",
     "resolved": {},
     "retry": "2026-12-22"
+  },
+  "discovery:search:Ron Funches": {
+    "label": "Apple Music discovery",
+    "resolved": {},
+    "retry": "2026-12-24"
   },
   "discovery:search:Ronny Chieng": {
     "label": "Apple Music discovery",
     "resolved": {},
     "retry": "2026-12-21"
   },
+  "discovery:search:Rory Scovel": {
+    "label": "Apple Music discovery",
+    "resolved": {},
+    "retry": "2026-12-24"
+  },
+  "discovery:search:Roy Wood Jr": {
+    "label": "Apple Music discovery",
+    "resolved": {},
+    "retry": "2026-12-24"
+  },
   "discovery:search:Russell Howard": {
     "label": "Apple Music discovery",
     "resolved": {},
     "retry": "2026-12-21"
+  },
+  "discovery:search:Sam Jay": {
+    "label": "Apple Music discovery",
+    "resolved": {},
+    "retry": "2026-12-24"
+  },
+  "discovery:search:Sam Morril": {
+    "label": "Apple Music discovery",
+    "resolved": {},
+    "retry": "2026-12-24"
   },
   "discovery:search:Sam Tallent": {
     "label": "Apple Music discovery",
@@ -1237,10 +1323,20 @@
     "resolved": {},
     "retry": "2026-12-21"
   },
+  "discovery:search:Sarah Silverman": {
+    "label": "Apple Music discovery",
+    "resolved": {},
+    "retry": "2026-12-24"
+  },
   "discovery:search:Sebastian Maniscalco": {
     "label": "Apple Music discovery",
     "resolved": {},
     "retry": "2026-12-21"
+  },
+  "discovery:search:Shane Gillis": {
+    "label": "Apple Music discovery",
+    "resolved": {},
+    "retry": "2026-12-24"
   },
   "discovery:search:Shane Torres": {
     "label": "Apple Music discovery",
@@ -2450,7 +2546,7 @@
   },
   "https://burnthisrecords.bandcamp.com/album/disney-single": {
     "label": "Burn This Records",
-    "retry": "2026-12-22"
+    "retry": "2026-12-26"
   },
   "https://burnthisrecords.bandcamp.com/album/hot-dog-hands": {
     "album": {
@@ -2934,7 +3030,7 @@
   },
   "https://jonglaser.bandcamp.com/album/jon-glaser-s-soothing-meditations-for-the-solitary-dog": {
     "label": "PGF Records",
-    "retry": "2026-12-22"
+    "retry": "2026-12-26"
   },
   "https://jonozalay.bandcamp.com/album/beat-life-to-death": {
     "album": {
@@ -3097,23 +3193,23 @@
   },
   "https://standuprecords.com/products/richard-pryor-craps-after-hours-double-opaque-olive-vinyl": {
     "label": "Stand Up! Records",
-    "retry": "2026-12-22"
+    "retry": "2026-12-26"
   },
   "https://standuprecords.com/products/richard-pryor-double-vinyl-yellow-with-black-splatter": {
     "label": "Stand Up! Records",
-    "retry": "2026-12-22"
+    "retry": "2026-12-26"
   },
   "https://standuprecords.com/products/richard-pryor-live-at-the-comedy-store-1973-double-clear-with-smoke-swirl-vinyl": {
     "label": "Stand Up! Records",
-    "retry": "2026-12-22"
+    "retry": "2026-12-26"
   },
   "https://standuprecords.com/products/sam-miller-round-trip-clear-vinyl": {
     "label": "Stand Up! Records",
-    "retry": "2026-12-22"
+    "retry": "2026-12-26"
   },
   "https://standuprecords.com/products/tony-camin-a-ass-pocket-of-whimsy-download": {
     "label": "Stand Up! Records",
-    "retry": "2026-12-22"
+    "retry": "2026-12-26"
   },
   "https://themandalman.bandcamp.com/album/-": {
     "album": {
@@ -3275,11 +3371,11 @@
   },
   "https://www.monkeybarrelrecords.com/product-page/ari-eldjárn-eagle-fire-iron-frosted-clear-vinyl-lp": {
     "label": "Monkey Barrel Records",
-    "retry": "2026-12-22"
+    "retry": "2026-12-26"
   },
   "https://www.monkeybarrelrecords.com/product-page/john-kearns-double-take-fade-away-transparent-yellow-vinyl-lp": {
     "label": "Monkey Barrel Records",
-    "retry": "2026-12-22"
+    "retry": "2026-12-26"
   },
   "https://www.monkeybarrelrecords.com/product-page/john-luke-roberts-it-is-better-brick-red-vinyl-lp": {
     "label": "Monkey Barrel Records",
