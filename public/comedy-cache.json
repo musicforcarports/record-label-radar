@@ -387,7 +387,7 @@
   "discovery:search:Arj Barker": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-21"
+    "retry": "2026-12-24"
   },
   "discovery:search:Atsuko Okatsuka": {
     "label": "Apple Music discovery",
@@ -447,7 +447,7 @@
   "discovery:search:Callum O'Neil": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-21"
+    "retry": "2026-12-24"
   },
   "discovery:search:Cameron Esposito": {
     "label": "Apple Music discovery",
@@ -482,7 +482,7 @@
   "discovery:search:Comedy Dynamics": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-22"
+    "retry": "2026-12-23"
   },
   "discovery:search:Comedy Records": {
     "label": "Apple Music discovery",
@@ -517,7 +517,7 @@
         "title": "D.L. Hughley — Laughing With A Legend: DL Hughley in conversation with Septimius The Great"
       }
     },
-    "retry": "2026-12-21"
+    "retry": "2026-12-24"
   },
   "discovery:search:Dan Cummins": {
     "label": "Apple Music discovery",
@@ -537,7 +537,7 @@
   "discovery:search:Daniel Woodrow": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-21"
+    "retry": "2026-12-24"
   },
   "discovery:search:Dave Attell": {
     "label": "Apple Music discovery",
@@ -597,7 +597,7 @@
   "discovery:search:Drew Lynch": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-21"
+    "retry": "2026-12-24"
   },
   "discovery:search:Drew Michael": {
     "label": "Apple Music discovery",
@@ -647,7 +647,7 @@
   "discovery:search:Emo Philips": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-21"
+    "retry": "2026-12-24"
   },
   "discovery:search:Erin Maguire": {
     "label": "Apple Music discovery",
@@ -852,7 +852,7 @@
   "discovery:search:Jena Friedman": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-21"
+    "retry": "2026-12-24"
   },
   "discovery:search:Jessica Kirson": {
     "label": "Apple Music discovery",
@@ -867,7 +867,7 @@
   "discovery:search:Jim Jefferies": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-21"
+    "retry": "2026-12-24"
   },
   "discovery:search:Jim Norton": {
     "label": "Apple Music discovery",
@@ -962,7 +962,7 @@
   "discovery:search:Kate Davis": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-21"
+    "retry": "2026-12-24"
   },
   "discovery:search:Katt Williams": {
     "label": "Apple Music discovery",
@@ -1261,7 +1261,7 @@
   "discovery:search:Robert Hawkins": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-21"
+    "retry": "2026-12-24"
   },
   "discovery:search:Robert Schimmel": {
     "label": "Apple Music discovery",
@@ -1316,7 +1316,7 @@
   "discovery:search:Sammy Obeid": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-21"
+    "retry": "2026-12-24"
   },
   "discovery:search:Sarah Millican": {
     "label": "Apple Music discovery",
@@ -1366,7 +1366,7 @@
   "discovery:search:Sophia Johnson": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-21"
+    "retry": "2026-12-24"
   },
   "discovery:search:Sophie Hughes": {
     "label": "Apple Music discovery",
@@ -1474,7 +1474,7 @@
         "title": "Leanne Morgan — Unspeakable Things (A Netflix Comedy Special)"
       }
     },
-    "retry": "2026-12-22"
+    "retry": "2026-12-23"
   },
   "discovery:search:stand up comedy": {
     "label": "Apple Music discovery",
@@ -1498,12 +1498,12 @@
         "title": "Paula Poundstone — I Heart Jokes: Paula Tells Them in Boston"
       }
     },
-    "retry": "2026-12-22"
+    "retry": "2026-12-23"
   },
   "discovery:search:standup comedy": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-22"
+    "retry": "2026-12-23"
   },
   "https://800pgr.lnk.to/Bandwidth": {
     "label": "800 Pound Gorilla",
