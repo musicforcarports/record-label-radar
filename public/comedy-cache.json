@@ -83,6 +83,15 @@
         "summary": "Tom Segura — Teacher (A Netflix Comedy Special) • iTunes Comedy Chart • Released August 12, 2026",
         "title": "Tom Segura — Teacher (A Netflix Comedy Special)"
       },
+      "6ce93d809ec759f1fdcca38b89d269ecb405dd0bb7f773b638f5471b16c12b00": {
+        "group": "comedy",
+        "id": "6ce93d809ec759f1fdcca38b89d269ecb405dd0bb7f773b638f5471b16c12b00",
+        "label": "iTunes Comedy Chart",
+        "link": "https://music.apple.com/us/album/is-that-your-dad/6836507587",
+        "published": "2026-12-11T00:00:00+00:00",
+        "summary": "Dustin Nickerson — Is That Your Dad?! • iTunes Comedy Chart • Released December 11, 2026",
+        "title": "Dustin Nickerson — Is That Your Dad?!"
+      },
       "6efddfaaef97772cea5b5d44363d9b5d5cb4893804aed2d75c5a4f23b71558fb": {
         "group": "comedy",
         "id": "6efddfaaef97772cea5b5d44363d9b5d5cb4893804aed2d75c5a4f23b71558fb",
@@ -173,6 +182,15 @@
         "summary": "Leanne Morgan — Unspeakable Things (A Netflix Comedy Special) • iTunes Comedy Chart • Released August 10, 2026",
         "title": "Leanne Morgan — Unspeakable Things (A Netflix Comedy Special)"
       },
+      "dc4fe25befa04724bcaea5a1b5c6ef119dee135d19c030b0e0414883cc3dce2d": {
+        "group": "comedy",
+        "id": "dc4fe25befa04724bcaea5a1b5c6ef119dee135d19c030b0e0414883cc3dce2d",
+        "label": "iTunes Comedy Chart",
+        "link": "https://music.apple.com/us/album/no-hard-feelings/6820202505",
+        "published": "2026-10-30T00:00:00+00:00",
+        "summary": "Gary Owen — No Hard Feelings • iTunes Comedy Chart • Released October 30, 2026",
+        "title": "Gary Owen — No Hard Feelings"
+      },
       "deb58d36e5874f0a28c13520c04dde27dc71fce32560fd65c63954e65bfb958c": {
         "group": "comedy",
         "id": "deb58d36e5874f0a28c13520c04dde27dc71fce32560fd65c63954e65bfb958c",
@@ -192,7 +210,7 @@
         "title": "Ryan Sickler — Live & Alive"
       }
     },
-    "retry": "2026-12-23"
+    "retry": "2026-12-24"
   },
   "discovery:match:arjbarkerthemindfield": {
     "label": "Blonde Medicine",
@@ -357,7 +375,7 @@
   "discovery:search:Ali Siddiq": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-21"
+    "retry": "2026-12-25"
   },
   "discovery:search:Ali Wong": {
     "label": "Apple Music discovery",
@@ -377,7 +395,7 @@
   "discovery:search:Aparna Nancherla": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-21"
+    "retry": "2026-12-25"
   },
   "discovery:search:Ardal O'Hanlon": {
     "label": "Apple Music discovery",
@@ -407,7 +425,7 @@
   "discovery:search:Beth Stelling": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-21"
+    "retry": "2026-12-25"
   },
   "discovery:search:Bill Burr": {
     "label": "Apple Music discovery",
@@ -417,7 +435,7 @@
   "discovery:search:Blonde Medicine": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-22"
+    "retry": "2026-12-24"
   },
   "discovery:search:Bob Newhart": {
     "label": "Apple Music discovery",
@@ -437,7 +455,7 @@
   "discovery:search:Brian Simpson": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-21"
+    "retry": "2026-12-25"
   },
   "discovery:search:Burn This Records": {
     "label": "Apple Music discovery",
@@ -527,7 +545,7 @@
   "discovery:search:Dan Soder": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-21"
+    "retry": "2026-12-25"
   },
   "discovery:search:Dana Gould": {
     "label": "Apple Music discovery",
@@ -677,12 +695,12 @@
   "discovery:search:Fern Brady": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-21"
+    "retry": "2026-12-25"
   },
   "discovery:search:Fortune Feimster": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-21"
+    "retry": "2026-12-25"
   },
   "discovery:search:Gabriel Iglesias": {
     "label": "Apple Music discovery",
@@ -787,7 +805,7 @@
   "discovery:search:James Acaster": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-21"
+    "retry": "2026-12-25"
   },
   "discovery:search:James Adomian": {
     "label": "Apple Music discovery",
@@ -1152,7 +1170,7 @@
   "discovery:search:Nish Kumar": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-21"
+    "retry": "2026-12-25"
   },
   "discovery:search:Norm MacDonald": {
     "label": "Apple Music discovery",
@@ -1216,7 +1234,7 @@
   "discovery:search:Punchline Records": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-22"
+    "retry": "2026-12-24"
   },
   "discovery:search:Raanan Hershberg": {
     "label": "Apple Music discovery",
@@ -1231,7 +1249,7 @@
   "discovery:search:Real Good Comedy Records": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-22"
+    "retry": "2026-12-24"
   },
   "discovery:search:Reid Clark": {
     "label": "Apple Music discovery",
@@ -1341,7 +1359,7 @@
   "discovery:search:Shane Torres": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-21"
+    "retry": "2026-12-25"
   },
   "discovery:search:Shaun Murphy": {
     "label": "Apple Music discovery",
@@ -1386,12 +1404,12 @@
   "discovery:search:Stewart Lee": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-21"
+    "retry": "2026-12-25"
   },
   "discovery:search:Taylor Tomlinson": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-21"
+    "retry": "2026-12-25"
   },
   "discovery:search:Taylor Williamson": {
     "label": "Apple Music discovery",
@@ -1441,7 +1459,7 @@
   "discovery:search:aspecialthing records": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-22"
+    "retry": "2026-12-24"
   },
   "discovery:search:comedy special": {
     "label": "Apple Music discovery",
@@ -2811,15 +2829,15 @@
   },
   "https://ffm.to/009mjn7": {
     "label": "Real Good Comedy Records",
-    "retry": "2026-12-23"
+    "retry": "2026-12-27"
   },
   "https://ffm.to/4v2x2ge": {
     "label": "Real Good Comedy Records",
-    "retry": "2026-12-23"
+    "retry": "2026-12-27"
   },
   "https://ffm.to/omkrzza": {
     "label": "Real Good Comedy Records",
-    "retry": "2026-12-23"
+    "retry": "2026-12-27"
   },
   "https://gianmarcosoresi.bandcamp.com/album/he-dont-miss-a-full-hour-of-crowd-work": {
     "album": {
@@ -3283,127 +3301,127 @@
   },
   "https://vyd.co/AdrenalineAndCortisol": {
     "label": "Counterfeit Sounds",
-    "retry": "2026-12-23"
+    "retry": "2026-12-27"
   },
   "https://vyd.co/AdultSports": {
     "label": "Counterfeit Sounds",
-    "retry": "2026-12-23"
+    "retry": "2026-12-27"
   },
   "https://vyd.co/AloneRanger": {
     "label": "Counterfeit Sounds",
-    "retry": "2026-12-23"
+    "retry": "2026-12-27"
   },
   "https://vyd.co/BrentButtEasilyDistracted": {
     "label": "Counterfeit Sounds",
-    "retry": "2026-12-23"
+    "retry": "2026-12-27"
   },
   "https://vyd.co/Chowderhead": {
     "label": "Counterfeit Sounds",
-    "retry": "2026-12-23"
+    "retry": "2026-12-27"
   },
   "https://vyd.co/ClassicStandupComedian": {
     "label": "Counterfeit Sounds",
-    "retry": "2026-12-23"
+    "retry": "2026-12-27"
   },
   "https://vyd.co/CounterfeitSoundsFirst": {
     "label": "Counterfeit Sounds",
-    "retry": "2026-12-23"
+    "retry": "2026-12-27"
   },
   "https://vyd.co/CounterfeitSoundsGood": {
     "label": "Counterfeit Sounds",
-    "retry": "2026-12-23"
+    "retry": "2026-12-27"
   },
   "https://vyd.co/CounterfeitSoundsLegit": {
     "label": "Counterfeit Sounds",
-    "retry": "2026-12-23"
+    "retry": "2026-12-27"
   },
   "https://vyd.co/CounterfeitSoundsPlausible": {
     "label": "Counterfeit Sounds",
-    "retry": "2026-12-23"
+    "retry": "2026-12-27"
   },
   "https://vyd.co/CounterfeitSoundsRight": {
     "label": "Counterfeit Sounds",
-    "retry": "2026-12-23"
+    "retry": "2026-12-27"
   },
   "https://vyd.co/DelicateDelinquent": {
     "label": "Counterfeit Sounds",
-    "retry": "2026-12-23"
+    "retry": "2026-12-27"
   },
   "https://vyd.co/FreezerBaby": {
     "label": "Counterfeit Sounds",
-    "retry": "2026-12-23"
+    "retry": "2026-12-27"
   },
   "https://vyd.co/FullOnCanadianMeltdown": {
     "label": "Counterfeit Sounds",
-    "retry": "2026-12-23"
+    "retry": "2026-12-27"
   },
   "https://vyd.co/GamsBoy": {
     "label": "Counterfeit Sounds",
-    "retry": "2026-12-23"
+    "retry": "2026-12-27"
   },
   "https://vyd.co/GrownUpLady": {
     "label": "Counterfeit Sounds",
-    "retry": "2026-12-23"
+    "retry": "2026-12-27"
   },
   "https://vyd.co/HonourableIntentions": {
     "label": "Counterfeit Sounds",
-    "retry": "2026-12-23"
+    "retry": "2026-12-27"
   },
   "https://vyd.co/HowieMandelDoesAShow": {
     "label": "Counterfeit Sounds",
-    "retry": "2026-12-23"
+    "retry": "2026-12-27"
   },
   "https://vyd.co/ICantDoIt": {
     "label": "Counterfeit Sounds",
-    "retry": "2026-12-23"
+    "retry": "2026-12-27"
   },
   "https://vyd.co/ImNervous": {
     "label": "Counterfeit Sounds",
-    "retry": "2026-12-23"
+    "retry": "2026-12-27"
   },
   "https://vyd.co/ManOfScience": {
     "label": "Counterfeit Sounds",
-    "retry": "2026-12-23"
+    "retry": "2026-12-27"
   },
   "https://vyd.co/NoRefunds": {
     "label": "Counterfeit Sounds",
-    "retry": "2026-12-23"
+    "retry": "2026-12-27"
   },
   "https://vyd.co/NotTheCoolestGuy": {
     "label": "Counterfeit Sounds",
-    "retry": "2026-12-23"
+    "retry": "2026-12-27"
   },
   "https://vyd.co/Nubian30": {
     "label": "Counterfeit Sounds",
-    "retry": "2026-12-23"
+    "retry": "2026-12-27"
   },
   "https://vyd.co/Sidelined": {
     "label": "Counterfeit Sounds",
-    "retry": "2026-12-23"
+    "retry": "2026-12-27"
   },
   "https://vyd.co/SoftBugEgoJazz": {
     "label": "Counterfeit Sounds",
-    "retry": "2026-12-23"
+    "retry": "2026-12-27"
   },
   "https://vyd.co/StandUpForCanada": {
     "label": "Counterfeit Sounds",
-    "retry": "2026-12-23"
+    "retry": "2026-12-27"
   },
   "https://vyd.co/StandUpForCanadaVol2": {
     "label": "Counterfeit Sounds",
-    "retry": "2026-12-23"
+    "retry": "2026-12-27"
   },
   "https://vyd.co/TheDyingBoy": {
     "label": "Counterfeit Sounds",
-    "retry": "2026-12-23"
+    "retry": "2026-12-27"
   },
   "https://vyd.co/TrophyWife": {
     "label": "Counterfeit Sounds",
-    "retry": "2026-12-23"
+    "retry": "2026-12-27"
   },
   "https://vyd.co/WhosLivingBetterThanUs": {
     "label": "Counterfeit Sounds",
-    "retry": "2026-12-23"
+    "retry": "2026-12-27"
   },
   "https://www.monkeybarrelrecords.com/product-page/amy-matthews-commute-with-the-foxes": {
     "label": "Monkey Barrel Records",
@@ -3492,19 +3510,6 @@
       "title": "Reid Pegram — Thick Moranis"
     },
     "label": "Burn This Records",
-    "retry": "9999-12-31"
-  },
-  "seed:https://music.apple.com/us/album/at-carolines-nyc/6774734686": {
-    "album": {
-      "group": "comedy",
-      "id": "cb17df3c02e588d2b520876ba67964dc8aeed3d3c37e2f5171c4a1c8254f4cba",
-      "label": "Comedy Dynamics",
-      "link": "https://music.apple.com/us/album/at-carolines-nyc/6774734686",
-      "published": "2026-06-26T00:00:00+00:00",
-      "summary": "Bob the Drag Queen — At Caroline's NYC • Comedy Dynamics • Released June 26, 2026",
-      "title": "Bob the Drag Queen — At Caroline's NYC"
-    },
-    "label": "Comedy Dynamics",
     "retry": "9999-12-31"
   },
   "seed:https://music.apple.com/us/album/bad-mom/6780573297?i=6780573378": {
