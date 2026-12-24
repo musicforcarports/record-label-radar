@@ -380,17 +380,17 @@
   "discovery:search:Ali Wong": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-22"
+    "retry": "2026-12-26"
   },
   "discovery:search:Andrew Daly": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-22"
+    "retry": "2026-12-26"
   },
   "discovery:search:Anthony Jeselnik": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-22"
+    "retry": "2026-12-26"
   },
   "discovery:search:Aparna Nancherla": {
     "label": "Apple Music discovery",
@@ -415,12 +415,12 @@
   "discovery:search:BSeenMedia": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-23"
+    "retry": "2026-12-25"
   },
   "discovery:search:Baron Vaughn": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-22"
+    "retry": "2026-12-26"
   },
   "discovery:search:Beth Stelling": {
     "label": "Apple Music discovery",
@@ -515,7 +515,7 @@
   "discovery:search:Counterfeit Sounds": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-23"
+    "retry": "2026-12-25"
   },
   "discovery:search:Courtney Gilmour": {
     "label": "Apple Music discovery",
@@ -580,7 +580,7 @@
   "discovery:search:David Cross": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-22"
+    "retry": "2026-12-26"
   },
   "discovery:search:David Dyer": {
     "label": "Apple Music discovery",
@@ -605,7 +605,7 @@
   "discovery:search:Don't Tell Comedy Presents": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-23"
+    "retry": "2026-12-25"
   },
   "discovery:search:Doug Stanhope": {
     "label": "Apple Music discovery",
@@ -680,7 +680,7 @@
         "title": "Erin Maguire — Party Clown"
       }
     },
-    "retry": "2026-12-22"
+    "retry": "2026-12-26"
   },
   "discovery:search:Eugene Mirman": {
     "label": "Apple Music discovery",
@@ -690,7 +690,7 @@
   "discovery:search:Feraz Ozel": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-22"
+    "retry": "2026-12-26"
   },
   "discovery:search:Fern Brady": {
     "label": "Apple Music discovery",
@@ -770,7 +770,7 @@
   "discovery:search:Howl & Roar Records": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-23"
+    "retry": "2026-12-25"
   },
   "discovery:search:Ian Bagg": {
     "label": "Apple Music discovery",
@@ -815,7 +815,7 @@
   "discovery:search:Janeane Garofalo": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-22"
+    "retry": "2026-12-26"
   },
   "discovery:search:Janelle James": {
     "label": "Apple Music discovery",
@@ -965,7 +965,7 @@
   "discovery:search:Judy Gold": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-22"
+    "retry": "2026-12-26"
   },
   "discovery:search:Just for Laughs Live Sessions": {
     "label": "Apple Music discovery",
@@ -975,7 +975,7 @@
   "discovery:search:Karen Morgan": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-22"
+    "retry": "2026-12-26"
   },
   "discovery:search:Kate Davis": {
     "label": "Apple Music discovery",
@@ -1035,7 +1035,7 @@
   "discovery:search:Lewis Black": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-22"
+    "retry": "2026-12-26"
   },
   "discovery:search:Liam Withnail": {
     "label": "Apple Music discovery",
@@ -1060,7 +1060,7 @@
   "discovery:search:Marc Maron": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-22"
+    "retry": "2026-12-26"
   },
   "discovery:search:Margaret Cho": {
     "label": "Apple Music discovery",
