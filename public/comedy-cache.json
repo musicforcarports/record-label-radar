@@ -430,7 +430,7 @@
   "discovery:search:Bill Burr": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-22"
+    "retry": "2026-12-26"
   },
   "discovery:search:Blonde Medicine": {
     "label": "Apple Music discovery",
@@ -440,17 +440,17 @@
   "discovery:search:Bob Newhart": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-22"
+    "retry": "2026-12-26"
   },
   "discovery:search:Brian Posehn": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-22"
+    "retry": "2026-12-26"
   },
   "discovery:search:Brian Regan": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-22"
+    "retry": "2026-12-26"
   },
   "discovery:search:Brian Simpson": {
     "label": "Apple Music discovery",
@@ -475,7 +475,7 @@
   "discovery:search:Chad Daniels": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-22"
+    "retry": "2026-12-26"
   },
   "discovery:search:Chris Fleming": {
     "label": "Apple Music discovery",
@@ -490,7 +490,7 @@
   "discovery:search:Chris Rock": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-22"
+    "retry": "2026-12-26"
   },
   "discovery:search:Comedy Central Records": {
     "label": "Apple Music discovery",
@@ -500,7 +500,7 @@
   "discovery:search:Comedy Dynamics": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-24"
+    "retry": "2026-12-25"
   },
   "discovery:search:Comedy Records": {
     "label": "Apple Music discovery",
@@ -520,7 +520,7 @@
   "discovery:search:Courtney Gilmour": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-22"
+    "retry": "2026-12-26"
   },
   "discovery:search:D.L. Hughley": {
     "label": "Apple Music discovery",
@@ -540,7 +540,7 @@
   "discovery:search:Dan Cummins": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-22"
+    "retry": "2026-12-26"
   },
   "discovery:search:Dan Soder": {
     "label": "Apple Music discovery",
@@ -550,7 +550,7 @@
   "discovery:search:Dana Gould": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-22"
+    "retry": "2026-12-26"
   },
   "discovery:search:Daniel Woodrow": {
     "label": "Apple Music discovery",
@@ -560,7 +560,7 @@
   "discovery:search:Dave Attell": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-22"
+    "retry": "2026-12-26"
   },
   "discovery:search:Dave Chappelle": {
     "label": "Apple Music discovery",
@@ -575,7 +575,7 @@
   "discovery:search:Dave MacLean": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-22"
+    "retry": "2026-12-26"
   },
   "discovery:search:David Cross": {
     "label": "Apple Music discovery",
@@ -585,7 +585,7 @@
   "discovery:search:David Dyer": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-22"
+    "retry": "2026-12-26"
   },
   "discovery:search:Demetri Martin": {
     "label": "Apple Music discovery",
@@ -1492,7 +1492,7 @@
         "title": "Leanne Morgan — Unspeakable Things (A Netflix Comedy Special)"
       }
     },
-    "retry": "2026-12-24"
+    "retry": "2026-12-25"
   },
   "discovery:search:stand up comedy": {
     "label": "Apple Music discovery",
@@ -1516,12 +1516,12 @@
         "title": "Paula Poundstone — I Heart Jokes: Paula Tells Them in Boston"
       }
     },
-    "retry": "2026-12-24"
+    "retry": "2026-12-25"
   },
   "discovery:search:standup comedy": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-24"
+    "retry": "2026-12-25"
   },
   "https://800pgr.lnk.to/Bandwidth": {
     "label": "800 Pound Gorilla",
