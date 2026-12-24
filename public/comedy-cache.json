@@ -210,12 +210,12 @@
         "title": "Ryan Sickler — Live & Alive"
       }
     },
-    "retry": "2026-12-24"
+    "retry": "2026-12-25"
   },
   "discovery:match:arjbarkerthemindfield": {
     "label": "Blonde Medicine",
     "resolved": {},
-    "retry": "2026-12-24"
+    "retry": "2026-12-27"
   },
   "discovery:match:danjamescommunityservice": {
     "label": "Howl & Roar Records",
@@ -225,7 +225,7 @@
   "discovery:match:dereksheenunrelatable": {
     "label": "Blonde Medicine",
     "resolved": {},
-    "retry": "2026-12-24"
+    "retry": "2026-12-27"
   },
   "discovery:match:dustinnickersonisthatyourdad": {
     "label": "Blonde Medicine",
@@ -235,7 +235,7 @@
   "discovery:match:gianmarcosoresihedontmissafullhourofcrowdwork": {
     "label": "Blonde Medicine",
     "resolved": {},
-    "retry": "2026-12-24"
+    "retry": "2026-12-27"
   },
   "discovery:match:goodcopradcopsquintyourears": {
     "label": "Burn This Records",
@@ -300,12 +300,12 @@
   "discovery:match:melstephenssparkles": {
     "label": "Aspecialthing Records",
     "resolved": {},
-    "retry": "2026-12-24"
+    "retry": "2026-12-27"
   },
   "discovery:match:natogreenthedarkesthour": {
     "label": "Blonde Medicine",
     "resolved": {},
-    "retry": "2026-12-24"
+    "retry": "2026-12-27"
   },
   "discovery:match:reidpegramthickmoranis": {
     "label": "Burn This Records",
@@ -355,7 +355,7 @@
   "discovery:match:vanessagonzalezmamona": {
     "label": "Aspecialthing Records",
     "resolved": {},
-    "retry": "2026-12-24"
+    "retry": "2026-12-27"
   },
   "discovery:search:800 Pound Gorilla Records": {
     "label": "Apple Music discovery",
@@ -370,7 +370,7 @@
   "discovery:search:Aisha Tyler": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-22"
+    "retry": "2026-12-26"
   },
   "discovery:search:Ali Siddiq": {
     "label": "Apple Music discovery",
@@ -460,7 +460,7 @@
   "discovery:search:Burn This Records": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-23"
+    "retry": "2026-12-25"
   },
   "discovery:search:Callum O'Neil": {
     "label": "Apple Music discovery",
@@ -480,12 +480,12 @@
   "discovery:search:Chris Fleming": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-22"
+    "retry": "2026-12-26"
   },
   "discovery:search:Chris Gethard": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-22"
+    "retry": "2026-12-26"
   },
   "discovery:search:Chris Rock": {
     "label": "Apple Music discovery",
@@ -785,7 +785,7 @@
   "discovery:search:JFL Originals": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-23"
+    "retry": "2026-12-25"
   },
   "discovery:search:Jackie Fabulous": {
     "label": "Apple Music discovery",
@@ -840,7 +840,7 @@
   "discovery:search:Jeff Arcuri": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-22"
+    "retry": "2026-12-26"
   },
   "discovery:search:Jeff Dunham": {
     "label": "Apple Music discovery",
@@ -910,7 +910,7 @@
   "discovery:search:Joe DeRosa": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-22"
+    "retry": "2026-12-26"
   },
   "discovery:search:Joe List": {
     "label": "Apple Music discovery",
@@ -935,7 +935,7 @@
   "discovery:search:Joe Zimmerman": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-22"
+    "retry": "2026-12-26"
   },
   "discovery:search:John Mulaney": {
     "label": "Apple Music discovery",
@@ -960,7 +960,7 @@
   "discovery:search:Josh Johnson": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-22"
+    "retry": "2026-12-26"
   },
   "discovery:search:Judy Gold": {
     "label": "Apple Music discovery",
@@ -970,7 +970,7 @@
   "discovery:search:Just for Laughs Live Sessions": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-23"
+    "retry": "2026-12-25"
   },
   "discovery:search:Karen Morgan": {
     "label": "Apple Music discovery",
@@ -1025,7 +1025,7 @@
         "title": "Leanne Morgan — Unspeakable Things (A Netflix Comedy Special)"
       }
     },
-    "retry": "2026-12-22"
+    "retry": "2026-12-26"
   },
   "discovery:search:Lenny Bruce": {
     "label": "Apple Music discovery",
@@ -1090,7 +1090,7 @@
   "discovery:search:Michelle Buteau": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-22"
+    "retry": "2026-12-26"
   },
   "discovery:search:Michelle Wolf": {
     "label": "Apple Music discovery",
@@ -1105,12 +1105,12 @@
   "discovery:search:Mike Lawrence": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-22"
+    "retry": "2026-12-26"
   },
   "discovery:search:Mike Vecchione": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-22"
+    "retry": "2026-12-26"
   },
   "discovery:search:Mitch Hedberg": {
     "label": "Apple Music discovery",
@@ -1160,7 +1160,7 @@
   "discovery:search:Netflix Is A Joke": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-23"
+    "retry": "2026-12-25"
   },
   "discovery:search:Nikki Glaser": {
     "label": "Apple Music discovery",
@@ -1289,7 +1289,7 @@
   "discovery:search:Robert Smigel": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-22"
+    "retry": "2026-12-26"
   },
   "discovery:search:Ron Funches": {
     "label": "Apple Music discovery",
@@ -1525,7 +1525,7 @@
   },
   "https://800pgr.lnk.to/Bandwidth": {
     "label": "800 Pound Gorilla",
-    "retry": "2026-12-24"
+    "retry": "2026-12-28"
   },
   "https://800pgr.lnk.to/BestofGallagher": {
     "ids": [
@@ -2022,7 +2022,7 @@
   },
   "https://800pgr.lnk.to/TragedyPlusTime": {
     "label": "800 Pound Gorilla",
-    "retry": "2026-12-24"
+    "retry": "2026-12-28"
   },
   "https://800pgr.lnk.to/UglyBaby": {
     "ids": [
@@ -3235,19 +3235,19 @@
   },
   "https://standuprecords.com/products/dana-gould-funhouse-8-track": {
     "label": "Stand Up! Records",
-    "retry": "2026-12-24"
+    "retry": "2026-12-28"
   },
   "https://standuprecords.com/products/dick-davy-presenting-dick-davy-blue-vinyl": {
     "label": "Stand Up! Records",
-    "retry": "2026-12-24"
+    "retry": "2026-12-28"
   },
   "https://standuprecords.com/products/jay-chanoine-chanoinigans-download": {
     "label": "Stand Up! Records",
-    "retry": "2026-12-24"
+    "retry": "2026-12-28"
   },
   "https://standuprecords.com/products/jimmy-shubert-clown-shoes-download": {
     "label": "Stand Up! Records",
-    "retry": "2026-12-24"
+    "retry": "2026-12-28"
   },
   "https://standuprecords.com/products/richard-pryor-craps-after-hours-double-opaque-olive-vinyl": {
     "label": "Stand Up! Records",
@@ -3425,7 +3425,7 @@
   },
   "https://www.monkeybarrelrecords.com/product-page/amy-matthews-commute-with-the-foxes": {
     "label": "Monkey Barrel Records",
-    "retry": "2026-12-24"
+    "retry": "2026-12-28"
   },
   "https://www.monkeybarrelrecords.com/product-page/ari-eldjárn-eagle-fire-iron-frosted-clear-vinyl-lp": {
     "label": "Monkey Barrel Records",
@@ -3437,15 +3437,15 @@
   },
   "https://www.monkeybarrelrecords.com/product-page/john-luke-roberts-it-is-better-brick-red-vinyl-lp": {
     "label": "Monkey Barrel Records",
-    "retry": "2026-12-24"
+    "retry": "2026-12-28"
   },
   "https://www.monkeybarrelrecords.com/product-page/olga-koch-if-then-gatefold-pink-vinyl-lp": {
     "label": "Monkey Barrel Records",
-    "retry": "2026-12-24"
+    "retry": "2026-12-28"
   },
   "https://www.monkeybarrelrecords.com/product-page/vittorio-angelone-translations-heavyweight-black-vinyl": {
     "label": "Monkey Barrel Records",
-    "retry": "2026-12-24"
+    "retry": "2026-12-28"
   },
   "https://wyattcenac.bandcamp.com/album/lofi-brooklyn": {
     "album": {
