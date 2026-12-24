@@ -505,7 +505,7 @@
   "discovery:search:Comedy Records": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-24"
+    "retry": "2026-12-25"
   },
   "discovery:search:Connor Burns": {
     "label": "Apple Music discovery",
@@ -590,17 +590,17 @@
   "discovery:search:Demetri Martin": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-22"
+    "retry": "2026-12-26"
   },
   "discovery:search:Deon Cole": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-22"
+    "retry": "2026-12-26"
   },
   "discovery:search:Don Rickles": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-22"
+    "retry": "2026-12-26"
   },
   "discovery:search:Don't Tell Comedy Presents": {
     "label": "Apple Music discovery",
@@ -635,32 +635,32 @@
   "discovery:search:Eddie Izzard": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-22"
+    "retry": "2026-12-26"
   },
   "discovery:search:Eddie Murphy": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-23"
+    "retry": "2026-12-26"
   },
   "discovery:search:Eddie Pepitone": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-23"
+    "retry": "2026-12-26"
   },
   "discovery:search:Eliza Skinner": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-23"
+    "retry": "2026-12-26"
   },
   "discovery:search:Emily Heller": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-23"
+    "retry": "2026-12-26"
   },
   "discovery:search:Emma Arnold": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-23"
+    "retry": "2026-12-26"
   },
   "discovery:search:Emo Philips": {
     "label": "Apple Music discovery",
@@ -685,7 +685,7 @@
   "discovery:search:Eugene Mirman": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-23"
+    "retry": "2026-12-26"
   },
   "discovery:search:Feraz Ozel": {
     "label": "Apple Music discovery",
@@ -715,7 +715,7 @@
   "discovery:search:Gary Gulman": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-23"
+    "retry": "2026-12-26"
   },
   "discovery:search:Gary Owen": {
     "label": "Apple Music discovery",
@@ -730,7 +730,7 @@
   "discovery:search:George Carlin": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-23"
+    "retry": "2026-12-26"
   },
   "discovery:search:Gianmarco Soresi": {
     "label": "Apple Music discovery",
@@ -740,7 +740,7 @@
   "discovery:search:Goat Song Records": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-24"
+    "retry": "2026-12-25"
   },
   "discovery:search:Greg Giraldo": {
     "label": "Apple Music discovery",
@@ -765,7 +765,7 @@
   "discovery:search:Helium Comedy Records": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-24"
+    "retry": "2026-12-25"
   },
   "discovery:search:Howl & Roar Records": {
     "label": "Apple Music discovery",
@@ -1259,7 +1259,7 @@
   "discovery:search:Rhizome Comedy": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-24"
+    "retry": "2026-12-25"
   },
   "discovery:search:Richard Pryor": {
     "label": "Apple Music discovery",
