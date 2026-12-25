@@ -527,7 +527,7 @@
   "discovery:search:Comedy Dynamics": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-25"
+    "retry": "2026-12-26"
   },
   "discovery:search:Comedy Records": {
     "label": "Apple Music discovery",
@@ -1112,7 +1112,7 @@
   "discovery:search:Michelle Biloon": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-23"
+    "retry": "2026-12-27"
   },
   "discovery:search:Michelle Buteau": {
     "label": "Apple Music discovery",
@@ -1127,7 +1127,7 @@
   "discovery:search:Mike Birbiglia": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-23"
+    "retry": "2026-12-27"
   },
   "discovery:search:Mike Lawrence": {
     "label": "Apple Music discovery",
@@ -1142,7 +1142,7 @@
   "discovery:search:Mitch Hedberg": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-23"
+    "retry": "2026-12-27"
   },
   "discovery:search:Moses Storm": {
     "label": "Apple Music discovery",
@@ -1157,22 +1157,22 @@
   "discovery:search:Ms. Pat": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-23"
+    "retry": "2026-12-27"
   },
   "discovery:search:Myq Kaplan": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-23"
+    "retry": "2026-12-27"
   },
   "discovery:search:Natasha Leggero": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-23"
+    "retry": "2026-12-27"
   },
   "discovery:search:Nate Bargatze": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-23"
+    "retry": "2026-12-27"
   },
   "discovery:search:Neal Brennan": {
     "label": "Apple Music discovery",
@@ -1182,7 +1182,7 @@
   "discovery:search:Neil Hamburger": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-23"
+    "retry": "2026-12-27"
   },
   "discovery:search:Netflix Is A Joke": {
     "label": "Apple Music discovery",
@@ -1192,7 +1192,7 @@
   "discovery:search:Nikki Glaser": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-23"
+    "retry": "2026-12-27"
   },
   "discovery:search:Nish Kumar": {
     "label": "Apple Music discovery",
@@ -1202,7 +1202,7 @@
   "discovery:search:Norm MacDonald": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-23"
+    "retry": "2026-12-27"
   },
   "discovery:search:PGF Records": {
     "label": "Apple Music discovery",
@@ -1212,7 +1212,7 @@
   "discovery:search:Patrice O'Neal": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-23"
+    "retry": "2026-12-27"
   },
   "discovery:search:Patton Oswalt": {
     "label": "Apple Music discovery",
@@ -1222,7 +1222,7 @@
   "discovery:search:Paul F. Tompkins": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-23"
+    "retry": "2026-12-27"
   },
   "discovery:search:Paul Reiser": {
     "label": "Apple Music discovery",
@@ -1519,7 +1519,7 @@
         "title": "Leanne Morgan — Unspeakable Things (A Netflix Comedy Special)"
       }
     },
-    "retry": "2026-12-25"
+    "retry": "2026-12-26"
   },
   "discovery:search:stand up comedy": {
     "label": "Apple Music discovery",
@@ -1543,12 +1543,12 @@
         "title": "Paula Poundstone — I Heart Jokes: Paula Tells Them in Boston"
       }
     },
-    "retry": "2026-12-25"
+    "retry": "2026-12-26"
   },
   "discovery:search:standup comedy": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-25"
+    "retry": "2026-12-26"
   },
   "https://800pgr.lnk.to/Bandwidth": {
     "label": "800 Pound Gorilla",
