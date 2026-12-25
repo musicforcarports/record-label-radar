@@ -47,6 +47,15 @@
         "summary": "Ron Funches — Eat Cookies & Die • iTunes Comedy Chart • Released December 11, 2026",
         "title": "Ron Funches — Eat Cookies & Die"
       },
+      "38069c020732fb70fbc267a5dedab0f131cca28d4d217056d80dde08f14b53da": {
+        "group": "comedy",
+        "id": "38069c020732fb70fbc267a5dedab0f131cca28d4d217056d80dde08f14b53da",
+        "label": "iTunes Comedy Chart",
+        "link": "https://music.apple.com/us/album/prodigal-daughter-a-netflix-comedy-special/6799562332",
+        "published": "2026-08-07T00:00:00+00:00",
+        "summary": "Taylor Tomlinson — Prodigal Daughter (A Netflix Comedy Special) • iTunes Comedy Chart • Released August 07, 2026",
+        "title": "Taylor Tomlinson — Prodigal Daughter (A Netflix Comedy Special)"
+      },
       "3d16688d9113a785bd133ef8b9528f188594a3295853349068da1ccd08d15635": {
         "group": "comedy",
         "id": "3d16688d9113a785bd133ef8b9528f188594a3295853349068da1ccd08d15635",
@@ -83,6 +92,15 @@
         "summary": "Tom Segura — Teacher (A Netflix Comedy Special) • iTunes Comedy Chart • Released August 12, 2026",
         "title": "Tom Segura — Teacher (A Netflix Comedy Special)"
       },
+      "6ab8b9dc46496aac308a57d407c2ab4d163516baee5ac039ebbc54b53f12967f": {
+        "group": "comedy",
+        "id": "6ab8b9dc46496aac308a57d407c2ab4d163516baee5ac039ebbc54b53f12967f",
+        "label": "iTunes Comedy Chart",
+        "link": "https://music.apple.com/us/album/why-arent-you-bigger/6825797959",
+        "published": "2026-11-13T00:00:00+00:00",
+        "summary": "Gareth Reynolds — Why Aren't You Bigger • iTunes Comedy Chart • Released November 13, 2026",
+        "title": "Gareth Reynolds — Why Aren't You Bigger"
+      },
       "6ce93d809ec759f1fdcca38b89d269ecb405dd0bb7f773b638f5471b16c12b00": {
         "group": "comedy",
         "id": "6ce93d809ec759f1fdcca38b89d269ecb405dd0bb7f773b638f5471b16c12b00",
@@ -109,6 +127,15 @@
         "published": "2026-11-09T00:00:00+00:00",
         "summary": "The Joey Goode Show — Greatest Hits • iTunes Comedy Chart • Released November 09, 2026",
         "title": "The Joey Goode Show — Greatest Hits"
+      },
+      "9832217c490ca5b70c480bb98946536f4f9e6f4169fbb7e38761414b1d1432c7": {
+        "group": "comedy",
+        "id": "9832217c490ca5b70c480bb98946536f4f9e6f4169fbb7e38761414b1d1432c7",
+        "label": "iTunes Comedy Chart",
+        "link": "https://music.apple.com/us/album/none-too-pleased/6801572725",
+        "published": "2026-08-28T00:00:00+00:00",
+        "summary": "Mark Normand — None Too Pleased • iTunes Comedy Chart • Released August 28, 2026",
+        "title": "Mark Normand — None Too Pleased"
       },
       "a3c60f921148a061fdeca9bd8ea2d5651c8db1aacd6a3f766fc115d6f44bfc84": {
         "group": "comedy",
@@ -210,7 +237,7 @@
         "title": "Ryan Sickler — Live & Alive"
       }
     },
-    "retry": "2026-12-25"
+    "retry": "2026-12-26"
   },
   "discovery:match:arjbarkerthemindfield": {
     "label": "Blonde Medicine",
@@ -220,7 +247,7 @@
   "discovery:match:danjamescommunityservice": {
     "label": "Howl & Roar Records",
     "resolved": {},
-    "retry": "2026-12-25"
+    "retry": "2026-12-28"
   },
   "discovery:match:dereksheenunrelatable": {
     "label": "Blonde Medicine",
@@ -270,7 +297,7 @@
   "discovery:match:howlandroarrecordsjenexfiles": {
     "label": "Howl & Roar Records",
     "resolved": {},
-    "retry": "2026-12-25"
+    "retry": "2026-12-28"
   },
   "discovery:match:katezasowskigarbageplate": {
     "label": "Aspecialthing Records",
@@ -435,7 +462,7 @@
   "discovery:search:Blonde Medicine": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-24"
+    "retry": "2026-12-26"
   },
   "discovery:search:Bob Newhart": {
     "label": "Apple Music discovery",
@@ -745,7 +772,7 @@
   "discovery:search:Greg Giraldo": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-23"
+    "retry": "2026-12-27"
   },
   "discovery:search:Hannah Gadsby": {
     "label": "Apple Music discovery",
@@ -755,7 +782,7 @@
   "discovery:search:Hannibal Buress": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-23"
+    "retry": "2026-12-27"
   },
   "discovery:search:Hasan Minhaj": {
     "label": "Apple Music discovery",
@@ -780,7 +807,7 @@
   "discovery:search:Ian Edwards": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-23"
+    "retry": "2026-12-27"
   },
   "discovery:search:JFL Originals": {
     "label": "Apple Music discovery",
@@ -790,17 +817,17 @@
   "discovery:search:Jackie Fabulous": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-23"
+    "retry": "2026-12-27"
   },
   "discovery:search:Jackie Kashian": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-23"
+    "retry": "2026-12-27"
   },
   "discovery:search:Jackie Martling": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-23"
+    "retry": "2026-12-27"
   },
   "discovery:search:James Acaster": {
     "label": "Apple Music discovery",
@@ -810,7 +837,7 @@
   "discovery:search:James Adomian": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-23"
+    "retry": "2026-12-27"
   },
   "discovery:search:Janeane Garofalo": {
     "label": "Apple Music discovery",
@@ -855,7 +882,7 @@
         "title": "Jeff Dunham — Jeff Dunham's 250th Red, White, and Blue Birthday Special"
       }
     },
-    "retry": "2026-12-23"
+    "retry": "2026-12-27"
   },
   "discovery:search:Jeff Ross": {
     "label": "Apple Music discovery",
@@ -865,7 +892,7 @@
   "discovery:search:Jen Kirkman": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-23"
+    "retry": "2026-12-27"
   },
   "discovery:search:Jena Friedman": {
     "label": "Apple Music discovery",
@@ -880,7 +907,7 @@
   "discovery:search:Jim Gaffigan": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-23"
+    "retry": "2026-12-27"
   },
   "discovery:search:Jim Jefferies": {
     "label": "Apple Music discovery",
@@ -905,7 +932,7 @@
   "discovery:search:Joan Rivers": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-23"
+    "retry": "2026-12-27"
   },
   "discovery:search:Joe DeRosa": {
     "label": "Apple Music discovery",
@@ -915,7 +942,7 @@
   "discovery:search:Joe List": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-23"
+    "retry": "2026-12-27"
   },
   "discovery:search:Joe Pera": {
     "label": "Apple Music discovery",
@@ -1234,7 +1261,7 @@
   "discovery:search:Punchline Records": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-24"
+    "retry": "2026-12-26"
   },
   "discovery:search:Raanan Hershberg": {
     "label": "Apple Music discovery",
@@ -1249,7 +1276,7 @@
   "discovery:search:Real Good Comedy Records": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-24"
+    "retry": "2026-12-26"
   },
   "discovery:search:Reid Clark": {
     "label": "Apple Music discovery",
@@ -1459,7 +1486,7 @@
   "discovery:search:aspecialthing records": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-24"
+    "retry": "2026-12-26"
   },
   "discovery:search:comedy special": {
     "label": "Apple Music discovery",
