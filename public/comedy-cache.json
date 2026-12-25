@@ -532,7 +532,7 @@
   "discovery:search:Comedy Records": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-25"
+    "retry": "2026-12-26"
   },
   "discovery:search:Connor Burns": {
     "label": "Apple Music discovery",
@@ -642,7 +642,7 @@
   "discovery:search:Drew Lynch": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-24"
+    "retry": "2026-12-27"
   },
   "discovery:search:Drew Michael": {
     "label": "Apple Music discovery",
@@ -767,7 +767,7 @@
   "discovery:search:Goat Song Records": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-25"
+    "retry": "2026-12-26"
   },
   "discovery:search:Greg Giraldo": {
     "label": "Apple Music discovery",
@@ -792,7 +792,7 @@
   "discovery:search:Helium Comedy Records": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-25"
+    "retry": "2026-12-26"
   },
   "discovery:search:Howl & Roar Records": {
     "label": "Apple Music discovery",
@@ -897,7 +897,7 @@
   "discovery:search:Jena Friedman": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-24"
+    "retry": "2026-12-27"
   },
   "discovery:search:Jessica Kirson": {
     "label": "Apple Music discovery",
@@ -912,7 +912,7 @@
   "discovery:search:Jim Jefferies": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-24"
+    "retry": "2026-12-27"
   },
   "discovery:search:Jim Norton": {
     "label": "Apple Music discovery",
@@ -1092,7 +1092,7 @@
   "discovery:search:Margaret Cho": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-24"
+    "retry": "2026-12-27"
   },
   "discovery:search:Maria Bamford": {
     "label": "Apple Music discovery",
@@ -1122,7 +1122,7 @@
   "discovery:search:Michelle Wolf": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-24"
+    "retry": "2026-12-27"
   },
   "discovery:search:Mike Birbiglia": {
     "label": "Apple Music discovery",
@@ -1177,7 +1177,7 @@
   "discovery:search:Neal Brennan": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-24"
+    "retry": "2026-12-27"
   },
   "discovery:search:Neil Hamburger": {
     "label": "Apple Music discovery",
@@ -1217,7 +1217,7 @@
   "discovery:search:Patton Oswalt": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-24"
+    "retry": "2026-12-27"
   },
   "discovery:search:Paul F. Tompkins": {
     "label": "Apple Music discovery",
@@ -1227,7 +1227,7 @@
   "discovery:search:Paul Reiser": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-23"
+    "retry": "2026-12-27"
   },
   "discovery:search:Paula Poundstone": {
     "label": "Apple Music discovery",
@@ -1251,12 +1251,12 @@
         "title": "Paula Poundstone — I Heart Jokes: Paula Tells Them in Boston"
       }
     },
-    "retry": "2026-12-23"
+    "retry": "2026-12-27"
   },
   "discovery:search:Pete Holmes": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-23"
+    "retry": "2026-12-27"
   },
   "discovery:search:Punchline Records": {
     "label": "Apple Music discovery",
@@ -1271,7 +1271,7 @@
   "discovery:search:Rachel Feinstein": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-23"
+    "retry": "2026-12-27"
   },
   "discovery:search:Real Good Comedy Records": {
     "label": "Apple Music discovery",
@@ -1286,7 +1286,7 @@
   "discovery:search:Rhizome Comedy": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-25"
+    "retry": "2026-12-26"
   },
   "discovery:search:Richard Pryor": {
     "label": "Apple Music discovery",
@@ -1361,7 +1361,7 @@
   "discovery:search:Sammy Obeid": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-24"
+    "retry": "2026-12-27"
   },
   "discovery:search:Sarah Millican": {
     "label": "Apple Music discovery",
