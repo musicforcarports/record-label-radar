@@ -20,6 +20,15 @@
         "summary": "Donald Graybosch — Total Cheeseball • iTunes Comedy Chart • Released December 16, 2026",
         "title": "Donald Graybosch — Total Cheeseball"
       },
+      "10db2cd875c7aa3c70caecb109dc6d9d0f153fb9b4eedc428bb1bcd4ec77995f": {
+        "group": "comedy",
+        "id": "10db2cd875c7aa3c70caecb109dc6d9d0f153fb9b4eedc428bb1bcd4ec77995f",
+        "label": "iTunes Comedy Chart",
+        "link": "https://music.apple.com/us/album/unwrapped-a-christmas-crowd-work-special-a/6796502239",
+        "published": "2026-07-31T00:00:00+00:00",
+        "summary": "Matt Rife — Unwrapped - A Christmas Crowd Work Special (A Netflix Comedy Special) • iTunes Comedy Chart • Released July 31, 2026",
+        "title": "Matt Rife — Unwrapped - A Christmas Crowd Work Special (A Netflix Comedy Special)"
+      },
       "155e24c41611888fc11492a06e4c43b0bf7af193abdb7e00091ff71f856bfc5b": {
         "group": "comedy",
         "id": "155e24c41611888fc11492a06e4c43b0bf7af193abdb7e00091ff71f856bfc5b",
@@ -182,6 +191,15 @@
         "summary": "Chad Daniels — Empty Nester • iTunes Comedy Chart • Released November 14, 2026",
         "title": "Chad Daniels — Empty Nester"
       },
+      "bcac680bb27fb48b4a19a1db114720299425d9442c506d2964b06d57482069f9": {
+        "group": "comedy",
+        "id": "bcac680bb27fb48b4a19a1db114720299425d9442c506d2964b06d57482069f9",
+        "label": "iTunes Comedy Chart",
+        "link": "https://music.apple.com/us/album/jeff-dunhams-250th-red-white-and-blue-birthday-special/6793198001",
+        "published": "2026-07-31T00:00:00+00:00",
+        "summary": "Jeff Dunham — Jeff Dunham's 250th Red, White, and Blue Birthday Special • iTunes Comedy Chart • Released July 31, 2026",
+        "title": "Jeff Dunham — Jeff Dunham's 250th Red, White, and Blue Birthday Special"
+      },
       "c151dff999461434988fa35df9bd58413dcd9fbf5ffaf56db160ab8171ffac04": {
         "group": "comedy",
         "id": "c151dff999461434988fa35df9bd58413dcd9fbf5ffaf56db160ab8171ffac04",
@@ -237,7 +255,7 @@
         "title": "Ryan Sickler — Live & Alive"
       }
     },
-    "retry": "2026-12-26"
+    "retry": "2026-12-27"
   },
   "discovery:match:arjbarkerthemindfield": {
     "label": "Blonde Medicine",
@@ -432,7 +450,7 @@
   "discovery:search:Arj Barker": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-24"
+    "retry": "2026-12-28"
   },
   "discovery:search:Atsuko Okatsuka": {
     "label": "Apple Music discovery",
@@ -487,12 +505,12 @@
   "discovery:search:Burn This Records": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-25"
+    "retry": "2026-12-27"
   },
   "discovery:search:Callum O'Neil": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-24"
+    "retry": "2026-12-28"
   },
   "discovery:search:Cameron Esposito": {
     "label": "Apple Music discovery",
@@ -562,7 +580,7 @@
         "title": "D.L. Hughley — Laughing With A Legend: DL Hughley in conversation with Septimius The Great"
       }
     },
-    "retry": "2026-12-24"
+    "retry": "2026-12-28"
   },
   "discovery:search:Dan Cummins": {
     "label": "Apple Music discovery",
@@ -582,7 +600,7 @@
   "discovery:search:Daniel Woodrow": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-24"
+    "retry": "2026-12-28"
   },
   "discovery:search:Dave Attell": {
     "label": "Apple Music discovery",
@@ -692,7 +710,7 @@
   "discovery:search:Emo Philips": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-24"
+    "retry": "2026-12-28"
   },
   "discovery:search:Erin Maguire": {
     "label": "Apple Music discovery",
@@ -812,7 +830,7 @@
   "discovery:search:JFL Originals": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-25"
+    "retry": "2026-12-27"
   },
   "discovery:search:Jackie Fabulous": {
     "label": "Apple Music discovery",
@@ -862,7 +880,7 @@
         "title": "Jaron Myers — Happier"
       }
     },
-    "retry": "2026-12-24"
+    "retry": "2026-12-28"
   },
   "discovery:search:Jeff Arcuri": {
     "label": "Apple Music discovery",
@@ -887,7 +905,7 @@
   "discovery:search:Jeff Ross": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-24"
+    "retry": "2026-12-28"
   },
   "discovery:search:Jen Kirkman": {
     "label": "Apple Music discovery",
@@ -917,7 +935,7 @@
   "discovery:search:Jim Norton": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-24"
+    "retry": "2026-12-28"
   },
   "discovery:search:Jimmy Carr": {
     "label": "Apple Music discovery",
@@ -997,7 +1015,7 @@
   "discovery:search:Just for Laughs Live Sessions": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-25"
+    "retry": "2026-12-27"
   },
   "discovery:search:Karen Morgan": {
     "label": "Apple Music discovery",
@@ -1007,12 +1025,12 @@
   "discovery:search:Kate Davis": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-24"
+    "retry": "2026-12-28"
   },
   "discovery:search:Katt Williams": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-24"
+    "retry": "2026-12-28"
   },
   "discovery:search:Kevin Hart": {
     "label": "Apple Music discovery",
@@ -1187,7 +1205,7 @@
   "discovery:search:Netflix Is A Joke": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-25"
+    "retry": "2026-12-27"
   },
   "discovery:search:Nikki Glaser": {
     "label": "Apple Music discovery",
@@ -1306,7 +1324,7 @@
   "discovery:search:Robert Hawkins": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-24"
+    "retry": "2026-12-28"
   },
   "discovery:search:Robert Schimmel": {
     "label": "Apple Music discovery",
@@ -1411,7 +1429,7 @@
   "discovery:search:Sophia Johnson": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-24"
+    "retry": "2026-12-28"
   },
   "discovery:search:Sophie Hughes": {
     "label": "Apple Music discovery",
@@ -2631,7 +2649,7 @@
   },
   "https://burnthisrecords.bandcamp.com/album/disney-single": {
     "label": "Burn This Records",
-    "retry": "2026-12-26"
+    "retry": "2026-12-30"
   },
   "https://burnthisrecords.bandcamp.com/album/hot-dog-hands": {
     "album": {
@@ -3115,7 +3133,7 @@
   },
   "https://jonglaser.bandcamp.com/album/jon-glaser-s-soothing-meditations-for-the-solitary-dog": {
     "label": "PGF Records",
-    "retry": "2026-12-26"
+    "retry": "2026-12-30"
   },
   "https://jonozalay.bandcamp.com/album/beat-life-to-death": {
     "album": {
@@ -3278,23 +3296,23 @@
   },
   "https://standuprecords.com/products/richard-pryor-craps-after-hours-double-opaque-olive-vinyl": {
     "label": "Stand Up! Records",
-    "retry": "2026-12-26"
+    "retry": "2026-12-30"
   },
   "https://standuprecords.com/products/richard-pryor-double-vinyl-yellow-with-black-splatter": {
     "label": "Stand Up! Records",
-    "retry": "2026-12-26"
+    "retry": "2026-12-30"
   },
   "https://standuprecords.com/products/richard-pryor-live-at-the-comedy-store-1973-double-clear-with-smoke-swirl-vinyl": {
     "label": "Stand Up! Records",
-    "retry": "2026-12-26"
+    "retry": "2026-12-30"
   },
   "https://standuprecords.com/products/sam-miller-round-trip-clear-vinyl": {
     "label": "Stand Up! Records",
-    "retry": "2026-12-26"
+    "retry": "2026-12-30"
   },
   "https://standuprecords.com/products/tony-camin-a-ass-pocket-of-whimsy-download": {
     "label": "Stand Up! Records",
-    "retry": "2026-12-26"
+    "retry": "2026-12-30"
   },
   "https://themandalman.bandcamp.com/album/-": {
     "album": {
@@ -3456,11 +3474,11 @@
   },
   "https://www.monkeybarrelrecords.com/product-page/ari-eldjárn-eagle-fire-iron-frosted-clear-vinyl-lp": {
     "label": "Monkey Barrel Records",
-    "retry": "2026-12-26"
+    "retry": "2026-12-30"
   },
   "https://www.monkeybarrelrecords.com/product-page/john-kearns-double-take-fade-away-transparent-yellow-vinyl-lp": {
     "label": "Monkey Barrel Records",
-    "retry": "2026-12-26"
+    "retry": "2026-12-30"
   },
   "https://www.monkeybarrelrecords.com/product-page/john-luke-roberts-it-is-better-brick-red-vinyl-lp": {
     "label": "Monkey Barrel Records",
