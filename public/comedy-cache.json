@@ -410,7 +410,7 @@
   "discovery:search:Adam Christie": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-24"
+    "retry": "2026-12-28"
   },
   "discovery:search:Aisha Tyler": {
     "label": "Apple Music discovery",
@@ -460,7 +460,7 @@
   "discovery:search:BSeenMedia": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-25"
+    "retry": "2026-12-27"
   },
   "discovery:search:Baron Vaughn": {
     "label": "Apple Music discovery",
@@ -560,7 +560,7 @@
   "discovery:search:Counterfeit Sounds": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-25"
+    "retry": "2026-12-27"
   },
   "discovery:search:Courtney Gilmour": {
     "label": "Apple Music discovery",
@@ -650,7 +650,7 @@
   "discovery:search:Don't Tell Comedy Presents": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-25"
+    "retry": "2026-12-27"
   },
   "discovery:search:Doug Stanhope": {
     "label": "Apple Music discovery",
@@ -670,7 +670,7 @@
   "discovery:search:Dustin Nickerson": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-24"
+    "retry": "2026-12-28"
   },
   "discovery:search:Ed Byrne": {
     "label": "Apple Music discovery",
@@ -765,7 +765,7 @@
   "discovery:search:Gary Owen": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-24"
+    "retry": "2026-12-28"
   },
   "discovery:search:Geoffrey Asmus": {
     "label": "Apple Music discovery",
@@ -780,7 +780,7 @@
   "discovery:search:Gianmarco Soresi": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-24"
+    "retry": "2026-12-28"
   },
   "discovery:search:Goat Song Records": {
     "label": "Apple Music discovery",
@@ -815,7 +815,7 @@
   "discovery:search:Howl & Roar Records": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-25"
+    "retry": "2026-12-27"
   },
   "discovery:search:Ian Bagg": {
     "label": "Apple Music discovery",
@@ -1095,12 +1095,12 @@
   "discovery:search:Maddy Kelly": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-24"
+    "retry": "2026-12-28"
   },
   "discovery:search:Maeve Higgins": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-24"
+    "retry": "2026-12-28"
   },
   "discovery:search:Marc Maron": {
     "label": "Apple Music discovery",
@@ -1299,7 +1299,7 @@
   "discovery:search:Reid Clark": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-24"
+    "retry": "2026-12-28"
   },
   "discovery:search:Rhizome Comedy": {
     "label": "Apple Music discovery",
@@ -1309,17 +1309,17 @@
   "discovery:search:Richard Pryor": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-24"
+    "retry": "2026-12-28"
   },
   "discovery:search:River Butcher": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-24"
+    "retry": "2026-12-28"
   },
   "discovery:search:Rob Delaney": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-24"
+    "retry": "2026-12-28"
   },
   "discovery:search:Robert Hawkins": {
     "label": "Apple Music discovery",
@@ -1424,7 +1424,7 @@
         "title": "Sheng Wang — Purple (A Netflix Comedy Special)"
       }
     },
-    "retry": "2026-12-24"
+    "retry": "2026-12-28"
   },
   "discovery:search:Sophia Johnson": {
     "label": "Apple Music discovery",
@@ -1434,7 +1434,7 @@
   "discovery:search:Sophie Hughes": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-24"
+    "retry": "2026-12-28"
   },
   "discovery:search:Stand Up! Records": {
     "label": "Apple Music discovery",
