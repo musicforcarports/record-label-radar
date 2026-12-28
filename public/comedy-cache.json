@@ -554,7 +554,7 @@
   "discovery:search:Comedy Dynamics": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-28"
+    "retry": "2026-12-29"
   },
   "discovery:search:Comedy Records": {
     "label": "Apple Music discovery",
@@ -604,7 +604,7 @@
   "discovery:search:Dana Gould": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-26"
+    "retry": "2026-12-30"
   },
   "discovery:search:Daniel Woodrow": {
     "label": "Apple Music discovery",
@@ -614,7 +614,7 @@
   "discovery:search:Dave Attell": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-26"
+    "retry": "2026-12-30"
   },
   "discovery:search:Dave Chappelle": {
     "label": "Apple Music discovery",
@@ -629,7 +629,7 @@
   "discovery:search:Dave MacLean": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-26"
+    "retry": "2026-12-30"
   },
   "discovery:search:David Cross": {
     "label": "Apple Music discovery",
@@ -639,22 +639,22 @@
   "discovery:search:David Dyer": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-26"
+    "retry": "2026-12-30"
   },
   "discovery:search:Demetri Martin": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-26"
+    "retry": "2026-12-30"
   },
   "discovery:search:Deon Cole": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-26"
+    "retry": "2026-12-30"
   },
   "discovery:search:Don Rickles": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-26"
+    "retry": "2026-12-30"
   },
   "discovery:search:Don't Tell Comedy Presents": {
     "label": "Apple Music discovery",
@@ -689,27 +689,27 @@
   "discovery:search:Eddie Izzard": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-26"
+    "retry": "2026-12-30"
   },
   "discovery:search:Eddie Murphy": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-26"
+    "retry": "2026-12-30"
   },
   "discovery:search:Eddie Pepitone": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-26"
+    "retry": "2026-12-30"
   },
   "discovery:search:Eliza Skinner": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-26"
+    "retry": "2026-12-30"
   },
   "discovery:search:Emily Heller": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-26"
+    "retry": "2026-12-30"
   },
   "discovery:search:Emma Arnold": {
     "label": "Apple Music discovery",
@@ -1546,7 +1546,7 @@
         "title": "Leanne Morgan — Unspeakable Things (A Netflix Comedy Special)"
       }
     },
-    "retry": "2026-12-28"
+    "retry": "2026-12-29"
   },
   "discovery:search:stand up comedy": {
     "label": "Apple Music discovery",
@@ -1570,12 +1570,12 @@
         "title": "Paula Poundstone — I Heart Jokes: Paula Tells Them in Boston"
       }
     },
-    "retry": "2026-12-28"
+    "retry": "2026-12-29"
   },
   "discovery:search:standup comedy": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-28"
+    "retry": "2026-12-29"
   },
   "https://800pgr.lnk.to/Bandwidth": {
     "label": "800 Pound Gorilla",
