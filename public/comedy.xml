@@ -5,7 +5,7 @@
     <link>https://musicforcarports.github.io/record-label-radar/#comedy</link>
     <description>Recent comedy albums with confirmed release dates from label catalogs, independent artists and Apple Music discovery, newest first.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 27 Dec 2026 19:08:13 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 01:39:12 GMT</lastBuildDate>
     <atom:link href="https://musicforcarports.github.io/record-label-radar/comedy.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Jaron Myers — Happier</title>
@@ -38,6 +38,14 @@
       <category>iTunes Comedy Chart</category>
       <guid isPermaLink="false">06154998661a0f64695bbe40373e3d8394282a4ffaf82d2bee24333c9ded1920</guid>
       <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Steve Hofstetter — Begin Again</title>
+      <link>https://music.apple.com/us/album/begin-again/6835956941</link>
+      <description>&lt;p&gt;&lt;a href="https://music.apple.com/us/album/begin-again/6835956941"&gt;Steve Hofstetter — Begin Again&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Steve Hofstetter — Begin Again • iTunes Comedy Chart • Released December 15, 2026&lt;/p&gt;</description>
+      <category>iTunes Comedy Chart</category>
+      <guid isPermaLink="false">5be5c5c9f1874cf2891115a5d5f7c86cd5409a17a38ab3d402f4294adc709d09</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>Dustin Nickerson — Is That Your Dad?!</title>
@@ -670,14 +678,6 @@
       <category>Comedy Dynamics</category>
       <guid isPermaLink="false">64252404d6051da8ac93d2fb1b1c44015dae1a689efa41928096626bade3937d</guid>
       <pubDate>Fri, 03 Jul 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Dan James — Community Service</title>
-      <link>https://danjames.bandcamp.com/album/community-service</link>
-      <description>Dan James — Community Service • Howl &amp; Roar Records • Released July 01, 2026</description>
-      <category>Howl &amp; Roar Records</category>
-      <guid isPermaLink="false">5a572f1b20e0a7bfa39eb352c5fc9b8acc1391764ddc753351a6e7191c3b0db9</guid>
-      <pubDate>Wed, 01 Jul 2026 00:00:00 GMT</pubDate>
     </item>
   </channel>
 </rss>
