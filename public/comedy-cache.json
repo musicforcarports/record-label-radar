@@ -20,6 +20,15 @@
         "summary": "Donald Graybosch — Total Cheeseball • iTunes Comedy Chart • Released December 16, 2026",
         "title": "Donald Graybosch — Total Cheeseball"
       },
+      "09ed051051bb9707d64bdbcf1b14a6da579536472f991fa8be5b4032d64ff5f5": {
+        "group": "comedy",
+        "id": "09ed051051bb9707d64bdbcf1b14a6da579536472f991fa8be5b4032d64ff5f5",
+        "label": "iTunes Comedy Chart",
+        "link": "https://music.apple.com/us/album/joy-in-the-trenches-a-netflix-comedy-special/6800559705",
+        "published": "2026-08-11T00:00:00+00:00",
+        "summary": "Trevor Noah — Joy in the Trenches (A Netflix Comedy Special) • iTunes Comedy Chart • Released August 11, 2026",
+        "title": "Trevor Noah — Joy in the Trenches (A Netflix Comedy Special)"
+      },
       "10db2cd875c7aa3c70caecb109dc6d9d0f153fb9b4eedc428bb1bcd4ec77995f": {
         "group": "comedy",
         "id": "10db2cd875c7aa3c70caecb109dc6d9d0f153fb9b4eedc428bb1bcd4ec77995f",
@@ -127,6 +136,15 @@
         "published": "2026-12-11T00:00:00+00:00",
         "summary": "Dustin Nickerson — Is That Your Dad?! • iTunes Comedy Chart • Released December 11, 2026",
         "title": "Dustin Nickerson — Is That Your Dad?!"
+      },
+      "6e4f521d8c4d0b1bf5c37631221a7b8bd6c4890fa7eb256f0ba792204322e928": {
+        "group": "comedy",
+        "id": "6e4f521d8c4d0b1bf5c37631221a7b8bd6c4890fa7eb256f0ba792204322e928",
+        "label": "iTunes Comedy Chart",
+        "link": "https://music.apple.com/us/album/good-girl/6798360504",
+        "published": "2026-08-14T00:00:00+00:00",
+        "summary": "Nikki Glaser — Good Girl • iTunes Comedy Chart • Released August 14, 2026",
+        "title": "Nikki Glaser — Good Girl"
       },
       "6efddfaaef97772cea5b5d44363d9b5d5cb4893804aed2d75c5a4f23b71558fb": {
         "group": "comedy",
@@ -262,9 +280,18 @@
         "published": "2026-10-23T00:00:00+00:00",
         "summary": "Ryan Sickler — Live & Alive • iTunes Comedy Chart • Released October 23, 2026",
         "title": "Ryan Sickler — Live & Alive"
+      },
+      "e7be3f7e12cc87209b1a8431217288b1af4df759cd55b5ae8252bbe1bc49da57": {
+        "group": "comedy",
+        "id": "e7be3f7e12cc87209b1a8431217288b1af4df759cd55b5ae8252bbe1bc49da57",
+        "label": "iTunes Comedy Chart",
+        "link": "https://music.apple.com/us/album/a-new-era/6848086560",
+        "published": "2026-12-20T00:00:00+00:00",
+        "summary": "Signal Divert — A New Era • iTunes Comedy Chart • Released December 20, 2026",
+        "title": "Signal Divert — A New Era"
       }
     },
-    "retry": "2026-12-29"
+    "retry": "2026-12-30"
   },
   "discovery:match:arjbarkerthemindfield": {
     "label": "Blonde Medicine",
@@ -489,7 +516,7 @@
   "discovery:search:Blonde Medicine": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-28"
+    "retry": "2026-12-30"
   },
   "discovery:search:Bob Newhart": {
     "label": "Apple Music discovery",
@@ -799,7 +826,7 @@
   "discovery:search:Greg Giraldo": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-27"
+    "retry": "2026-12-31"
   },
   "discovery:search:Hannah Gadsby": {
     "label": "Apple Music discovery",
@@ -809,7 +836,7 @@
   "discovery:search:Hannibal Buress": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-27"
+    "retry": "2026-12-31"
   },
   "discovery:search:Hasan Minhaj": {
     "label": "Apple Music discovery",
@@ -834,7 +861,7 @@
   "discovery:search:Ian Edwards": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-27"
+    "retry": "2026-12-31"
   },
   "discovery:search:JFL Originals": {
     "label": "Apple Music discovery",
@@ -844,17 +871,17 @@
   "discovery:search:Jackie Fabulous": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-27"
+    "retry": "2026-12-31"
   },
   "discovery:search:Jackie Kashian": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-27"
+    "retry": "2026-12-31"
   },
   "discovery:search:Jackie Martling": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-27"
+    "retry": "2026-12-31"
   },
   "discovery:search:James Acaster": {
     "label": "Apple Music discovery",
@@ -864,7 +891,7 @@
   "discovery:search:James Adomian": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-27"
+    "retry": "2026-12-31"
   },
   "discovery:search:Janeane Garofalo": {
     "label": "Apple Music discovery",
@@ -909,7 +936,7 @@
         "title": "Jeff Dunham — Jeff Dunham's 250th Red, White, and Blue Birthday Special"
       }
     },
-    "retry": "2026-12-27"
+    "retry": "2026-12-31"
   },
   "discovery:search:Jeff Ross": {
     "label": "Apple Music discovery",
@@ -919,7 +946,7 @@
   "discovery:search:Jen Kirkman": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-27"
+    "retry": "2026-12-31"
   },
   "discovery:search:Jena Friedman": {
     "label": "Apple Music discovery",
@@ -934,7 +961,7 @@
   "discovery:search:Jim Gaffigan": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-27"
+    "retry": "2026-12-31"
   },
   "discovery:search:Jim Jefferies": {
     "label": "Apple Music discovery",
@@ -959,7 +986,7 @@
   "discovery:search:Joan Rivers": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-27"
+    "retry": "2026-12-31"
   },
   "discovery:search:Joe DeRosa": {
     "label": "Apple Music discovery",
@@ -969,7 +996,7 @@
   "discovery:search:Joe List": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-27"
+    "retry": "2026-12-31"
   },
   "discovery:search:Joe Pera": {
     "label": "Apple Music discovery",
@@ -1288,7 +1315,7 @@
   "discovery:search:Punchline Records": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-28"
+    "retry": "2026-12-30"
   },
   "discovery:search:Raanan Hershberg": {
     "label": "Apple Music discovery",
@@ -1303,7 +1330,7 @@
   "discovery:search:Real Good Comedy Records": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-28"
+    "retry": "2026-12-30"
   },
   "discovery:search:Reid Clark": {
     "label": "Apple Music discovery",
@@ -1513,7 +1540,7 @@
   "discovery:search:aspecialthing records": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-28"
+    "retry": "2026-12-30"
   },
   "discovery:search:comedy special": {
     "label": "Apple Music discovery",
