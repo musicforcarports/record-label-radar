@@ -622,7 +622,7 @@
   "discovery:search:Comedy Records": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-30"
+    "retry": "2026-12-31"
   },
   "discovery:search:Connor Burns": {
     "label": "Apple Music discovery",
@@ -747,7 +747,7 @@
   "discovery:search:Ed Byrne": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-29"
+    "retry": "2027-01-01"
   },
   "discovery:search:Eddie Izzard": {
     "label": "Apple Music discovery",
@@ -812,7 +812,7 @@
   "discovery:search:Fern Brady": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-29"
+    "retry": "2027-01-01"
   },
   "discovery:search:Fortune Feimster": {
     "label": "Apple Music discovery",
@@ -857,7 +857,7 @@
   "discovery:search:Goat Song Records": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-30"
+    "retry": "2026-12-31"
   },
   "discovery:search:Greg Giraldo": {
     "label": "Apple Music discovery",
@@ -882,7 +882,7 @@
   "discovery:search:Helium Comedy Records": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-30"
+    "retry": "2026-12-31"
   },
   "discovery:search:Howl & Roar Records": {
     "label": "Apple Music discovery",
@@ -922,7 +922,7 @@
   "discovery:search:James Acaster": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-29"
+    "retry": "2027-01-01"
   },
   "discovery:search:James Adomian": {
     "label": "Apple Music discovery",
@@ -1012,7 +1012,7 @@
   "discovery:search:Jimmy Carr": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-29"
+    "retry": "2027-01-01"
   },
   "discovery:search:Jo Koy": {
     "label": "Apple Music discovery",
@@ -1287,7 +1287,7 @@
   "discovery:search:Nish Kumar": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-29"
+    "retry": "2027-01-01"
   },
   "discovery:search:Norm MacDonald": {
     "label": "Apple Music discovery",
@@ -1376,7 +1376,7 @@
   "discovery:search:Rhizome Comedy": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-30"
+    "retry": "2026-12-31"
   },
   "discovery:search:Richard Pryor": {
     "label": "Apple Music discovery",
@@ -1431,7 +1431,7 @@
   "discovery:search:Russell Howard": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-29"
+    "retry": "2027-01-01"
   },
   "discovery:search:Sam Jay": {
     "label": "Apple Music discovery",
@@ -1456,7 +1456,7 @@
   "discovery:search:Sarah Millican": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-29"
+    "retry": "2027-01-01"
   },
   "discovery:search:Sarah Silverman": {
     "label": "Apple Music discovery",
@@ -1521,7 +1521,7 @@
   "discovery:search:Stewart Lee": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-29"
+    "retry": "2027-01-01"
   },
   "discovery:search:Taylor Tomlinson": {
     "label": "Apple Music discovery",
@@ -1541,17 +1541,17 @@
   "discovery:search:Todd Barry": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-28"
+    "retry": "2027-01-01"
   },
   "discovery:search:Tom Segura": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-28"
+    "retry": "2027-01-01"
   },
   "discovery:search:Tony Sam": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-28"
+    "retry": "2027-01-01"
   },
   "discovery:search:Wanda Sykes": {
     "label": "Apple Music discovery",
@@ -1561,7 +1561,7 @@
   "discovery:search:Wyatt Cenac": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-28"
+    "retry": "2027-01-01"
   },
   "discovery:search:Zach Galifianakis": {
     "label": "Apple Music discovery",
