@@ -5,7 +5,7 @@
     <link>https://musicforcarports.github.io/record-label-radar/#comedy</link>
     <description>Recent comedy albums with confirmed release dates from label catalogs, independent artists and Apple Music discovery, newest first.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 29 Dec 2026 19:21:54 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 01:30:00 GMT</lastBuildDate>
     <atom:link href="https://musicforcarports.github.io/record-label-radar/comedy.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Signal Divert — A New Era</title>
@@ -224,6 +224,14 @@
       <pubDate>Fri, 30 Oct 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
+      <title>Aaron Grubb — A Cinematic Tribute to The Ocarina of Time</title>
+      <link>https://music.apple.com/us/album/a-cinematic-tribute-to-the-ocarina-of-time/6838998498</link>
+      <description>&lt;p&gt;&lt;a href="https://music.apple.com/us/album/a-cinematic-tribute-to-the-ocarina-of-time/6838998498"&gt;Aaron Grubb — A Cinematic Tribute to The Ocarina of Time&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Aaron Grubb — A Cinematic Tribute to The Ocarina of Time • iTunes Comedy Chart • Released October 29, 2026&lt;/p&gt;</description>
+      <category>iTunes Comedy Chart</category>
+      <guid isPermaLink="false">409d77d0e98ed87edcc2dd4996c9d442cac7cad15b3e4d00669332f3281c99d9</guid>
+      <pubDate>Thu, 29 Oct 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
       <title>Jim Jefferies — I Swear To God</title>
       <link>https://music.apple.com/us/album/i-swear-to-god/6820748888</link>
       <description>&lt;p&gt;&lt;a href="https://music.apple.com/us/album/i-swear-to-god/6820748888"&gt;Jim Jefferies — I Swear To God&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Jim Jefferies — I Swear To God • iTunes Comedy Chart • Released October 26, 2026&lt;/p&gt;</description>
@@ -350,6 +358,14 @@
       <category>800 Pound Gorilla</category>
       <guid isPermaLink="false">cb4621176cf2545b47c165d00f949e1818c943b5841a91c18ed90e3560f7d19d</guid>
       <pubDate>Fri, 11 Sep 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Bryan Callen — False Gods</title>
+      <link>https://music.apple.com/us/album/false-gods/6805949674</link>
+      <description>&lt;p&gt;&lt;a href="https://music.apple.com/us/album/false-gods/6805949674"&gt;Bryan Callen — False Gods&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Bryan Callen — False Gods • iTunes Comedy Chart • Released September 04, 2026&lt;/p&gt;</description>
+      <category>iTunes Comedy Chart</category>
+      <guid isPermaLink="false">192f8fc48b53a2ed036d8d3518a866d6f6b5c422ba3c15c81d9cb3fc2e646eaf</guid>
+      <pubDate>Fri, 04 Sep 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>Jim Norton — Unconceivable</title>
@@ -686,14 +702,6 @@
       <category>800 Pound Gorilla</category>
       <guid isPermaLink="false">cae2253f0077f7fe725435fed5631e5484006a95792b1673a7ee7edbdf16d017</guid>
       <pubDate>Fri, 10 Jul 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Zack Lyman — Delightful</title>
-      <link>https://music.apple.com/us/album/delightful/6779362158</link>
-      <description>&lt;p&gt;&lt;a href="https://music.apple.com/us/album/delightful/6779362158"&gt;Zack Lyman — Delightful&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Zack Lyman — Delightful • Comedy Dynamics • Released July 03, 2026&lt;/p&gt;</description>
-      <category>Comedy Dynamics</category>
-      <guid isPermaLink="false">64252404d6051da8ac93d2fb1b1c44015dae1a689efa41928096626bade3937d</guid>
-      <pubDate>Fri, 03 Jul 2026 00:00:00 GMT</pubDate>
     </item>
   </channel>
 </rss>

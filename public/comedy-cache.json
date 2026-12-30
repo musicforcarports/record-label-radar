@@ -47,6 +47,15 @@
         "summary": "Michael Ian Black — First Annual Retirement Special • iTunes Comedy Chart • Released August 28, 2026",
         "title": "Michael Ian Black — First Annual Retirement Special"
       },
+      "192f8fc48b53a2ed036d8d3518a866d6f6b5c422ba3c15c81d9cb3fc2e646eaf": {
+        "group": "comedy",
+        "id": "192f8fc48b53a2ed036d8d3518a866d6f6b5c422ba3c15c81d9cb3fc2e646eaf",
+        "label": "iTunes Comedy Chart",
+        "link": "https://music.apple.com/us/album/false-gods/6805949674",
+        "published": "2026-09-04T00:00:00+00:00",
+        "summary": "Bryan Callen — False Gods • iTunes Comedy Chart • Released September 04, 2026",
+        "title": "Bryan Callen — False Gods"
+      },
       "1eddf6d1497ac4411be74d2cd2abe00a71aa3bcd10762879ba1b0e2b9d2c5a68": {
         "group": "comedy",
         "id": "1eddf6d1497ac4411be74d2cd2abe00a71aa3bcd10762879ba1b0e2b9d2c5a68",
@@ -82,6 +91,15 @@
         "published": "2026-07-27T00:00:00+00:00",
         "summary": "Pete Holmes — I Am Not For Everyone • iTunes Comedy Chart • Released July 27, 2026",
         "title": "Pete Holmes — I Am Not For Everyone"
+      },
+      "409d77d0e98ed87edcc2dd4996c9d442cac7cad15b3e4d00669332f3281c99d9": {
+        "group": "comedy",
+        "id": "409d77d0e98ed87edcc2dd4996c9d442cac7cad15b3e4d00669332f3281c99d9",
+        "label": "iTunes Comedy Chart",
+        "link": "https://music.apple.com/us/album/a-cinematic-tribute-to-the-ocarina-of-time/6838998498",
+        "published": "2026-10-29T00:00:00+00:00",
+        "summary": "Aaron Grubb — A Cinematic Tribute to The Ocarina of Time • iTunes Comedy Chart • Released October 29, 2026",
+        "title": "Aaron Grubb — A Cinematic Tribute to The Ocarina of Time"
       },
       "5513ee82d65ac1b91a340f0d41901223893a5b41ab4077c00610cdb4c3625fbc": {
         "group": "comedy",
@@ -209,6 +227,15 @@
         "summary": "Sebastian Maniscalco — It Ain't Right • iTunes Comedy Chart • Released August 21, 2026",
         "title": "Sebastian Maniscalco — It Ain't Right"
       },
+      "b482a8bbbc72d46ac90f3d549c47cc1390873f56fb33bdbaed668f6d55080e43": {
+        "group": "comedy",
+        "id": "b482a8bbbc72d46ac90f3d549c47cc1390873f56fb33bdbaed668f6d55080e43",
+        "label": "iTunes Comedy Chart",
+        "link": "https://music.apple.com/us/album/ugly-baby/6824929390",
+        "published": "2026-11-20T00:00:00+00:00",
+        "summary": "Anjelah Johnson-Reyes — Ugly Baby • iTunes Comedy Chart • Released November 20, 2026",
+        "title": "Anjelah Johnson-Reyes — Ugly Baby"
+      },
       "b9454d6d79015f4491b7d4923f1fe98b957d1d604ecc45ba66b693e590d047e1": {
         "group": "comedy",
         "id": "b9454d6d79015f4491b7d4923f1fe98b957d1d604ecc45ba66b693e590d047e1",
@@ -289,14 +316,23 @@
         "published": "2026-12-20T00:00:00+00:00",
         "summary": "Signal Divert — A New Era • iTunes Comedy Chart • Released December 20, 2026",
         "title": "Signal Divert — A New Era"
+      },
+      "e85c8cfe69d15c647d8ab603f7fcc0aca02a3d04756bf6cd37d2a118e05fd826": {
+        "group": "comedy",
+        "id": "e85c8cfe69d15c647d8ab603f7fcc0aca02a3d04756bf6cd37d2a118e05fd826",
+        "label": "iTunes Comedy Chart",
+        "link": "https://music.apple.com/us/album/night-thoughts/6803215960",
+        "published": "2026-08-28T00:00:00+00:00",
+        "summary": "Kumail Nanjiani — Night Thoughts • iTunes Comedy Chart • Released August 28, 2026",
+        "title": "Kumail Nanjiani — Night Thoughts"
       }
     },
-    "retry": "2026-12-30"
+    "retry": "2026-12-31"
   },
   "discovery:match:arjbarkerthemindfield": {
     "label": "Blonde Medicine",
     "resolved": {},
-    "retry": "2026-12-30"
+    "retry": "2027-01-02"
   },
   "discovery:match:danjamescommunityservice": {
     "label": "Howl & Roar Records",
@@ -306,7 +342,7 @@
   "discovery:match:dereksheenunrelatable": {
     "label": "Blonde Medicine",
     "resolved": {},
-    "retry": "2026-12-30"
+    "retry": "2027-01-02"
   },
   "discovery:match:dustinnickersonisthatyourdad": {
     "label": "Blonde Medicine",
@@ -316,7 +352,7 @@
   "discovery:match:gianmarcosoresihedontmissafullhourofcrowdwork": {
     "label": "Blonde Medicine",
     "resolved": {},
-    "retry": "2026-12-30"
+    "retry": "2027-01-02"
   },
   "discovery:match:goodcopradcopsquintyourears": {
     "label": "Burn This Records",
@@ -381,12 +417,12 @@
   "discovery:match:melstephenssparkles": {
     "label": "Aspecialthing Records",
     "resolved": {},
-    "retry": "2026-12-30"
+    "retry": "2027-01-02"
   },
   "discovery:match:natogreenthedarkesthour": {
     "label": "Blonde Medicine",
     "resolved": {},
-    "retry": "2026-12-30"
+    "retry": "2027-01-02"
   },
   "discovery:match:reidpegramthickmoranis": {
     "label": "Burn This Records",
@@ -436,7 +472,7 @@
   "discovery:match:vanessagonzalezmamona": {
     "label": "Aspecialthing Records",
     "resolved": {},
-    "retry": "2026-12-30"
+    "retry": "2027-01-02"
   },
   "discovery:search:800 Pound Gorilla Records": {
     "label": "Apple Music discovery",
@@ -446,7 +482,7 @@
   "discovery:search:Adam Christie": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-28"
+    "retry": "2027-01-01"
   },
   "discovery:search:Aisha Tyler": {
     "label": "Apple Music discovery",
@@ -541,7 +577,7 @@
   "discovery:search:Burn This Records": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-29"
+    "retry": "2026-12-31"
   },
   "discovery:search:Callum O'Neil": {
     "label": "Apple Music discovery",
@@ -706,7 +742,7 @@
   "discovery:search:Dustin Nickerson": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-28"
+    "retry": "2027-01-01"
   },
   "discovery:search:Ed Byrne": {
     "label": "Apple Music discovery",
@@ -801,7 +837,7 @@
   "discovery:search:Gary Owen": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-28"
+    "retry": "2027-01-01"
   },
   "discovery:search:Geoffrey Asmus": {
     "label": "Apple Music discovery",
@@ -816,7 +852,7 @@
   "discovery:search:Gianmarco Soresi": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-28"
+    "retry": "2027-01-01"
   },
   "discovery:search:Goat Song Records": {
     "label": "Apple Music discovery",
@@ -866,7 +902,7 @@
   "discovery:search:JFL Originals": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-29"
+    "retry": "2026-12-31"
   },
   "discovery:search:Jackie Fabulous": {
     "label": "Apple Music discovery",
@@ -916,7 +952,7 @@
         "title": "Jaron Myers — Happier"
       }
     },
-    "retry": "2026-12-28"
+    "retry": "2027-01-01"
   },
   "discovery:search:Jeff Arcuri": {
     "label": "Apple Music discovery",
@@ -941,7 +977,7 @@
   "discovery:search:Jeff Ross": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-28"
+    "retry": "2027-01-01"
   },
   "discovery:search:Jen Kirkman": {
     "label": "Apple Music discovery",
@@ -971,7 +1007,7 @@
   "discovery:search:Jim Norton": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-28"
+    "retry": "2027-01-01"
   },
   "discovery:search:Jimmy Carr": {
     "label": "Apple Music discovery",
@@ -1051,7 +1087,7 @@
   "discovery:search:Just for Laughs Live Sessions": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-29"
+    "retry": "2026-12-31"
   },
   "discovery:search:Karen Morgan": {
     "label": "Apple Music discovery",
@@ -1066,7 +1102,7 @@
   "discovery:search:Katt Williams": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-28"
+    "retry": "2027-01-01"
   },
   "discovery:search:Kevin Hart": {
     "label": "Apple Music discovery",
@@ -1131,12 +1167,12 @@
   "discovery:search:Maddy Kelly": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-28"
+    "retry": "2027-01-01"
   },
   "discovery:search:Maeve Higgins": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-28"
+    "retry": "2027-01-01"
   },
   "discovery:search:Marc Maron": {
     "label": "Apple Music discovery",
@@ -1241,7 +1277,7 @@
   "discovery:search:Netflix Is A Joke": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-29"
+    "retry": "2026-12-31"
   },
   "discovery:search:Nikki Glaser": {
     "label": "Apple Music discovery",
@@ -1460,7 +1496,7 @@
         "title": "Sheng Wang — Purple (A Netflix Comedy Special)"
       }
     },
-    "retry": "2026-12-28"
+    "retry": "2027-01-01"
   },
   "discovery:search:Sophia Johnson": {
     "label": "Apple Music discovery",
@@ -1470,7 +1506,7 @@
   "discovery:search:Sophie Hughes": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-28"
+    "retry": "2027-01-01"
   },
   "discovery:search:Stand Up! Records": {
     "label": "Apple Music discovery",
@@ -2685,7 +2721,7 @@
   },
   "https://burnthisrecords.bandcamp.com/album/disney-single": {
     "label": "Burn This Records",
-    "retry": "2026-12-30"
+    "retry": "2027-01-03"
   },
   "https://burnthisrecords.bandcamp.com/album/hot-dog-hands": {
     "album": {
@@ -3169,7 +3205,7 @@
   },
   "https://jonglaser.bandcamp.com/album/jon-glaser-s-soothing-meditations-for-the-solitary-dog": {
     "label": "PGF Records",
-    "retry": "2026-12-30"
+    "retry": "2027-01-03"
   },
   "https://jonozalay.bandcamp.com/album/beat-life-to-death": {
     "album": {
@@ -3332,23 +3368,23 @@
   },
   "https://standuprecords.com/products/richard-pryor-craps-after-hours-double-opaque-olive-vinyl": {
     "label": "Stand Up! Records",
-    "retry": "2026-12-30"
+    "retry": "2027-01-03"
   },
   "https://standuprecords.com/products/richard-pryor-double-vinyl-yellow-with-black-splatter": {
     "label": "Stand Up! Records",
-    "retry": "2026-12-30"
+    "retry": "2027-01-03"
   },
   "https://standuprecords.com/products/richard-pryor-live-at-the-comedy-store-1973-double-clear-with-smoke-swirl-vinyl": {
     "label": "Stand Up! Records",
-    "retry": "2026-12-30"
+    "retry": "2027-01-03"
   },
   "https://standuprecords.com/products/sam-miller-round-trip-clear-vinyl": {
     "label": "Stand Up! Records",
-    "retry": "2026-12-30"
+    "retry": "2027-01-03"
   },
   "https://standuprecords.com/products/tony-camin-a-ass-pocket-of-whimsy-download": {
     "label": "Stand Up! Records",
-    "retry": "2026-12-30"
+    "retry": "2027-01-03"
   },
   "https://themandalman.bandcamp.com/album/-": {
     "album": {
@@ -3510,11 +3546,11 @@
   },
   "https://www.monkeybarrelrecords.com/product-page/ari-eldjárn-eagle-fire-iron-frosted-clear-vinyl-lp": {
     "label": "Monkey Barrel Records",
-    "retry": "2026-12-30"
+    "retry": "2027-01-03"
   },
   "https://www.monkeybarrelrecords.com/product-page/john-kearns-double-take-fade-away-transparent-yellow-vinyl-lp": {
     "label": "Monkey Barrel Records",
-    "retry": "2026-12-30"
+    "retry": "2027-01-03"
   },
   "https://www.monkeybarrelrecords.com/product-page/john-luke-roberts-it-is-better-brick-red-vinyl-lp": {
     "label": "Monkey Barrel Records",
@@ -3630,19 +3666,6 @@
       "title": "Maddy Kelly — Classic Standup Comedian"
     },
     "label": "Counterfeit Sounds",
-    "retry": "9999-12-31"
-  },
-  "seed:https://music.apple.com/us/album/delightful/6779362158": {
-    "album": {
-      "group": "comedy",
-      "id": "64252404d6051da8ac93d2fb1b1c44015dae1a689efa41928096626bade3937d",
-      "label": "Comedy Dynamics",
-      "link": "https://music.apple.com/us/album/delightful/6779362158",
-      "published": "2026-07-03T00:00:00+00:00",
-      "summary": "Zack Lyman — Delightful • Comedy Dynamics • Released July 03, 2026",
-      "title": "Zack Lyman — Delightful"
-    },
-    "label": "Comedy Dynamics",
     "retry": "9999-12-31"
   },
   "seed:https://music.apple.com/us/album/empty-nester/6839310763": {
