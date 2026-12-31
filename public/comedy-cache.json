@@ -327,7 +327,7 @@
         "title": "Kumail Nanjiani — Night Thoughts"
       }
     },
-    "retry": "2026-12-31"
+    "retry": "2027-01-01"
   },
   "discovery:match:arjbarkerthemindfield": {
     "label": "Blonde Medicine",
@@ -387,7 +387,7 @@
   "discovery:match:howlandroarrecordsjenexfiles": {
     "label": "Howl & Roar Records",
     "resolved": {},
-    "retry": "2026-12-31"
+    "retry": "2027-01-03"
   },
   "discovery:match:katezasowskigarbageplate": {
     "label": "Aspecialthing Records",
@@ -517,7 +517,7 @@
   "discovery:search:Ardal O'Hanlon": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-29"
+    "retry": "2027-01-02"
   },
   "discovery:search:Arj Barker": {
     "label": "Apple Music discovery",
@@ -527,7 +527,7 @@
   "discovery:search:Atsuko Okatsuka": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-29"
+    "retry": "2027-01-02"
   },
   "discovery:search:BSeenMedia": {
     "label": "Apple Music discovery",
@@ -552,7 +552,7 @@
   "discovery:search:Blonde Medicine": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-30"
+    "retry": "2027-01-01"
   },
   "discovery:search:Bob Newhart": {
     "label": "Apple Music discovery",
@@ -822,7 +822,7 @@
   "discovery:search:Gabriel Iglesias": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-29"
+    "retry": "2027-01-02"
   },
   "discovery:search:Gareth Reynolds": {
     "label": "Apple Music discovery",
@@ -867,7 +867,7 @@
   "discovery:search:Hannah Gadsby": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-29"
+    "retry": "2027-01-02"
   },
   "discovery:search:Hannibal Buress": {
     "label": "Apple Music discovery",
@@ -877,7 +877,7 @@
   "discovery:search:Hasan Minhaj": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-29"
+    "retry": "2027-01-02"
   },
   "discovery:search:Helium Comedy Records": {
     "label": "Apple Music discovery",
@@ -937,7 +937,7 @@
   "discovery:search:Janelle James": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-29"
+    "retry": "2027-01-02"
   },
   "discovery:search:Jaron Myers": {
     "label": "Apple Music discovery",
@@ -992,7 +992,7 @@
   "discovery:search:Jessica Kirson": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-29"
+    "retry": "2027-01-02"
   },
   "discovery:search:Jim Gaffigan": {
     "label": "Apple Music discovery",
@@ -1017,7 +1017,7 @@
   "discovery:search:Jo Koy": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-29"
+    "retry": "2027-01-02"
   },
   "discovery:search:Joan Rivers": {
     "label": "Apple Music discovery",
@@ -1351,7 +1351,7 @@
   "discovery:search:Punchline Records": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-30"
+    "retry": "2027-01-01"
   },
   "discovery:search:Raanan Hershberg": {
     "label": "Apple Music discovery",
@@ -1366,7 +1366,7 @@
   "discovery:search:Real Good Comedy Records": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-30"
+    "retry": "2027-01-01"
   },
   "discovery:search:Reid Clark": {
     "label": "Apple Music discovery",
@@ -1416,7 +1416,7 @@
   "discovery:search:Ronny Chieng": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-29"
+    "retry": "2027-01-02"
   },
   "discovery:search:Rory Scovel": {
     "label": "Apple Music discovery",
@@ -1466,7 +1466,7 @@
   "discovery:search:Sebastian Maniscalco": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-29"
+    "retry": "2027-01-02"
   },
   "discovery:search:Shane Gillis": {
     "label": "Apple Music discovery",
@@ -1556,7 +1556,7 @@
   "discovery:search:Wanda Sykes": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-29"
+    "retry": "2027-01-02"
   },
   "discovery:search:Wyatt Cenac": {
     "label": "Apple Music discovery",
@@ -1571,12 +1571,12 @@
   "discovery:search:Zainab Johnson": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-29"
+    "retry": "2027-01-02"
   },
   "discovery:search:aspecialthing records": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-30"
+    "retry": "2027-01-01"
   },
   "discovery:search:comedy special": {
     "label": "Apple Music discovery",
@@ -2946,15 +2946,15 @@
   },
   "https://ffm.to/009mjn7": {
     "label": "Real Good Comedy Records",
-    "retry": "2026-12-31"
+    "retry": "2027-01-04"
   },
   "https://ffm.to/4v2x2ge": {
     "label": "Real Good Comedy Records",
-    "retry": "2026-12-31"
+    "retry": "2027-01-04"
   },
   "https://ffm.to/omkrzza": {
     "label": "Real Good Comedy Records",
-    "retry": "2026-12-31"
+    "retry": "2027-01-04"
   },
   "https://gianmarcosoresi.bandcamp.com/album/he-dont-miss-a-full-hour-of-crowd-work": {
     "album": {
@@ -3418,127 +3418,127 @@
   },
   "https://vyd.co/AdrenalineAndCortisol": {
     "label": "Counterfeit Sounds",
-    "retry": "2026-12-31"
+    "retry": "2027-01-04"
   },
   "https://vyd.co/AdultSports": {
     "label": "Counterfeit Sounds",
-    "retry": "2026-12-31"
+    "retry": "2027-01-04"
   },
   "https://vyd.co/AloneRanger": {
     "label": "Counterfeit Sounds",
-    "retry": "2026-12-31"
+    "retry": "2027-01-04"
   },
   "https://vyd.co/BrentButtEasilyDistracted": {
     "label": "Counterfeit Sounds",
-    "retry": "2026-12-31"
+    "retry": "2027-01-04"
   },
   "https://vyd.co/Chowderhead": {
     "label": "Counterfeit Sounds",
-    "retry": "2026-12-31"
+    "retry": "2027-01-04"
   },
   "https://vyd.co/ClassicStandupComedian": {
     "label": "Counterfeit Sounds",
-    "retry": "2026-12-31"
+    "retry": "2027-01-04"
   },
   "https://vyd.co/CounterfeitSoundsFirst": {
     "label": "Counterfeit Sounds",
-    "retry": "2026-12-31"
+    "retry": "2027-01-04"
   },
   "https://vyd.co/CounterfeitSoundsGood": {
     "label": "Counterfeit Sounds",
-    "retry": "2026-12-31"
+    "retry": "2027-01-04"
   },
   "https://vyd.co/CounterfeitSoundsLegit": {
     "label": "Counterfeit Sounds",
-    "retry": "2026-12-31"
+    "retry": "2027-01-04"
   },
   "https://vyd.co/CounterfeitSoundsPlausible": {
     "label": "Counterfeit Sounds",
-    "retry": "2026-12-31"
+    "retry": "2027-01-04"
   },
   "https://vyd.co/CounterfeitSoundsRight": {
     "label": "Counterfeit Sounds",
-    "retry": "2026-12-31"
+    "retry": "2027-01-04"
   },
   "https://vyd.co/DelicateDelinquent": {
     "label": "Counterfeit Sounds",
-    "retry": "2026-12-31"
+    "retry": "2027-01-04"
   },
   "https://vyd.co/FreezerBaby": {
     "label": "Counterfeit Sounds",
-    "retry": "2026-12-31"
+    "retry": "2027-01-04"
   },
   "https://vyd.co/FullOnCanadianMeltdown": {
     "label": "Counterfeit Sounds",
-    "retry": "2026-12-31"
+    "retry": "2027-01-04"
   },
   "https://vyd.co/GamsBoy": {
     "label": "Counterfeit Sounds",
-    "retry": "2026-12-31"
+    "retry": "2027-01-04"
   },
   "https://vyd.co/GrownUpLady": {
     "label": "Counterfeit Sounds",
-    "retry": "2026-12-31"
+    "retry": "2027-01-04"
   },
   "https://vyd.co/HonourableIntentions": {
     "label": "Counterfeit Sounds",
-    "retry": "2026-12-31"
+    "retry": "2027-01-04"
   },
   "https://vyd.co/HowieMandelDoesAShow": {
     "label": "Counterfeit Sounds",
-    "retry": "2026-12-31"
+    "retry": "2027-01-04"
   },
   "https://vyd.co/ICantDoIt": {
     "label": "Counterfeit Sounds",
-    "retry": "2026-12-31"
+    "retry": "2027-01-04"
   },
   "https://vyd.co/ImNervous": {
     "label": "Counterfeit Sounds",
-    "retry": "2026-12-31"
+    "retry": "2027-01-04"
   },
   "https://vyd.co/ManOfScience": {
     "label": "Counterfeit Sounds",
-    "retry": "2026-12-31"
+    "retry": "2027-01-04"
   },
   "https://vyd.co/NoRefunds": {
     "label": "Counterfeit Sounds",
-    "retry": "2026-12-31"
+    "retry": "2027-01-04"
   },
   "https://vyd.co/NotTheCoolestGuy": {
     "label": "Counterfeit Sounds",
-    "retry": "2026-12-31"
+    "retry": "2027-01-04"
   },
   "https://vyd.co/Nubian30": {
     "label": "Counterfeit Sounds",
-    "retry": "2026-12-31"
+    "retry": "2027-01-04"
   },
   "https://vyd.co/Sidelined": {
     "label": "Counterfeit Sounds",
-    "retry": "2026-12-31"
+    "retry": "2027-01-04"
   },
   "https://vyd.co/SoftBugEgoJazz": {
     "label": "Counterfeit Sounds",
-    "retry": "2026-12-31"
+    "retry": "2027-01-04"
   },
   "https://vyd.co/StandUpForCanada": {
     "label": "Counterfeit Sounds",
-    "retry": "2026-12-31"
+    "retry": "2027-01-04"
   },
   "https://vyd.co/StandUpForCanadaVol2": {
     "label": "Counterfeit Sounds",
-    "retry": "2026-12-31"
+    "retry": "2027-01-04"
   },
   "https://vyd.co/TheDyingBoy": {
     "label": "Counterfeit Sounds",
-    "retry": "2026-12-31"
+    "retry": "2027-01-04"
   },
   "https://vyd.co/TrophyWife": {
     "label": "Counterfeit Sounds",
-    "retry": "2026-12-31"
+    "retry": "2027-01-04"
   },
   "https://vyd.co/WhosLivingBetterThanUs": {
     "label": "Counterfeit Sounds",
-    "retry": "2026-12-31"
+    "retry": "2027-01-04"
   },
   "https://www.monkeybarrelrecords.com/product-page/amy-matthews-commute-with-the-foxes": {
     "label": "Monkey Barrel Records",
