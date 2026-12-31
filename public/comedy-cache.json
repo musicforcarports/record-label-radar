@@ -487,7 +487,7 @@
   "discovery:search:Aisha Tyler": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-29"
+    "retry": "2027-01-02"
   },
   "discovery:search:Ali Siddiq": {
     "label": "Apple Music discovery",
@@ -587,7 +587,7 @@
   "discovery:search:Cameron Esposito": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-29"
+    "retry": "2027-01-02"
   },
   "discovery:search:Chad Daniels": {
     "label": "Apple Music discovery",
@@ -597,7 +597,7 @@
   "discovery:search:Chris Fleming": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-29"
+    "retry": "2027-01-02"
   },
   "discovery:search:Chris Gethard": {
     "label": "Apple Music discovery",
@@ -617,7 +617,7 @@
   "discovery:search:Comedy Dynamics": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-31"
+    "retry": "2027-01-01"
   },
   "discovery:search:Comedy Records": {
     "label": "Apple Music discovery",
@@ -627,7 +627,7 @@
   "discovery:search:Connor Burns": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-29"
+    "retry": "2027-01-02"
   },
   "discovery:search:Counterfeit Sounds": {
     "label": "Apple Music discovery",
@@ -682,12 +682,12 @@
   "discovery:search:Dave Chappelle": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-29"
+    "retry": "2027-01-02"
   },
   "discovery:search:Dave Hill": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-29"
+    "retry": "2027-01-02"
   },
   "discovery:search:Dave MacLean": {
     "label": "Apple Music discovery",
@@ -827,7 +827,7 @@
   "discovery:search:Gareth Reynolds": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-29"
+    "retry": "2027-01-02"
   },
   "discovery:search:Gary Gulman": {
     "label": "Apple Music discovery",
@@ -892,7 +892,7 @@
   "discovery:search:Ian Bagg": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-29"
+    "retry": "2027-01-02"
   },
   "discovery:search:Ian Edwards": {
     "label": "Apple Music discovery",
@@ -957,7 +957,7 @@
   "discovery:search:Jeff Arcuri": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-29"
+    "retry": "2027-01-02"
   },
   "discovery:search:Jeff Dunham": {
     "label": "Apple Music discovery",
@@ -1107,7 +1107,7 @@
   "discovery:search:Kevin Hart": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-29"
+    "retry": "2027-01-02"
   },
   "discovery:search:Kevin Nealon": {
     "label": "Apple Music discovery",
@@ -1157,7 +1157,7 @@
   "discovery:search:Liam Withnail": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-29"
+    "retry": "2027-01-02"
   },
   "discovery:search:Lindsay Glazer": {
     "label": "Apple Music discovery",
@@ -1207,7 +1207,7 @@
   "discovery:search:Michelle Buteau": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-29"
+    "retry": "2027-01-02"
   },
   "discovery:search:Michelle Wolf": {
     "label": "Apple Music discovery",
@@ -1609,7 +1609,7 @@
         "title": "Leanne Morgan — Unspeakable Things (A Netflix Comedy Special)"
       }
     },
-    "retry": "2026-12-31"
+    "retry": "2027-01-01"
   },
   "discovery:search:stand up comedy": {
     "label": "Apple Music discovery",
@@ -1633,12 +1633,12 @@
         "title": "Paula Poundstone — I Heart Jokes: Paula Tells Them in Boston"
       }
     },
-    "retry": "2026-12-31"
+    "retry": "2027-01-01"
   },
   "discovery:search:standup comedy": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-31"
+    "retry": "2027-01-01"
   },
   "https://800pgr.lnk.to/Bandwidth": {
     "label": "800 Pound Gorilla",
