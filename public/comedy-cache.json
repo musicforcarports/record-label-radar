@@ -299,6 +299,15 @@
         "summary": "Ricky Gervais — Mortality (A Netflix Comedy Special) • iTunes Comedy Chart • Released August 07, 2026",
         "title": "Ricky Gervais — Mortality (A Netflix Comedy Special)"
       },
+      "e72a1b707798211bef9bb87f712946b91df627679a1108d75052de1c2924dbf5": {
+        "group": "comedy",
+        "id": "e72a1b707798211bef9bb87f712946b91df627679a1108d75052de1c2924dbf5",
+        "label": "iTunes Comedy Chart",
+        "link": "https://music.apple.com/us/album/the-unstoppable-a-netflix-comedy-special/6800934670",
+        "published": "2026-08-12T00:00:00+00:00",
+        "summary": "Dave Chappelle — The Unstoppable (A Netflix Comedy Special) • iTunes Comedy Chart • Released August 12, 2026",
+        "title": "Dave Chappelle — The Unstoppable (A Netflix Comedy Special)"
+      },
       "e7884f9806525a397a6f747959087d1eba252ee4c37d4359cbbd00fcbbc77a1b": {
         "group": "comedy",
         "id": "e7884f9806525a397a6f747959087d1eba252ee4c37d4359cbbd00fcbbc77a1b",
@@ -327,7 +336,7 @@
         "title": "Kumail Nanjiani — Night Thoughts"
       }
     },
-    "retry": "2027-01-01"
+    "retry": "2027-01-02"
   },
   "discovery:match:arjbarkerthemindfield": {
     "label": "Blonde Medicine",
@@ -577,7 +586,7 @@
   "discovery:search:Burn This Records": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-31"
+    "retry": "2027-01-02"
   },
   "discovery:search:Callum O'Neil": {
     "label": "Apple Music discovery",
@@ -602,7 +611,7 @@
   "discovery:search:Chris Gethard": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-30"
+    "retry": "2027-01-03"
   },
   "discovery:search:Chris Rock": {
     "label": "Apple Music discovery",
@@ -697,7 +706,7 @@
   "discovery:search:David Cross": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-30"
+    "retry": "2027-01-03"
   },
   "discovery:search:David Dyer": {
     "label": "Apple Music discovery",
@@ -797,7 +806,7 @@
         "title": "Erin Maguire — Party Clown"
       }
     },
-    "retry": "2026-12-30"
+    "retry": "2027-01-03"
   },
   "discovery:search:Eugene Mirman": {
     "label": "Apple Music discovery",
@@ -807,7 +816,7 @@
   "discovery:search:Feraz Ozel": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-30"
+    "retry": "2027-01-03"
   },
   "discovery:search:Fern Brady": {
     "label": "Apple Music discovery",
@@ -902,7 +911,7 @@
   "discovery:search:JFL Originals": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-31"
+    "retry": "2027-01-02"
   },
   "discovery:search:Jackie Fabulous": {
     "label": "Apple Music discovery",
@@ -932,7 +941,7 @@
   "discovery:search:Janeane Garofalo": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-30"
+    "retry": "2027-01-03"
   },
   "discovery:search:Janelle James": {
     "label": "Apple Music discovery",
@@ -1052,7 +1061,7 @@
   "discovery:search:Joe Zimmerman": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-30"
+    "retry": "2027-01-03"
   },
   "discovery:search:John Mulaney": {
     "label": "Apple Music discovery",
@@ -1077,22 +1086,22 @@
   "discovery:search:Josh Johnson": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-30"
+    "retry": "2027-01-03"
   },
   "discovery:search:Judy Gold": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-30"
+    "retry": "2027-01-03"
   },
   "discovery:search:Just for Laughs Live Sessions": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-31"
+    "retry": "2027-01-02"
   },
   "discovery:search:Karen Morgan": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-30"
+    "retry": "2027-01-03"
   },
   "discovery:search:Kate Davis": {
     "label": "Apple Music discovery",
@@ -1152,7 +1161,7 @@
   "discovery:search:Lewis Black": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-30"
+    "retry": "2027-01-03"
   },
   "discovery:search:Liam Withnail": {
     "label": "Apple Music discovery",
@@ -1177,7 +1186,7 @@
   "discovery:search:Marc Maron": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-30"
+    "retry": "2027-01-03"
   },
   "discovery:search:Margaret Cho": {
     "label": "Apple Music discovery",
@@ -1227,7 +1236,7 @@
   "discovery:search:Mike Vecchione": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-30"
+    "retry": "2027-01-03"
   },
   "discovery:search:Mitch Hedberg": {
     "label": "Apple Music discovery",
@@ -1277,7 +1286,7 @@
   "discovery:search:Netflix Is A Joke": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-31"
+    "retry": "2027-01-02"
   },
   "discovery:search:Nikki Glaser": {
     "label": "Apple Music discovery",
@@ -1642,7 +1651,7 @@
   },
   "https://800pgr.lnk.to/Bandwidth": {
     "label": "800 Pound Gorilla",
-    "retry": "2027-01-01"
+    "retry": "2027-01-05"
   },
   "https://800pgr.lnk.to/BestofGallagher": {
     "ids": [
@@ -2139,7 +2148,7 @@
   },
   "https://800pgr.lnk.to/TragedyPlusTime": {
     "label": "800 Pound Gorilla",
-    "retry": "2027-01-01"
+    "retry": "2027-01-05"
   },
   "https://800pgr.lnk.to/UglyBaby": {
     "ids": [
@@ -3352,19 +3361,19 @@
   },
   "https://standuprecords.com/products/dana-gould-funhouse-8-track": {
     "label": "Stand Up! Records",
-    "retry": "2027-01-01"
+    "retry": "2027-01-05"
   },
   "https://standuprecords.com/products/dick-davy-presenting-dick-davy-blue-vinyl": {
     "label": "Stand Up! Records",
-    "retry": "2027-01-01"
+    "retry": "2027-01-05"
   },
   "https://standuprecords.com/products/jay-chanoine-chanoinigans-download": {
     "label": "Stand Up! Records",
-    "retry": "2027-01-01"
+    "retry": "2027-01-05"
   },
   "https://standuprecords.com/products/jimmy-shubert-clown-shoes-download": {
     "label": "Stand Up! Records",
-    "retry": "2027-01-01"
+    "retry": "2027-01-05"
   },
   "https://standuprecords.com/products/richard-pryor-craps-after-hours-double-opaque-olive-vinyl": {
     "label": "Stand Up! Records",
@@ -3542,7 +3551,7 @@
   },
   "https://www.monkeybarrelrecords.com/product-page/amy-matthews-commute-with-the-foxes": {
     "label": "Monkey Barrel Records",
-    "retry": "2027-01-01"
+    "retry": "2027-01-05"
   },
   "https://www.monkeybarrelrecords.com/product-page/ari-eldjárn-eagle-fire-iron-frosted-clear-vinyl-lp": {
     "label": "Monkey Barrel Records",
@@ -3554,15 +3563,15 @@
   },
   "https://www.monkeybarrelrecords.com/product-page/john-luke-roberts-it-is-better-brick-red-vinyl-lp": {
     "label": "Monkey Barrel Records",
-    "retry": "2027-01-01"
+    "retry": "2027-01-05"
   },
   "https://www.monkeybarrelrecords.com/product-page/olga-koch-if-then-gatefold-pink-vinyl-lp": {
     "label": "Monkey Barrel Records",
-    "retry": "2027-01-01"
+    "retry": "2027-01-05"
   },
   "https://www.monkeybarrelrecords.com/product-page/vittorio-angelone-translations-heavyweight-black-vinyl": {
     "label": "Monkey Barrel Records",
-    "retry": "2027-01-01"
+    "retry": "2027-01-05"
   },
   "https://wyattcenac.bandcamp.com/album/lofi-brooklyn": {
     "album": {
