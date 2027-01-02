@@ -29,6 +29,15 @@
         "summary": "Trevor Noah — Joy in the Trenches (A Netflix Comedy Special) • iTunes Comedy Chart • Released August 11, 2026",
         "title": "Trevor Noah — Joy in the Trenches (A Netflix Comedy Special)"
       },
+      "0d4709085e5e9980d8133271bc953694e6147967ead25b16518706fb180a6c34": {
+        "group": "comedy",
+        "id": "0d4709085e5e9980d8133271bc953694e6147967ead25b16518706fb180a6c34",
+        "label": "iTunes Comedy Chart",
+        "link": "https://music.apple.com/us/album/da-u-p-eh/6852128020",
+        "published": "2026-12-31T00:00:00+00:00",
+        "summary": "RW Horner — Da U.P. Eh! • iTunes Comedy Chart • Released December 31, 2026",
+        "title": "RW Horner — Da U.P. Eh!"
+      },
       "10db2cd875c7aa3c70caecb109dc6d9d0f153fb9b4eedc428bb1bcd4ec77995f": {
         "group": "comedy",
         "id": "10db2cd875c7aa3c70caecb109dc6d9d0f153fb9b4eedc428bb1bcd4ec77995f",
@@ -181,6 +190,15 @@
         "published": "2026-11-09T00:00:00+00:00",
         "summary": "The Joey Goode Show — Greatest Hits • iTunes Comedy Chart • Released November 09, 2026",
         "title": "The Joey Goode Show — Greatest Hits"
+      },
+      "847f75731ae471aec33225b8f9c914eed384f59066120d6b00942317128f0534": {
+        "group": "comedy",
+        "id": "847f75731ae471aec33225b8f9c914eed384f59066120d6b00942317128f0534",
+        "label": "iTunes Comedy Chart",
+        "link": "https://music.apple.com/us/album/neighborly/6792866326",
+        "published": "2026-08-07T00:00:00+00:00",
+        "summary": "Charlie Berens — Neighborly • iTunes Comedy Chart • Released August 07, 2026",
+        "title": "Charlie Berens — Neighborly"
       },
       "9832217c490ca5b70c480bb98946536f4f9e6f4169fbb7e38761414b1d1432c7": {
         "group": "comedy",
@@ -336,12 +354,12 @@
         "title": "Kumail Nanjiani — Night Thoughts"
       }
     },
-    "retry": "2027-01-02"
+    "retry": "2027-01-03"
   },
   "discovery:match:arjbarkerthemindfield": {
     "label": "Blonde Medicine",
     "resolved": {},
-    "retry": "2027-01-02"
+    "retry": "2027-01-05"
   },
   "discovery:match:danjamescommunityservice": {
     "label": "Howl & Roar Records",
@@ -351,7 +369,7 @@
   "discovery:match:dereksheenunrelatable": {
     "label": "Blonde Medicine",
     "resolved": {},
-    "retry": "2027-01-02"
+    "retry": "2027-01-05"
   },
   "discovery:match:dustinnickersonisthatyourdad": {
     "label": "Blonde Medicine",
@@ -361,7 +379,7 @@
   "discovery:match:gianmarcosoresihedontmissafullhourofcrowdwork": {
     "label": "Blonde Medicine",
     "resolved": {},
-    "retry": "2027-01-02"
+    "retry": "2027-01-05"
   },
   "discovery:match:goodcopradcopsquintyourears": {
     "label": "Burn This Records",
@@ -426,12 +444,12 @@
   "discovery:match:melstephenssparkles": {
     "label": "Aspecialthing Records",
     "resolved": {},
-    "retry": "2027-01-02"
+    "retry": "2027-01-05"
   },
   "discovery:match:natogreenthedarkesthour": {
     "label": "Blonde Medicine",
     "resolved": {},
-    "retry": "2027-01-02"
+    "retry": "2027-01-05"
   },
   "discovery:match:reidpegramthickmoranis": {
     "label": "Burn This Records",
@@ -481,7 +499,7 @@
   "discovery:match:vanessagonzalezmamona": {
     "label": "Aspecialthing Records",
     "resolved": {},
-    "retry": "2027-01-02"
+    "retry": "2027-01-05"
   },
   "discovery:search:800 Pound Gorilla Records": {
     "label": "Apple Music discovery",
@@ -561,7 +579,7 @@
   "discovery:search:Blonde Medicine": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2027-01-01"
+    "retry": "2027-01-03"
   },
   "discovery:search:Bob Newhart": {
     "label": "Apple Music discovery",
@@ -871,7 +889,7 @@
   "discovery:search:Greg Giraldo": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-31"
+    "retry": "2027-01-04"
   },
   "discovery:search:Hannah Gadsby": {
     "label": "Apple Music discovery",
@@ -881,7 +899,7 @@
   "discovery:search:Hannibal Buress": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-31"
+    "retry": "2027-01-04"
   },
   "discovery:search:Hasan Minhaj": {
     "label": "Apple Music discovery",
@@ -906,7 +924,7 @@
   "discovery:search:Ian Edwards": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-31"
+    "retry": "2027-01-04"
   },
   "discovery:search:JFL Originals": {
     "label": "Apple Music discovery",
@@ -916,17 +934,17 @@
   "discovery:search:Jackie Fabulous": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-31"
+    "retry": "2027-01-04"
   },
   "discovery:search:Jackie Kashian": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-31"
+    "retry": "2027-01-04"
   },
   "discovery:search:Jackie Martling": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-31"
+    "retry": "2027-01-04"
   },
   "discovery:search:James Acaster": {
     "label": "Apple Music discovery",
@@ -936,7 +954,7 @@
   "discovery:search:James Adomian": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-31"
+    "retry": "2027-01-04"
   },
   "discovery:search:Janeane Garofalo": {
     "label": "Apple Music discovery",
@@ -981,7 +999,7 @@
         "title": "Jeff Dunham — Jeff Dunham's 250th Red, White, and Blue Birthday Special"
       }
     },
-    "retry": "2026-12-31"
+    "retry": "2027-01-04"
   },
   "discovery:search:Jeff Ross": {
     "label": "Apple Music discovery",
@@ -991,7 +1009,7 @@
   "discovery:search:Jen Kirkman": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-31"
+    "retry": "2027-01-04"
   },
   "discovery:search:Jena Friedman": {
     "label": "Apple Music discovery",
@@ -1006,7 +1024,7 @@
   "discovery:search:Jim Gaffigan": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-31"
+    "retry": "2027-01-04"
   },
   "discovery:search:Jim Jefferies": {
     "label": "Apple Music discovery",
@@ -1031,7 +1049,7 @@
   "discovery:search:Joan Rivers": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-31"
+    "retry": "2027-01-04"
   },
   "discovery:search:Joe DeRosa": {
     "label": "Apple Music discovery",
@@ -1041,7 +1059,7 @@
   "discovery:search:Joe List": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-31"
+    "retry": "2027-01-04"
   },
   "discovery:search:Joe Pera": {
     "label": "Apple Music discovery",
@@ -1360,7 +1378,7 @@
   "discovery:search:Punchline Records": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2027-01-01"
+    "retry": "2027-01-03"
   },
   "discovery:search:Raanan Hershberg": {
     "label": "Apple Music discovery",
@@ -1375,7 +1393,7 @@
   "discovery:search:Real Good Comedy Records": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2027-01-01"
+    "retry": "2027-01-03"
   },
   "discovery:search:Reid Clark": {
     "label": "Apple Music discovery",
@@ -1585,7 +1603,7 @@
   "discovery:search:aspecialthing records": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2027-01-01"
+    "retry": "2027-01-03"
   },
   "discovery:search:comedy special": {
     "label": "Apple Music discovery",
