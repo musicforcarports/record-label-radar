@@ -509,7 +509,7 @@
   "discovery:search:Adam Christie": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2027-01-01"
+    "retry": "2027-01-04"
   },
   "discovery:search:Aisha Tyler": {
     "label": "Apple Music discovery",
@@ -649,7 +649,7 @@
   "discovery:search:Comedy Records": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2027-01-02"
+    "retry": "2027-01-03"
   },
   "discovery:search:Connor Burns": {
     "label": "Apple Music discovery",
@@ -864,7 +864,7 @@
   "discovery:search:Gary Owen": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2027-01-01"
+    "retry": "2027-01-04"
   },
   "discovery:search:Geoffrey Asmus": {
     "label": "Apple Music discovery",
@@ -884,7 +884,7 @@
   "discovery:search:Goat Song Records": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2027-01-02"
+    "retry": "2027-01-03"
   },
   "discovery:search:Greg Giraldo": {
     "label": "Apple Music discovery",
@@ -909,7 +909,7 @@
   "discovery:search:Helium Comedy Records": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2027-01-02"
+    "retry": "2027-01-03"
   },
   "discovery:search:Howl & Roar Records": {
     "label": "Apple Music discovery",
@@ -979,7 +979,7 @@
         "title": "Jaron Myers — Happier"
       }
     },
-    "retry": "2027-01-01"
+    "retry": "2027-01-04"
   },
   "discovery:search:Jeff Arcuri": {
     "label": "Apple Music discovery",
@@ -1004,7 +1004,7 @@
   "discovery:search:Jeff Ross": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2027-01-01"
+    "retry": "2027-01-04"
   },
   "discovery:search:Jen Kirkman": {
     "label": "Apple Music discovery",
@@ -1034,7 +1034,7 @@
   "discovery:search:Jim Norton": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2027-01-01"
+    "retry": "2027-01-04"
   },
   "discovery:search:Jimmy Carr": {
     "label": "Apple Music discovery",
@@ -1129,7 +1129,7 @@
   "discovery:search:Katt Williams": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2027-01-01"
+    "retry": "2027-01-04"
   },
   "discovery:search:Kevin Hart": {
     "label": "Apple Music discovery",
@@ -1194,12 +1194,12 @@
   "discovery:search:Maddy Kelly": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2027-01-01"
+    "retry": "2027-01-04"
   },
   "discovery:search:Maeve Higgins": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2027-01-01"
+    "retry": "2027-01-04"
   },
   "discovery:search:Marc Maron": {
     "label": "Apple Music discovery",
@@ -1344,7 +1344,7 @@
   "discovery:search:Paul Reiser": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-31"
+    "retry": "2027-01-04"
   },
   "discovery:search:Paula Poundstone": {
     "label": "Apple Music discovery",
@@ -1368,12 +1368,12 @@
         "title": "Paula Poundstone — I Heart Jokes: Paula Tells Them in Boston"
       }
     },
-    "retry": "2026-12-31"
+    "retry": "2027-01-04"
   },
   "discovery:search:Pete Holmes": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-31"
+    "retry": "2027-01-04"
   },
   "discovery:search:Punchline Records": {
     "label": "Apple Music discovery",
@@ -1388,7 +1388,7 @@
   "discovery:search:Rachel Feinstein": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-31"
+    "retry": "2027-01-04"
   },
   "discovery:search:Real Good Comedy Records": {
     "label": "Apple Music discovery",
@@ -1403,7 +1403,7 @@
   "discovery:search:Rhizome Comedy": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2027-01-02"
+    "retry": "2027-01-03"
   },
   "discovery:search:Richard Pryor": {
     "label": "Apple Music discovery",
