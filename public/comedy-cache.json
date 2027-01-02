@@ -504,7 +504,7 @@
   "discovery:search:800 Pound Gorilla Records": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2027-01-01"
+    "retry": "2027-01-03"
   },
   "discovery:search:Adam Christie": {
     "label": "Apple Music discovery",
@@ -639,7 +639,7 @@
   "discovery:search:Comedy Central Records": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2027-01-01"
+    "retry": "2027-01-03"
   },
   "discovery:search:Comedy Dynamics": {
     "label": "Apple Music discovery",
@@ -1069,12 +1069,12 @@
   "discovery:search:Joe Praino": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-31"
+    "retry": "2027-01-04"
   },
   "discovery:search:Joe White": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-31"
+    "retry": "2027-01-04"
   },
   "discovery:search:Joe Zimmerman": {
     "label": "Apple Music discovery",
@@ -1084,12 +1084,12 @@
   "discovery:search:John Mulaney": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-31"
+    "retry": "2027-01-04"
   },
   "discovery:search:Johnny Taylor": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-31"
+    "retry": "2027-01-04"
   },
   "discovery:search:Jon Dore": {
     "label": "Apple Music discovery",
@@ -1139,22 +1139,22 @@
   "discovery:search:Kevin Nealon": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-31"
+    "retry": "2027-01-04"
   },
   "discovery:search:Kurt Braunohler": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-31"
+    "retry": "2027-01-04"
   },
   "discovery:search:Kyle Kinane": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-31"
+    "retry": "2027-01-04"
   },
   "discovery:search:Laurie Kilmartin": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-31"
+    "retry": "2027-01-04"
   },
   "discovery:search:Leanne Morgan": {
     "label": "Apple Music discovery",
@@ -1174,7 +1174,7 @@
   "discovery:search:Lenny Bruce": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-31"
+    "retry": "2027-01-04"
   },
   "discovery:search:Lewis Black": {
     "label": "Apple Music discovery",
@@ -1189,7 +1189,7 @@
   "discovery:search:Lindsay Glazer": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-31"
+    "retry": "2027-01-04"
   },
   "discovery:search:Maddy Kelly": {
     "label": "Apple Music discovery",
@@ -1214,12 +1214,12 @@
   "discovery:search:Maria Bamford": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-31"
+    "retry": "2027-01-04"
   },
   "discovery:search:Mark Normand": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2026-12-31"
+    "retry": "2027-01-04"
   },
   "discovery:search:Matt Braunger": {
     "label": "Apple Music discovery",
@@ -1324,7 +1324,7 @@
   "discovery:search:PGF Records": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2027-01-01"
+    "retry": "2027-01-03"
   },
   "discovery:search:Patrice O'Neal": {
     "label": "Apple Music discovery",
@@ -1538,7 +1538,7 @@
   "discovery:search:Stand Up! Records": {
     "label": "Apple Music discovery",
     "resolved": {},
-    "retry": "2027-01-01"
+    "retry": "2027-01-03"
   },
   "discovery:search:Steven Wright": {
     "label": "Apple Music discovery",
